@@ -1,0 +1,590 @@
+{
+  "clips": {
+    "wind": [
+      "wind_01.wav"
+    ],
+    "fire": [
+      "fire_01.wav"
+    ],
+    "dog": [
+      "dog_01.wav",
+      "dog_02.wav",
+      "dog_03.wav",
+      "dog_04.wav",
+      "dog_05.wav"
+    ],
+    "insect": [
+      "insect_01.wav"
+    ],
+    "wood_tick": [
+      "wood_tick_01.wav",
+      "wood_tick_02.wav",
+      "wood_tick_03.wav",
+      "wood_tick_04.wav",
+      "wood_tick_05.wav",
+      "wood_tick_06.wav"
+    ],
+    "step_cement": [
+      "step_cement_01.wav",
+      "step_cement_02.wav",
+      "step_cement_03.wav",
+      "step_cement_04.wav",
+      "step_cement_05.wav",
+      "step_cement_06.wav"
+    ],
+    "step_path": [
+      "step_path_01.wav",
+      "step_path_02.wav",
+      "step_path_03.wav",
+      "step_path_04.wav",
+      "step_path_05.wav",
+      "step_path_06.wav"
+    ],
+    "step_wood": [
+      "step_wood_01.wav",
+      "step_wood_02.wav",
+      "step_wood_03.wav",
+      "step_wood_04.wav",
+      "step_wood_05.wav",
+      "step_wood_06.wav"
+    ],
+    "step_soil": [
+      "step_soil_01.wav",
+      "step_soil_02.wav",
+      "step_soil_03.wav",
+      "step_soil_04.wav",
+      "step_soil_05.wav",
+      "step_soil_06.wav"
+    ],
+    "gate": [
+      "gate_01.wav",
+      "gate_02.wav",
+      "gate_03.wav",
+      "gate_04.wav",
+      "gate_05.wav",
+      "gate_06.wav"
+    ],
+    "chop": [
+      "chop_01.wav",
+      "chop_02.wav",
+      "chop_03.wav",
+      "chop_04.wav",
+      "chop_05.wav",
+      "chop_06.wav",
+      "chop_07.wav",
+      "chop_08.wav",
+      "chop_09.wav",
+      "chop_10.wav"
+    ],
+    "incense": [
+      "incense_01.wav",
+      "incense_02.wav",
+      "incense_03.wav",
+      "incense_04.wav",
+      "incense_05.wav"
+    ],
+    "bowl": [
+      "bowl_01.wav",
+      "bowl_02.wav",
+      "bowl_03.wav",
+      "bowl_04.wav",
+      "bowl_05.wav",
+      "bowl_06.wav"
+    ],
+    "pump": [
+      "pump_01.wav",
+      "pump_02.wav",
+      "pump_03.wav",
+      "pump_04.wav",
+      "pump_05.wav"
+    ],
+    "window": [
+      "window_01.wav",
+      "window_02.wav",
+      "window_03.wav",
+      "window_04.wav",
+      "window_05.wav",
+      "window_06.wav"
+    ],
+    "tape": [
+      "tape_01.wav"
+    ],
+    "radio_key": [
+      "radio_key_01.wav",
+      "radio_key_02.wav",
+      "radio_key_03.wav",
+      "radio_key_04.wav",
+      "radio_key_05.wav",
+      "radio_key_06.wav"
+    ],
+    "coffin": [
+      "coffin_01.wav",
+      "coffin_02.wav",
+      "coffin_03.wav",
+      "coffin_04.wav",
+      "coffin_05.wav",
+      "coffin_06.wav"
+    ],
+    "tv": [
+      "tv_01.wav"
+    ],
+    "sleeve": [
+      "sleeve_01.wav",
+      "sleeve_02.wav",
+      "sleeve_03.wav",
+      "sleeve_04.wav",
+      "sleeve_05.wav",
+      "sleeve_06.wav"
+    ],
+    "bed_load": [
+      "bed_load_01.wav"
+    ],
+    "bed_release": [
+      "bed_release_01.wav"
+    ],
+    "bracelet": [
+      "bracelet_01.wav"
+    ],
+    "breath": [
+      "breath_01.wav"
+    ],
+    "cloth": [
+      "cloth_01.wav"
+    ],
+    "palm": [
+      "palm_01.wav"
+    ],
+    "quilt": [
+      "quilt_01.wav"
+    ],
+    "sheet": [
+      "sheet_01.wav"
+    ],
+    "slipper": [
+      "s23_slipper_01.wav",
+      "s23_slipper_02.wav",
+      "s23_slipper_03.wav",
+      "s23_slipper_04.wav",
+      "s23_slipper_05.wav",
+      "s23_slipper_06.wav"
+    ],
+    "vo_v10": [
+      "vo_v10_01.wav"
+    ],
+    "vo_v11": [
+      "vo_v11_01.wav"
+    ],
+    "vo_v22": [
+      "vo_v22_01.wav"
+    ],
+    "vo_v04": [
+      "vo_v04_01.wav"
+    ],
+    "vo_v06": [
+      "vo_v06_01.wav"
+    ],
+    "vo_v08": [
+      "vo_v08_01.wav"
+    ],
+    "vo_v09": [
+      "vo_v09_01.wav"
+    ],
+    "vo_v15_a": [
+      "vo_v15_a_01.wav"
+    ],
+    "vo_v15_b": [
+      "vo_v15_b_01.wav"
+    ],
+    "vo_v16": [
+      "vo_v16_01.wav"
+    ],
+    "car_door": [
+      "car_door_01.wav"
+    ],
+    "bird": [
+      "bird_01.wav"
+    ],
+    "bag": [
+      "bag_01.wav"
+    ],
+    "cupboard": [
+      "cupboard_01.wav"
+    ],
+    "vhs": [
+      "vhs_01.wav"
+    ],
+    "vhs_load": [
+      "vhs_load_01.wav"
+    ],
+    "scratch": [
+      "scratch_01.wav"
+    ],
+    "marble": [
+      "marble_01.wav"
+    ],
+    "turn": [
+      "turn_01.wav"
+    ],
+    "pickup": [
+      "pickup_01.wav"
+    ],
+    "table_drag": [
+      "table_drag_01.wav"
+    ],
+    "keys": [
+      "keys_01.wav"
+    ],
+    "oil": [
+      "oil_01.wav"
+    ],
+    "swallow": [
+      "swallow_01.wav"
+    ],
+    "chopsticks": [
+      "chopsticks_01.wav"
+    ],
+    "wash": [
+      "wash_01.wav"
+    ],
+    "basin": [
+      "basin_01.wav"
+    ],
+    "clock": [
+      "clock_01.wav"
+    ],
+    "brass_ring": [
+      "brass_ring_01.wav"
+    ],
+    "drawer": [
+      "drawer_01.wav"
+    ],
+    "door_open": [
+      "door_open_01.wav"
+    ],
+    "leaves": [
+      "leaves_01.wav"
+    ],
+    "mug": [
+      "mug_01.wav"
+    ],
+    "cork": [
+      "cork_01.wav"
+    ],
+    "car": [
+      "car_01.wav"
+    ],
+    "car_cuff": [
+      "car_cuff_01.wav"
+    ],
+    "slipper_fast": [
+      "s23_slipper_fast_01.wav",
+      "s23_slipper_fast_02.wav",
+      "s23_slipper_fast_03.wav",
+      "s23_slipper_fast_04.wav",
+      "s23_slipper_fast_05.wav",
+      "s23_slipper_fast_06.wav"
+    ],
+    "sole_brake": [
+      "s23_sole_brake_01.wav",
+      "s23_sole_brake_02.wav",
+      "s23_sole_brake_03.wav",
+      "s23_sole_brake_04.wav",
+      "s23_sole_brake_05.wav"
+    ],
+    "sleeve_fold": [
+      "s23_sleeve_fold_01.wav",
+      "s23_sleeve_fold_02.wav",
+      "s23_sleeve_fold_03.wav",
+      "s23_sleeve_fold_04.wav",
+      "s23_sleeve_fold_05.wav"
+    ],
+    "blade_rest": [
+      "s23_blade_rest_01.wav",
+      "s23_blade_rest_02.wav",
+      "s23_blade_rest_03.wav"
+    ],
+    "gate_draw": [
+      "s23_gate_draw_01.wav",
+      "s23_gate_draw_02.wav",
+      "s23_gate_draw_03.wav"
+    ],
+    "gate_meet": [
+      "s23_gate_meet_01.wav",
+      "s23_gate_meet_02.wav",
+      "s23_gate_meet_03.wav"
+    ],
+    "vo_v17_023": [
+      "vo_v17_023.wav"
+    ],
+    "vo_v27_023": [
+      "vo_v27_023.wav"
+    ],
+    "vo_v27_seen_023": [
+      "vo_v27_seen_023.wav"
+    ],
+    "vo_v02_023": [
+      "vo_v02_023.wav"
+    ],
+    "vo_v18_023": [
+      "vo_v18_023.wav"
+    ]
+  },
+  "house": {
+    "units": "m",
+    "coordinateSystem": "Blender xyz, Z up. WebAudio and glTF use [x,z,-y].",
+    "areas": {
+      "hall": {
+        "label": "堂屋",
+        "bounds": [
+          -3.72,
+          -0.12,
+          3.72,
+          4.92
+        ],
+        "floor": 0.18,
+        "rt60": 0.78,
+        "wet": 0.3,
+        "source": "art/src/house.py mainhouse"
+      },
+      "kitchen": {
+        "label": "灶房",
+        "bounds": [
+          -5.02,
+          -5.5,
+          -2.05,
+          -1
+        ],
+        "floor": 0.08,
+        "rt60": 0.42,
+        "wet": 0.25,
+        "source": "art/src/house.py kitchen"
+      },
+      "yard": {
+        "label": "院内",
+        "bounds": [
+          -5.12,
+          -8.12,
+          5.12,
+          0
+        ],
+        "floor": 0,
+        "rt60": 0.22,
+        "wet": 0.1,
+        "source": "art/src/house.py enclosure"
+      },
+      "road": {
+        "label": "村道",
+        "bounds": [
+          -7,
+          -12.3,
+          7,
+          -8.12
+        ],
+        "floor": -0.01,
+        "rt60": 0.13,
+        "wet": 0.04,
+        "source": "art/src/village.py garden"
+      },
+      "bed": {
+        "label": "卧室试声",
+        "bounds": [
+          -2,
+          -2,
+          2,
+          2
+        ],
+        "floor": 0,
+        "rt60": 0.3,
+        "wet": 0.19,
+        "source": "standalone test only"
+      }
+    },
+    "portals": {
+      "hallDoor": {
+        "p": [
+          0,
+          -0.12,
+          1.33
+        ],
+        "width": 1.68,
+        "room": "hall",
+        "open": true,
+        "label": "堂门"
+      },
+      "west": {
+        "p": [
+          -2.23,
+          -0.105,
+          1.791
+        ],
+        "width": 1.72,
+        "room": "hall",
+        "open": false,
+        "window": true,
+        "label": "西窗"
+      },
+      "east": {
+        "p": [
+          2.23,
+          -0.105,
+          1.791
+        ],
+        "width": 1.72,
+        "room": "hall",
+        "open": false,
+        "window": true,
+        "label": "东窗"
+      },
+      "kitchenDoor": {
+        "p": [
+          -2.05,
+          -3.25,
+          1.12
+        ],
+        "width": 1.2,
+        "room": "kitchen",
+        "open": true,
+        "label": "灶门",
+        "note": "model has frame only, closing simulated"
+      },
+      "small": {
+        "p": [
+          -2.05,
+          -1.95,
+          1.61
+        ],
+        "width": 1.02,
+        "room": "kitchen",
+        "open": false,
+        "window": true,
+        "label": "灶窗"
+      },
+      "gate": {
+        "p": [
+          0,
+          -8.12,
+          1.17
+        ],
+        "width": 2.08,
+        "room": "road",
+        "open": true,
+        "label": "院门",
+        "note": "open in test"
+      }
+    },
+    "anchors": {
+      "board": [
+        -3.068,
+        -1.55,
+        0.94
+      ],
+      "fire": [
+        -3.84,
+        -2.58,
+        0.414
+      ],
+      "jar": [
+        -2.695,
+        -4.955,
+        0.85
+      ],
+      "tree": [
+        3.951,
+        -1.834,
+        3.1
+      ],
+      "meter": [
+        3.34,
+        -0.319,
+        2.041
+      ],
+      "beam": [
+        0,
+        2.45,
+        2.975
+      ],
+      "coffin": [
+        2.27,
+        4.098,
+        0.993
+      ],
+      "radio": [
+        -3.026,
+        4.405,
+        1.0495
+      ],
+      "mug": [
+        -2.245,
+        4.296,
+        1.0495
+      ]
+    },
+    "derived": {
+      "fire": "farm.py stove base + furnace opening offset",
+      "board": "farm.py board + 73 mm",
+      "tree": "village.py trunk at canopy height",
+      "jar": "farm.py nominal rim",
+      "coffin": "hall.py lid pivot",
+      "radio": "hall.py sideboard object origin",
+      "mug": "hall.py sideboard object origin"
+    },
+    "performance": {
+      "source": "game/grandma.gd BASE, BOWL, BEATS",
+      "cook": [
+        -3.12,
+        -2.035,
+        0.081
+      ],
+      "bowl": [
+        -3.365,
+        -1.687,
+        0.868
+      ],
+      "beats": [
+        0.39,
+        0.44,
+        0.36,
+        0.47,
+        1.12,
+        0.55,
+        0.37,
+        0.41,
+        0.48,
+        0.46,
+        1.72
+      ]
+    },
+    "testOnly": {
+      "insect": [
+        2.8,
+        -5.8,
+        0.19
+      ],
+      "dog": [
+        -5,
+        -10.3,
+        0.6
+      ],
+      "frog": [
+        6,
+        -6.7,
+        0.06
+      ],
+      "under": [
+        0.62,
+        0.39,
+        0.13
+      ],
+      "bedEdge": [
+        0.53,
+        0.38,
+        0.59
+      ],
+      "pillow": [
+        0,
+        0.32,
+        0.79
+      ]
+    }
+  }
+}
