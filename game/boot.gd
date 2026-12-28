@@ -99,7 +99,7 @@ func _draw() -> void:
 	draw_colored_polygon(PackedVector2Array([Vector2(-1, -109), Vector2(1, -109),
 		Vector2(29, -82), Vector2(15, -82)]), Color(amber, light * 0.28))
 	_center("她还在家", brush, 104, 40, PAPER)
-	_center("夜话 · 字幕版", serif, 24, 102, Color("cbb699"))
+	_center("夜话 · 0.2.4 字幕版", serif, 24, 102, Color("cbb699"))
 	if failed:
 		_center("未能载入游戏　　回车重试　　Esc 退出", serif, 27, 325, PAPER)
 	else:

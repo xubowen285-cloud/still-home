@@ -6,6 +6,8 @@ var kitchen: Transform3D
 var fixed_props: Array[Node3D] = []
 var elapsed := 0.0
 var setting_down := false
+var routine_time := -1.0
+var routine_aim := Vector3.INF
 var blade_lift := 0.0
 var blade_lay := 1.0
 var preparation := 0.0
@@ -55,6 +57,12 @@ func begin(c):
 		fixed_props.append(node)
 		node.top_level=true
 	setting_down = c.turn >= 1.21 and c.bowl.global_position.distance_to(c.BOWL)>.015
+	if c.routine and c.routine.owns():
+		if c.routine.motion>1.20:
+			routine_time=c.routine.motion
+			routine_aim=c.routine._aim
+			setting_down=true
+		c.routine.yield_to_route()
 	yaw = c.actor.global_rotation.y
 	look = c.gaze
 	tilt = c.pitch
@@ -74,7 +82,9 @@ func _lower_bowl(c,feet:Vector3,dt:float,moving:bool):
 	var t := smoothstep(.04,1.22,elapsed) if near else 1.0
 	var saved:float = c.turn
 	c.global_transform = kitchen
-	if preparation>0.:
+	if routine_time>=0.:
+		c._kitchen_pose(dt,0.,1.,lerpf(routine_time,1.20,t),routine_aim)
+	elif preparation>0.:
 		# If interrupted mid-cut, lower the edge before rolling the knife
 		# flat onto the board. Do not emit another cooking beat.
 		t = smoothstep(preparation-.26,preparation,elapsed) if near else 1.

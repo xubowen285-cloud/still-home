@@ -150,7 +150,7 @@ func _call(local: Vector3) -> void:
 	_dog.volume_db = linear_to_db(maxf(.00001,_dog_gain)) - 8.0
 	_dog.play()
 
-func update(listener: Vector3, delta: float, volume: float) -> void:
+func update(listener: Vector3, delta: float, volume: float, allow_bark: bool = true) -> void:
 	if not is_instance_valid(_group) or not _group.is_inside_tree() or _group.get_tree().paused:
 		return
 	if not listener.is_finite() or not is_finite(delta) or not is_finite(volume):
@@ -191,7 +191,9 @@ func update(listener: Vector3, delta: float, volume: float) -> void:
 	_dog_gain = gain*can_call
 	if _dog.playing:
 		_dog.volume_db = linear_to_db(maxf(.00001,_dog_gain))-8.0
-	if _dog_gain > .20:
+	if not allow_bark:
+		_wait = maxf(2.,_wait)
+	elif _dog_gain > .20:
 		_wait -= dt
 		if _wait <= 0.:
 			_call(here)

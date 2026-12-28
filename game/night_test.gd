@@ -154,7 +154,14 @@ func run(host):
 	await shot('road')
 	d.yaw=1.39;d.tilt=-.22;await wait(.48);await shot('drive')
 	if '--long' in args:
-		mark('road 1');await wait(66.);mark('road 2');await wait(62.)
+		mark('road 1');await wait(66.);mark('road 2')
+		while d.t<107.35:await wait(.10)
+		if '--full' in args:
+			var solved:bool='--ticket' in args
+			if g.trace.get('bus_stamp_compared',false)!=solved or not g.hud.sub.contains('早到五分钟' if solved else '路边那排树'):
+				bad('ticket echo');return
+			print('PASS DAWN ticket=',solved,' line=',g.hud.sub)
+		await wait(21.)
 	else:
 		tap(KEY_F)
 		if absf(d.t-132.)>.0001 or absf(d.miles-d.trim.distance_at(132.))>.001:bad('skip distance');return
@@ -176,6 +183,7 @@ func run(host):
 	if '--full' in args:
 		var disk=load('res://night_book.gd').new();disk.open(true)
 		if disk.history.size()!=1 or not disk.entry.is_empty() or disk.history[0].state.has('replaced') or disk.history[0].get('replaced')!=changed:bad('history');return
+		if disk.history[0].state.get('bus_stamp_compared',false)!=('--ticket' in args):bad('ticket history');return
 		disk.replay=true;disk.finish();disk.open(true)
 		if disk.history.size()!=1:bad('replay mutated history');return
 	print('PASS NIGHT outcome=',changed,' history=',g.book.history.size(),' version=',ProjectSettings.get_setting('application/config/version'))

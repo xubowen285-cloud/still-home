@@ -62,6 +62,7 @@ var attempt:=0
 var secret
 var test_sprint=false
 var stride=preload('res://stride.gd').new()
+var shop_shock=preload('res://shop_shock.gd').new()
 var shock=preload('res://shock_stage.gd').new()
 var dread=preload('res://dread_mix.gd').new()
 var answered:=false
@@ -505,13 +506,18 @@ func _input(e):
 		if interact or key==KEY_TAB:close_phone()
 		return
 	if key and village.switch and village.repair.input(key):return
-	if secret and secret.input(key):return
+	if key and village.switch and village.bus_ticket.input(key):return
+	if secret and secret.input(key):
+		if key==KEY_F and calling:
+			village.bus_ticket.unfolded=false
+			village.repair.open=false
+		return
 	if e is InputEventMouseMotion and not testing:
 		var factor=.00205*sensitivity*cam.fov/66.0
 		body.rotate_y(-e.screen_relative.x*factor)
 		pitch=clampf(pitch-e.screen_relative.y*factor,-1.4,1.41)
 	if key==KEY_TAB and not calling and (not greeted or can_call):hud.phone=true
-	if key==KEY_H and not calling and (not greeted or can_call):guide()
+	if key==KEY_H and not calling and (not greeted or can_call or (answered and hud.sub_left<=0.)):guide()
 	if interact:use()
 
 func close_phone():
@@ -591,7 +597,7 @@ func _process(dt):
 	if locked and part:
 		stride.sprint=false
 		part.tick(dt)
-		shock.tick(dt);dread.tick(dt,shock.busy)
+		shock.tick(dt);shop_shock.tick(dt,shock.busy);dread.tick(dt,shock.busy or shop_shock.busy)
 		return
 	var height=.805 if secret and secret.crouch else 1.61
 	if chapter_id==3 and part and part.get('escape') and part.escape.crouch:height=.52
@@ -605,7 +611,7 @@ func _process(dt):
 		part.tick(dt)
 		if chapter_id==2 and memory_chain and memory_chain.hint()!='':hud.hint=memory_chain.hint()
 	else:update_story(dt)
-	shock.tick(dt);dread.tick(dt,shock.busy)
+	shock.tick(dt);shop_shock.tick(dt,shock.busy);dread.tick(dt,shock.busy or shop_shock.busy)
 
 func faces(at:Vector3,amount:float):return -cam.global_basis.z.dot(cam.global_position.direction_to(at))>amount
 
@@ -640,6 +646,7 @@ func update_story(dt):
 			guide()
 	if greeted and not blade_down and cast.turn>=.46:
 		blade_down=true;sound.play('blade_rest',-6.,Vector3(-3.068,.942,1.55))
+		if hud.sub_left<=0. and not calling and not hud.phone and cast.turn<1.:hud.say('灶房的切菜声停了。',1.4)
 	if greeted and not lifted and cast.turn>1.23:
 		lifted=true
 		sound.play('bowl',-11,Cast.BOWL)
@@ -696,6 +703,7 @@ func guide():
 
 func use():
 	if mode!='play' or hud.phone or calling:return
+	if greeted and not secret and hud.sub_left>0.:return
 	if action!='':last_hint=elapsed
 	match action:
 		'lane':village.use()
@@ -742,7 +750,7 @@ func on_speak():
 	await later(4.1)
 	can_call=true
 	last_hint=elapsed
-	secret=preload('res://secret_call.gd').new()
+	secret=preload('res://village_pursuit.gd').new()
 	secret.begin(self)
 	hud.say('得给爸打个电话。不能让她看见。',4.4)
 

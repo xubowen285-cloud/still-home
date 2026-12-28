@@ -75,6 +75,66 @@ func key(k):
 	e.pressed=true
 	g._input(e)
 
+func compare_ticket():
+	var v=g.village
+	var ticket=v.bus_ticket
+	if not ticket.ready_to_play:bad('missing route or timetable');return
+	await walk(-1.04,52.70)
+	await aim(v.NOTICE);await wait(.12);key(KEY_E)
+	if not ticket.seen_sign:bad('read timetable');return
+	for point in [Vector2(-1.34,53.83),Vector2(-2.94,53.83),Vector2(-2.94,53.24)]:
+		await walk(point.x,point.y)
+		if fail:return
+	await aim(v.NOTICE);await wait(.12)
+	if v.cursor=='bus':bad('read timetable through back of sign');return
+	await aim(ticket.MAP);await wait(.12);key(KEY_E)
+	if not ticket.unfolded:bad('ticket not opened');return
+	await wait(.2);await shot('ticket_front')
+	key(KEY_T);key(KEY_ENTER)
+	if ticket.errors!=1 or g.trace.has(ticket.KEY):bad('blind solve');return
+	await wait(.65)
+	for i in 4:key(KEY_LEFT)
+	key(KEY_T)
+	for i in 4:key(KEY_RIGHT)
+	key(KEY_ENTER)
+	if not g.trace.get(ticket.KEY,false):bad('ticket comparison');return
+	await wait(.2);await shot('ticket_solved')
+	key(KEY_E)
+	for point in [Vector2(-2.94,53.86),Vector2(-1.29,53.86),Vector2(0,53.86)]:
+		await walk(point.x,point.y)
+		if fail:return
+	print('PASS TICKET front-only, wrong punch, corrected, closed')
+
+func visit_west():
+	phase='west'
+	await walk(0.,48.5)
+	g.test_sprint=true
+	await walk(-38.6,48.5)
+	g.test_sprint=false
+	await walk(-39.63,44.33)
+	if fail:return
+	var cloth=g.village.linen
+	await aim(cloth.AT);await wait(.25)
+	if g.village.cursor!='linen' or g.action!='lane':bad('no bedding interaction');return
+	await shot('quilt_before')
+	var n:=1 if '--once' in OS.get_cmdline_user_args() else 3
+	for i in n:
+		key(KEY_E);key(KEY_E)
+		if i+1<n:await wait(.38)
+	if cloth.taps!=n:bad('repeated bedding input');return
+	await wait(.50)
+	key(KEY_ESCAPE);await wait(.35);key(KEY_ESCAPE)
+	if cloth.returned!=0:bad('pause advanced quilt');return
+	await wait(1.33);await shot('quilt_pressure')
+	await wait(2.0);await shot('quilt_after')
+	key(KEY_E)
+	if not cloth.done or cloth.returned!=n or g.trace.get(cloth.MARK,0)!=n:bad('quilt feedback');return
+	await walk(-38.6,48.5)
+	await walk(0.,48.5)
+	if fail:return
+	print('PASS WEST round trip; taps=',n)
+	phase='gate'
+
 func run(game):
 	g=game
 	shortcut='--short' in OS.get_cmdline_user_args()
@@ -119,6 +179,12 @@ func run(game):
 	phase='gate'
 	record=true
 	await shot('bus')
+	if '--ticket' in OS.get_cmdline_user_args():
+		await compare_ticket()
+		if fail:return
+	if '--linen' in OS.get_cmdline_user_args():
+		await visit_west()
+		if fail:return
 	if '--village' in OS.get_cmdline_user_args():
 		await aim(Vector3(-3.6,1.4,53.05));await wait(.85);await shot('station')
 		await aim(Vector3(0,1.51,45.))
@@ -138,6 +204,22 @@ func run(game):
 				await aim(g.village.repair.TICKET);key(KEY_E);await shot('ticket')
 				if not g.trace.get('repair_slip',false):bad('counter slip');return
 		print('PASS MAP shop in/out')
+		if '--revisit' in OS.get_cmdline_user_args():
+			await walk(-2.,39.9)
+			await walk(2.05,39.94)
+			if fail:return
+			await aim(Vector3(7.5,1.6,37.6))
+			await wait(maxf(.01,1.35-g.shop_shock.age));await shot('shop_swing')
+			await wait(1.32);await shot('shop_rack')
+			await wait(3.)
+			if g.shop_shock.phase!='spent' or g.shop_shock.strikes!=1:bad('shop return '+g.shop_shock.phase);return
+			print('PASS SHOP visit, leave, return and strike')
+			await walk(0.,39.9)
+			if fail:return
+			if '--outer-only' in OS.get_cmdline_user_args():
+				print('PASS OUTER return to lane')
+				get_tree().quit()
+				return
 	await walk(0,26.7);await shot('cross')
 	if '--village' in OS.get_cmdline_user_args():
 		for pt in [Vector2(0,20.66),Vector2(-9.,20.66),Vector2(-9.,17.54),Vector2(-9.,20.66),Vector2(0,20.66)]:
@@ -300,6 +382,7 @@ func run(game):
 	var disk=load('res://night_book.gd').new();disk.open(true)
 	if disk.entry.get('chapter',0)!=2 or disk.entry.state.get('phone_seen')!=run_away or disk.entry.state.get('phone_retries')!=int(get_caught) or disk.entry.state.get('phone_escapes')!=int(run_away):bad('saved exposure');return
 	if disk.entry.state.get('house_height_mark',false)!=('--mark' in OS.get_cmdline_user_args()):bad('cross chapter mark');return
+	if disk.entry.state.get('bus_stamp_compared',false)!=('--ticket' in OS.get_cmdline_user_args()):bad('cross chapter ticket');return
 	print('PASS SECRET route=',route,' seen=',pursuit.exposure,' cancels=',pursuit.cancelled,' escapes=',pursuit.escapes,' retries=',pursuit.retries,' disk=',disk.entry.chapter)
 	var previous_idx:=-1
 	for text in ['回来啦','爸明明说' if shortcut else '那张遗像','你不是说奶奶','她看见你','她刚才看见了' if run_away else '没有。','先别让她']:

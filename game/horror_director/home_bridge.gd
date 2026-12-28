@@ -22,6 +22,7 @@ var host
 var core
 var eye := Sight.new()
 var grandma := Grandma.new()
+var routine := preload("res://horror_director/kitchen_routine.gd").new()
 var frame := {}
 var chair: Node3D
 var chair_body: CollisionShape3D
@@ -70,6 +71,8 @@ func attach():
 	core.execute = _execute
 	core.cue.connect(_on_cue)
 	grandma.bind(host.cast)
+	routine.bind(host)
+	host.cast.routine=routine
 	host.cast.chop.connect(_on_chop)
 	for id in TARGETS: eye.bind_target(id,TARGETS[id])
 	chair = host.house.find_child("H_Mended_bamboo_chair",true,false)
@@ -103,7 +106,7 @@ func _available(e: Dictionary) -> String:
 		"tv_glint":
 			if not is_instance_valid(tv_light): return "missing:reflection"
 		"grandma_pause","grandma_listen":
-			if not grandma.can_begin(e.effect): return "actor:unavailable"
+			if routine.owns() or not grandma.can_begin(e.effect): return "actor:unavailable"
 		"chair_turn":
 			if not is_instance_valid(chair_body) or not is_instance_valid(chair): return "missing:chair"
 			if core.world.has("chair") or not chair.transform.is_equal_approx(original.chair): return "chair:claimed"
@@ -277,7 +280,7 @@ func _physics_process(dt):
 	# encloses the full east floor/wall projection, not just the chair mesh.
 	ctx.merge({"player":host.body,"stage":"1","door_id":"gate","door_open":host.gate_open,
 		"interactions":actions,"facts":facts,"busy":busy,"grandma_heard":contact,
-		"last_event":core.last_event,"active":core.active.get("id",""),"sweep":{"chair":CHAIR_ZONE},
+		"last_event":core.last_event,"active":core.active.get("id",""),"sweep":{"chair":CHAIR_ZONE,"grandma":routine.WORK},
 		"indirect_checked":_extras.get("indirect_checked",true) and not host.light.env.ssr_enabled and not host.opening,
 		"found":["portrait"] if host.seen else []},true)
 	if host.sound.has_method("play_at"):
@@ -301,9 +304,11 @@ func _physics_process(dt):
 	if connected: core.story("C107")
 	if host.answered: core.story("C108")
 	core.tick(dt,frame)
+	routine.observe(dt,frame,grandma.effect.is_empty() and core.active.is_empty())
 	if profile: samples.append(Time.get_ticks_usec()-t0)
 
 func save_barrier() -> String:
+	if routine.owns():return "kitchen_contact"
 	if not core or not host.active: return "inactive"
 	if host.opening or host.bow > 0 or host.hud.phone: return "interaction"
 	if host.calling or host.answered: return "call"
@@ -362,6 +367,7 @@ func restore(data: Dictionary) -> bool:
 	return true
 
 func _exit_tree():
+	routine.detach()
 	if core:
 		core.cancel("unload")
 		core.available = Callable()

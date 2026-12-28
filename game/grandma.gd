@@ -45,6 +45,7 @@ var pitch := 0.0
 var blink_due := 2.36
 var blink_left := 0.0
 var rnd := RandomNumberGenerator.new()
+var routine
 var stalk: RefCounted
 var _settling: RefCounted
 
@@ -78,6 +79,7 @@ func set_speaking(value: bool) -> void:
 	speaking = value
 
 func _process(delta: float) -> void:
+	if routine and routine.advance(delta):return
 	_update(delta)
 
 # The route controller owns the world trajectory. It may run in physics
@@ -132,13 +134,14 @@ func _update(dt: float) -> void:
 			speak.emit()
 	_kitchen_pose(dt,lift)
 
-func _kitchen_pose(dt: float, lift: float, rest_blade := -1.0) -> void:
+func _kitchen_pose(dt: float, lift: float, rest_blade := -1.0, sample_time := -1.0, aim := Vector3.INF) -> void:
+	var pose_time:float=turn if sample_time<0. else sample_time
 	var breath := sin(time * 1.69 + 0.18 * sin(time * 0.49)) + 0.16 * sin(time * 3.38)
-	var lay := smoothstep(0.12, 0.51, turn) if rest_blade < 0.0 else rest_blade
-	var reach := smoothstep(0.52, 1.21, turn)
-	var pickup := smoothstep(1.2, 1.86, turn)
-	var spin := smoothstep(1.65, 2.86, turn)
-	var follow := smoothstep(1.53, 2.44, turn)
+	var lay := smoothstep(0.12, 0.51, pose_time) if rest_blade < 0.0 else rest_blade
+	var reach := smoothstep(0.52, 1.21, pose_time)
+	var pickup := smoothstep(1.2, 1.86, pose_time)
+	var spin := smoothstep(1.65, 2.86, pose_time)
+	var follow := smoothstep(1.53, 2.44, pose_time)
 	var yaw := lerpf(START_YAW, END_YAW, spin)
 	# A small sideways weight transfer before each step. The soles stay planted
 	# between strides because the leg solve below uses fixed floor coordinates.
@@ -149,7 +152,7 @@ func _kitchen_pose(dt: float, lift: float, rest_blade := -1.0) -> void:
 	if view and follow > 0.0:
 		# The revised head sits in front of the sternum; looking from the feet
 		# made her appear to stare over the player's shoulder at close range.
-		var offset := view.global_position - actor.to_global(Vector3(0.0,1.412,0.147))
+		var offset:Vector3 = (aim if aim.is_finite() else view.global_position) - actor.to_global(Vector3(0.0,1.412,0.147))
 		var angle := wrapf(atan2(offset.x, offset.z) - END_YAW, -PI, PI)
 		var target_yaw := clampf(angle, -0.86, 0.86)
 		var target_pitch := clampf(-atan2(offset.y, maxf(Vector2(offset.x,offset.z).length(), 0.05)), -0.32, 0.19)
@@ -159,16 +162,16 @@ func _kitchen_pose(dt: float, lift: float, rest_blade := -1.0) -> void:
 		eye_lead = Vector2(clampf(target_yaw-gaze,-0.19,0.19),clampf(target_pitch-pitch,-0.085,0.085))
 	# On the second half of the greeting she lifts the bowl towards the player,
 	# pauses, then relaxes. The head inclines independently from the torso.
-	offer = smoothstep(3.49,4.25,turn) * (1.0-smoothstep(5.14,6.94,turn))
+	offer = smoothstep(3.49,4.25,pose_time) * (1.0-smoothstep(5.14,6.94,pose_time))
 	var bend := lerpf(0.25 + 0.105 * reach, 0.104 + 0.035 * offer, pickup) + 0.011 * breath + lift * 0.012
-	var torso_yaw := (smoothstep(1.47, 2.67, turn) - spin) * (END_YAW - START_YAW) + 0.28 * gaze * follow + 0.23 * (reach - pickup)
+	var torso_yaw := (smoothstep(1.47, 2.67, pose_time) - spin) * (END_YAW - START_YAW) + 0.28 * gaze * follow + 0.23 * (reach - pickup)
 	var spine := Basis(Vector3.UP, torso_yaw * 0.48) * Basis(Vector3.RIGHT, bend * 0.52)
 	var chest := Basis(Vector3.UP, torso_yaw) * Basis(Vector3.RIGHT, bend) * Basis(Vector3.BACK,0.02*sin(time*0.68)*pickup)
 	_set_rotation("spine", Basis.IDENTITY, spine)
 	_set_rotation("chest", spine, chest)
-	var nod := 0.061*exp(-pow((turn-3.03)/0.22,2.0)) - 0.035*exp(-pow((turn-4.19)/0.31,2.0))
+	var nod := 0.0 if aim.is_finite() else 0.061*exp(-pow((pose_time-3.03)/0.22,2.0)) - 0.035*exp(-pow((pose_time-4.19)/0.31,2.0))
 	var hy := (follow - spin) * (END_YAW - START_YAW) + gaze * follow + 0.18 * (reach - pickup) + 0.011*sin(1.39*time)
-	if requested and turn>=0.:hy-=.19*smoothstep(0.,.49,.68-listen)*(1.-smoothstep(.16,.95,turn))
+	if requested and sample_time<0. and pose_time>=0.:hy-=.19*smoothstep(0.,.49,.68-listen)*(1.-smoothstep(.16,.95,pose_time))
 	var hx := lerpf(0.55 + 0.02 * sin(time * 0.93), pitch + nod + 0.018 + 0.007*breath, follow)
 	var neck := Basis(Vector3.UP, lerpf(torso_yaw, hy, 0.41)) * Basis(Vector3.RIGHT, lerpf(bend, hx, 0.4))
 	var head := Basis(Vector3.UP, hy) * Basis(Vector3.RIGHT, hx) * Basis(Vector3.BACK, 0.019 * sin(time * 0.78) + 0.027 * follow + 0.041 * offer)
@@ -196,7 +199,7 @@ func _kitchen_pose(dt: float, lift: float, rest_blade := -1.0) -> void:
 		var palm := Basis(Vector3.UP,-s*(0.23+0.14*reach)) * Basis(Vector3.RIGHT,angle) * Basis(Vector3.BACK,-s*twist)
 		_set_rotation("hand" + suffix, fore, palm)
 		_fingers(suffix,s,lerpf(1.0 if side == -1 else 0.36, 0.45,reach)-0.26*sin(PI*reach))
-		_step(suffix,side,yaw)
+		_step(suffix,side,yaw,pose_time)
 	_expression(dt,follow)
 
 # Delta transforms here are relative to the imported global rest pose, not the
@@ -228,8 +231,8 @@ func _solve(upper: String, lower: String, end: String, suffix: String, a: Vector
 	_set_rotation(lower+suffix,first,second)
 	return second
 
-func _step(suffix: String, side: int, yaw: float) -> void:
-	var step_t := turn-1.5-(0.32 if side == 1 else 0.0)
+func _step(suffix: String, side: int, yaw: float, pose_time:float) -> void:
+	var step_t := pose_time-1.5-(0.32 if side == 1 else 0.0)
 	var step1 := smoothstep(0.0,0.42,step_t)
 	var step2 := smoothstep(0.71,1.14,step_t)
 	var t := step1 * 0.45 + step2 * 0.55

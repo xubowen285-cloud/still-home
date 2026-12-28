@@ -167,5 +167,6 @@ func build(v):
 	_v=v
 	_store(Vector3(7.5,0,36.))
 	_garage(Vector3(-9.,0,17.))
+	if v.g.get('shop_shock'):v.g.shop_shock.setup(v,self)
 	_flush()
 	_v=null

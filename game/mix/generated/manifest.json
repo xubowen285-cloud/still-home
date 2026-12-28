@@ -1,5 +1,7 @@
 {
   "clips": {
+    "ticket_flip": ["ticket_flip.wav"],
+    "ticket_punch": ["ticket_punch.wav"],
     "wind": [
       "wind_01.wav"
     ],

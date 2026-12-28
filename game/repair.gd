@@ -37,6 +37,9 @@ func hint()->String:
 	open=false
 	return ''
 func use():
+	var previous=cursor
+	hint()
+	if cursor!=previous:return
 	if cursor=='ticket':
 		g.trace.repair_slip=true;g.hud.say('是奶奶的字。去修车铺取手电。开关上缠着红线，筒尾刻着月牙。',5.8)
 	elif cursor=='row':
@@ -47,6 +50,8 @@ func input(key:int)->bool:
 	if key==KEY_L and claimed:
 		light.visible=not light.visible;g.sound.play('radio_key',-7,g.cam.global_position);return true
 	if not open or key not in [KEY_1,KEY_2,KEY_3] or g.action!='lane' or cursor!='row':return false
+	hint()
+	if cursor!='row':return false
 	if key!=KEY_2 or not g.trace.get('repair_slip',false):
 		g.sound.play('bowl',-7,ROW)
 		if g.secret:g.secret.noise(ROW,11.,'repair')

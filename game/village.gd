@@ -16,6 +16,9 @@ var clock=0.
 var day=false
 var triggered=false
 var repair=preload('res://repair.gd').new()
+var bus_ticket=preload('res://bus_ticket.gd').new()
+var court_sound=preload('res://court_sound.gd').new()
+var linen=preload('res://linen.gd').new()
 var rural_sound=preload('res://village_sound.gd').new()
 var font:=SystemFont.new()
 var addresses=[]
@@ -170,30 +173,44 @@ func build(host):
 	var street=preload('res://streetscape.gd').new();add_child(street);street.build(self)
 	var verge=preload('res://verge.gd').new();add_child(verge);verge.build(self)
 	var station=preload('res://station_detail.gd').new();add_child(station);station.build(self)
+	add_child(bus_ticket);bus_ticket.build(self)
 	add_child(repair);repair.build(self)
 	_flush()
 	var facades=preload('res://village_facades.gd').new();add_child(facades);facades.build(self)
+	var roadside=preload('res://roadside_detail.gd').new();add_child(roadside);roadside.build(self)
 	if ResourceLoader.exists('res://village_trees.gd'):
 		var trees=load('res://village_trees.gd').new();add_child(trees);trees.build(physics)
+	var courts=preload('res://village_courts.gd').new();add_child(courts);courts.build(self)
+	linen.setup(g,courts._courts.get_node('West48_Quilt'))
 	physics.rebuild_stalk()
+	court_sound.build(self)
 	rural_sound.build(self)
 	if g.get('cam') and 'quality' in g:
 		var air=preload('res://lane_air.gd').new();add_child(air);air.build(self)
+		var dust=preload('res://court_dust.gd').new();add_child(dust);dust.build(self)
 func toggle(on:bool,record_change:=true):
 	circuit=on;lamp.visible=on
 	if record_change:g.trace.yard_power=on
 	switch.rotation.x=-.76 if on else .76
 func hint():
 	cursor=''
+	var linen_hint=linen.hint()
+	if linen_hint!='':cursor='linen';return linen_hint
 	var match_hint=repair.hint()
 	if match_hint!='':cursor='repair';return match_hint
+	var bus_hint=bus_ticket.hint()
+	if bus_hint!='':cursor='route';return bus_hint
 	var p=g.cam.global_position
 	for data in [[BREAKER,'power','拉下院灯闸' if circuit else '合上院灯闸'],[NOTICE,'bus','读末班车时刻'],[Vector3(3.82,1.36,38.77),'shop','看停业牌'],[NORTH,'lane','看巷口路牌']]:
 		if p.distance_to(data[0])<2.32 and g.faces(data[0],.84):
+			if data[1]=='bus' and not bus_ticket.can_read_notice():continue
 			cursor=data[1];return 'E　'+data[2]
 	return ''
 func use():
+	if cursor=='linen':linen.use();return
 	if cursor=='repair':repair.use();return
+	if cursor=='route':bus_ticket.use();return
+	if cursor=='bus' and not bus_ticket.read_notice():return
 	if cursor=='power':
 		toggle(not circuit);g.sound.play('radio_key',-3,BREAKER)
 		if g.secret:g.secret.noise(BREAKER,8.3,'breaker')
@@ -204,12 +221,16 @@ func use():
 	g.visited['lane_'+cursor]=true
 func tick(dt):
 	clock+=dt
+	bus_ticket.tick(dt)
+	linen.tick(dt)
+	court_sound.tick(dt)
 	if g.chapter_id==6 and not day:
 		day=true
 		for node in get_children():
 			if node is Light3D:node.hide()
 	if g.sound.loaded and g.sound.buses.has('amb'):rural_sound.bus=g.sound.buses.amb
-	rural_sound.update(g.cam.global_position,dt,(.23 if g.calling else 1.) if visible and g.chapter_id in [1,2,3,6] else 0.)
+	var allow_bark:bool=not g.calling and g.hud.sub_left<=0. and g.sound.duck<=.01
+	rural_sound.update(g.cam.global_position,dt,(.23 if g.calling else 1.) if visible and g.chapter_id in [1,2,3,6] else 0.,allow_bark)
 	if g.chapter_id!=1:
 		if repair.light.visible:repair.light.hide()
 		return

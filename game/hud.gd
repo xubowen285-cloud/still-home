@@ -189,11 +189,12 @@ func _draw():
 			elif sel==10:text('调整边缘平滑和阴影精度，保持原生分辨率。',Vector2(975,865),26,MUTED,ui)
 	elif g.mode=='play':
 		if not phone:
+			var showing_ticket:bool=g.chapter_id==1 and g.village.switch!=null and g.village.bus_ticket.unfolded
 			if not g.locked and not (g.secret and g.secret.mode=='caught'):g.stride.paint(self)
 			if g.secret:g.secret.paint(self,c)
 			if g.part and g.part.has_method('paint'):g.part.paint(self,c)
 			if g.save_error:text('进度未能写入磁盘',Vector2(86,size.y-66),24,PAPER,ui)
-			if hint!='':
+			if hint!='' and not showing_ticket:
 				draw_arc(c,4,0,TAU,24,Color(PAPER,.5),1.15,true)
 				if g.secret:
 					var w=ui.get_string_size(hint,HORIZONTAL_ALIGNMENT_LEFT,-1,24).x+48
@@ -201,14 +202,14 @@ func _draw():
 					box(Rect2(c.x-w/2,y-32,w,49),Color(.004,.008,.012,.61),5)
 					text(hint,Vector2(c.x,y),24,PAPER,ui,true)
 				else:text(hint,Vector2(c.x,c.y+168),27,PAPER,ui,true)
-			elif call=='' and not g.locked:draw_circle(c,2.0,Color(PAPER,0.53))
+			elif call=='' and not g.locked and not showing_ticket:draw_circle(c,2.0,Color(PAPER,0.53))
 			if call!='':
 				text(call,Vector2(c.x,96),26,PAPER,ui,true)
 			if chapter>0:
 				var alpha=clampf(minf(chapter,5.5-chapter)*1.6,0,1)
 				text(g.chapter_title(),Vector2(97,139),44,Color(PAPER,alpha))
 				draw_line(Vector2(100,164),Vector2(168,164),Color(RED,alpha),3)
-			if show_help>0:
+			if show_help>0 and not showing_ticket:
 				text('W A S D  走动　　Shift  奔跑　　鼠标  环顾　　右键  细看　　Tab  短信　　H  线索　　Esc  暂停',Vector2(c.x,size.y-55),24,Color(PAPER,minf(show_help,1)),ui,true)
 			if sub_left>0:
 				var a=clampf(minf(sub_left,sub_total-sub_left)*6.0,0,1)

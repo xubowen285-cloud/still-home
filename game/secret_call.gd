@@ -111,7 +111,7 @@ func _phone(dt:float):
 	if prev<ask and dial_time>=ask:
 		g.sound.play('father');g.hud.say('爸　「她看见你打电话了吗？」',g.sound.length('father')+1.1);_log('question')
 	if prev<reply and dial_time>=reply:
-		g.sound.play('vo_v27_seen_023' if exposure else 'vo_v27_023');g.hud.say('「她刚才看见了……」' if exposure else '「没有。」',1.62);_log('reply');noise(g.body.position,3.75,'answer')
+		g.sound.play('vo_v27_seen_023' if exposure else 'vo_v27_023');g.hud.say('「她刚才看见了……」' if exposure else '「没有。」',1.80 if exposure else 1.62);_log('reply');noise(g.body.position,3.75,'answer')
 	if prev<second and dial_time>=second:
 		g.sound.play('father2');g.hud.say('爸　「先别让她知道。你就当……什么都没看见。」',g.sound.length('father2')+.63)
 	if prev<close and dial_time>=close:
@@ -286,7 +286,7 @@ func hint()->String:
 		if not g.gate_open:return 'Shift　跑　　绕开她的视线，找遮挡蹲下'
 		if _at_gate() and g.gate_open:return 'R　掩门　　沿墙躲到一边'
 		return 'Shift　跑　　出院门后回身按 R 掩门，或绕进堂屋'
-	if mode=='lost' or alert:return '脚步在往东绕。别守在门边。' if crouch and not g.gate_open and feet.x>3. and feet.z<8. else '别再发出声音' if crouch else 'C　蹲下　　找东西挡住自己'
+	if mode=='lost' or alert:return '别再发出声音' if crouch else 'C　蹲下　　找东西挡住自己'
 	if g.answered:
 		if g.supper_called:return '进堂屋，去电视旁的饭桌'
 		if not g.gate_open and _at_gate():return 'R　推开院门'
@@ -294,6 +294,22 @@ func hint()->String:
 	if _at_gate():return ('R　掩上院门' if g.gate_open else 'R　推开院门')+'　　 F　给爸打电话'
 	if elapsed<11. or mode=='listen':return 'F　给爸打电话　　 C　蹲下　　 Q　扔石子引开她'
 	return ('F　重新拨号' if tried else 'F　给爸打电话')+('　　 C　起身' if crouch else '')
+# Use the latest playing slipper after portal routing. No hidden actor coordinates.
+func _step_caption()->String:
+	var newest:=-1
+	var offset:=Vector3.ZERO
+	for s in g.sound.slots:
+		if s.spec.get('id','') not in ['slipper','slipper_fast'] or not s.player.playing:continue
+		if s.order<=newest or s.player.volume_db< -22. or s.lp.cutoff_hz<2200.:continue
+		newest=s.order
+		offset=s.player.global_position-g.cam.global_position
+	if newest<0:return ''
+	var right:Vector3=_flat(g.cam.global_basis.x).normalized()
+	var front:=Vector3.UP.cross(right)
+	var x:=offset.dot(right);var z:=offset.dot(front)
+	if absf(x)+absf(z)<.20:return '脚步声就在近处。'
+	var side:=('右侧' if x>0. else '左侧') if absf(x)>absf(z) else ('前方' if z>0. else '身后')
+	return side+'有脚步声。'
 func paint(h,c):
 	if mode=='caught':
 		var a=smoothstep(.06,.58,age);h.draw_rect(Rect2(Vector2.ZERO,h.size),Color(.01,.008,.007,.96*a))
@@ -307,6 +323,6 @@ func paint(h,c):
 	var line=''
 	if warning>0.:line='她停下来了。'
 	elif mode=='search' and alert:line='她在找你。'
-	elif mode=='return' and age<2.4:line='脚步声远了。'
+	elif g.calling or alert or mode=='return':line=_step_caption()
 	elif signal_cooldown>10.6 and lure_time<=0.:line='石子落地了。'
 	if line!='':h.text(line,Vector2(c.x,147),25,h.MUTED,h.serif,true)

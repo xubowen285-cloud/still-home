@@ -177,7 +177,12 @@ func tick(dt:float):
 	if beat(6.6) or beat(42.) or beat(101.):g.sound.play('bird',-8.)
 	if beat(21.):g.hud.say('爸　「这条路，你小时候总说坐得头晕。」',4.)
 	if beat(54.):g.hud.say('爸　「你再眯一会儿。到了我叫你。」',4.)
-	if beat(107.):g.hud.say('路边那排树，已经长得这么高了。',4.)
+	if beat(107.) and g.hud.sub_left<=0.:
+		if g.trace.get('bus_stamp_compared',false)==true:
+			g.sound.play('ticket_punch',-10.,Vector3.ZERO,.76)
+			g.hud.say('票背多了行小字。「早到五分钟的那个，也喊我奶奶。」',5.5)
+		else:
+			g.hud.say('路边那排树，已经长得这么高了。',4.)
 	if beat(135.):g.hud.say('爸　「前面靠一下。早上买了包子。」',3.8)
 	if beat(141.35):g.sound.play('bag',-5.,cabin.position+Vector3(-.15,.685,-.27))
 	if beat(143.):g.hud.say('爸　「手上还有油，袖子别……」' if changed else '爸　「手上还有油，袖子别沾上了。」',3.)

@@ -5,13 +5,14 @@
 ```sh
 godot --headless --path game --import
 godot --headless --path game --fixed-fps 30 -- --night-test --book --low
-godot --headless --path game --fixed-fps 30 -- --walk-test --quiet --mark --village --full --long --low
+godot --headless --path game --fixed-fps 30 -- --walk-test --quiet --mark --village --ticket --linen --revisit --full --long --low
 godot --headless --path game --fixed-fps 30 -- --walk-test --escape --full --short --low
 godot --headless --path game --fixed-fps 30 -- --walk-test --caught --low
 ```
 
 | 用例 | 通过时应看到的记录 |
 | --- | --- |
+| 车票推理、西巷折返、商店二访 | `PASS TICKET`、`PASS WEST`、`PASS SHOP` |
 | 存档、历史和重开 | `PASS BOOK` |
 | 经村路进入，避开视线，重拨并完成长路线 | `PASS SECRET route=quiet seen=false` 和 `PASS NIGHT outcome=false` |
 | 暴露后逃脱，完成另一结局 | `PASS SECRET route=escape seen=true` 和 `PASS NIGHT outcome=true` |
@@ -26,3 +27,7 @@ godot --headless --path game --fixed-fps 30 -- --walk-test --caught --low
 - Blender 母版位于 `art/models` 和 `art/src/radio`。保留相对目录结构，以便读取外部贴图。`art/models` 下的童年场景、老宅、主角和奶奶 GLB 也复用相邻目录中的贴图。需要单独传模型时，请在 Blender 中重新导出带内嵌贴图的 GLB。
 - 音频重建工具分为两类。`tools/audio/public_audio.py` 只依赖 Python 标准库，运行会覆盖 `game` 中对应的公开音轨。`audio/src` 的环境声制作脚本使用 NumPy 和 SciPy。历史试音脚本依赖未公开原声，运行游戏无需执行它们。
 - `art/tour`、`audio/godot` 和各组的测试小工程为制作辅助资料。它们依赖各自的制作环境，首次试玩请选择 `game/project.godot`。
+
+车票逻辑可单独运行 1,000 组随机操作。测试把角色放到线路图前，检查误按、暂停、收票重开和纠正票戳。全篇随机压力与真人体验仍需另测。
+
+    godot --headless --path game --fixed-fps 30 --script ../tools/qa/ticket_sequences.gd -- --low
