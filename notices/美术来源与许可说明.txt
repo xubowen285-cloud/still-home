@@ -1,0 +1,50 @@
+《她还在家 · 回家》第一章
+美术来源与引擎许可说明
+
+本记录对应 2026 年 12 月 27 日核对的 Windows 试玩工程。所列许可分别适用于对应的引擎、组件与素材，不能据此推定整款游戏采用相同许可。
+
+一、引擎与第三方组件
+
+本版使用 Godot Engine 4.5.1-stable（official）。
+引擎版本标识为 f62fdbde15035c5576dad93e586201f4d41ef0cb。
+
+Godot-MIT.txt 保留了本机引擎提供的 MIT 许可全文及原版权声明。Godot-Third-Party.txt 收录引擎提供的 95 个组件条目、99 组文件与版权记录以及 17 份许可文本。清单覆盖引擎所列的多个平台，部分组件可能未用于本 Windows 包。
+
+二、场景与道具
+
+项目使用 Blender 和本地建模脚本制作老宅、院落、堂屋、灶房、村道、农具和收录机等模型。工程包含生成搪瓷图案、老日历、纸张、门联及部分表面材质的脚本，也包含用角色和场景渲染遗像及电视画面的流程。
+
+堂屋材料使用了 Poly Haven 的六套扫描材质。工程保存的来源清单均标注 CC0 1.0。六套材料对应的 18 份源贴图与本地清单中的文件校验值一致。场景使用了其中的部分颜色、法线及表面属性贴图。
+
+竹皮             https://polyhaven.com/a/bamboo_veneer
+细纹木材         https://polyhaven.com/a/fine_grained_wood
+上漆樱桃木       https://polyhaven.com/a/lacquered_cherry_wood
+粗亚麻布         https://polyhaven.com/a/rough_linen
+锈蚀金属         https://polyhaven.com/a/rusty_metal_02
+磨损木桌         https://polyhaven.com/a/wood_table_worn
+许可来源         https://polyhaven.com/license
+
+三、角色
+
+奶奶等角色以 MakeHuman 人体网格、形态数据、骨骼、眼睛、毛发、服装及皮肤材料为基础。制作过程中对角色形态、衣料、皮肤、发色及动作等进行了调整。参与场景渲染的角色与游戏中直接加载的角色范围可能不同。
+
+MakeHuman Team
+Copyright (C) 2020 Data Collection AB, Joel Palmius, Jonas Hauquier
+部分形态数据的原始版权记录为 Copyright (C) 2014 Manuel Bastioni。
+部分权重数据的版权记录为 (c) 2021 Data Collection AB, Joel Palmius, Jonas Hauquier。
+
+MakeHuman-LICENSE.txt 为项目保留的 MakeHuman 总说明，区分程序代码与随附图形资产。原说明提到的 LICENSE.ASSETS.md 在本目录中以 MakeHuman-CC0.txt 的文件名保存，内容保持原样。总说明中的代码许可引用针对 MakeHuman 程序源代码。
+
+核对时，基础网格、形态、眼球、骨骼等文件与本地保存的 makehumancommunity/makehuman 仓库文件树记录相符。文件树标识为 a8bc2d54ff0ac92e78ff71431b1023eda42bf482。
+
+其余眉毛、睫毛、头发、衣物及皮肤等来源可追溯到本地 MakeHuman 资源包。核对了对应的网格、服装或材质文件中的 CC0 声明，以及材质文件指向的贴图。资源包 SHA-256 为 b542127a8e25547c7c29c19f2d1d2adb9a664c80396ecd694095dbc8028a0107。该包的原始下载地址及上游完整版本未独立核实。
+
+四、字体与核对范围
+
+门联、日历和磁带标签等贴图在制作时调用了 Windows 本机字体。界面通过系统字体名称请求字体。核对时未在游戏工程中发现独立的 TTF、TTC、OTF 或 WOFF 字体文件。尚未逐项核实制图字体的具体授权范围。
+
+本说明依据本地模型、制作脚本、素材文件、资源清单及引擎内置声明整理。未逐项核对导出包中的每个文件，也未审查道具上的名称、商标或后续新增素材。配音、音乐和其他声音素材的来源不在本说明的核对范围内。
+
+五、0.1.1 夜景试玩版补充
+
+本版采用新版老宅和奶奶模型。建模组说明，角色脸部贴图由项目生成的原创人像参考烘焙到模型，堂屋遗像及电视画面由三维场景渲染。模型校验值随开发目录内的 0.1.1 版本清单保存。奶奶在灶房穿着的素布上衣与围裙由本项目的运行时脚本重新塑形、生成及着色。场景浮尘用项目内的粒子着色器绘制。
