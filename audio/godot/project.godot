@@ -1,0 +1,11 @@
+config_version=5
+
+[application]
+config/name="她还在家 · 独立音频验证"
+config/features=PackedStringArray("4.5")
+
+[audio]
+driver/mix_rate=48000
+
+[rendering]
+renderer/rendering_method="gl_compatibility"

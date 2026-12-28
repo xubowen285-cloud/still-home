@@ -1,0 +1,7 @@
+config_version=5
+[application]
+config/name="她还在家 C605 车辆独立验证"
+[audio]
+driver/mix_rate=48000
+[rendering]
+renderer/rendering_method="gl_compatibility"
