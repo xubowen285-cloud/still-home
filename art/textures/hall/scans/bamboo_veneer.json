@@ -1,0 +1,22 @@
+{
+  "source": "https://polyhaven.com/a/bamboo_veneer",
+  "license": "CC0 1.0",
+  "terms": "https://polyhaven.com/license",
+  "files": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bamboo_veneer/bamboo_veneer_diff_2k.jpg",
+      "md5": "fa0e742547faf21baa35455528d03da5",
+      "size": 2086606
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bamboo_veneer/bamboo_veneer_nor_gl_2k.jpg",
+      "md5": "4fec9f8041a4f6ca457ec1983ef9fdc5",
+      "size": 1229290
+    },
+    "arm": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bamboo_veneer/bamboo_veneer_arm_2k.jpg",
+      "md5": "cb13569c33ac0d431c277ebc4870bc21",
+      "size": 2820835
+    }
+  }
+}

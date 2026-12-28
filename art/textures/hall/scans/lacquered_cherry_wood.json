@@ -1,0 +1,22 @@
+{
+  "source": "https://polyhaven.com/a/lacquered_cherry_wood",
+  "license": "CC0 1.0",
+  "terms": "https://polyhaven.com/license",
+  "files": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/lacquered_cherry_wood/lacquered_cherry_wood_diff_2k.jpg",
+      "md5": "abffe0901084d6e0ef2455331e08cce7",
+      "size": 2694321
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/lacquered_cherry_wood/lacquered_cherry_wood_nor_gl_2k.jpg",
+      "md5": "6917d694b4b79e49aa3379566231099e",
+      "size": 667293
+    },
+    "arm": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/lacquered_cherry_wood/lacquered_cherry_wood_arm_2k.jpg",
+      "md5": "9c84e195fd57b8678740a75845036c43",
+      "size": 2878924
+    }
+  }
+}

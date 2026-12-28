@@ -1,0 +1,22 @@
+{
+  "source": "https://polyhaven.com/a/wood_table_worn",
+  "license": "CC0 1.0",
+  "terms": "https://polyhaven.com/license",
+  "files": {
+    "Diffuse": {
+      "size": 3108339,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_worn/wood_table_worn_diff_2k.jpg",
+      "md5": "44d2440f1581401e0ea65133c0e11d79"
+    },
+    "nor_gl": {
+      "size": 3142587,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_worn/wood_table_worn_nor_gl_2k.jpg",
+      "md5": "855386aa1a252bfbf13116047e9e9915"
+    },
+    "arm": {
+      "size": 3298102,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table_worn/wood_table_worn_arm_2k.jpg",
+      "md5": "de5f54ee964ec9748466a8d7ba5e1a2b"
+    }
+  }
+}
