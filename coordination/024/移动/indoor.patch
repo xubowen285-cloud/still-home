@@ -1,0 +1,29 @@
+--- a/game/main.gd
++++ b/game/main.gd
+@@ -524,5 +524,17 @@
+ func later(seconds:float):return get_tree().create_timer(seconds,false).timeout
+ 
++# Use room footprints independently of story triggers and sound loading.
++func _outdoors(p:Vector3) -> bool:
++	if chapter_id==4 and part and part.state=='bedroom':return false
++	# Homestead wall centres in world X/Z. The porch and east passage are outside.
++	if absf(p.x)<=3.72 and p.z>=-4.92 and p.z<=.12:return false
++	if p.x>=-5.02 and p.x<=-2.05 and p.z>=1.0 and p.z<=5.5:return false
++	# village._home records [x, z, width, depth, open, sign].
++	for lot in village.addresses:
++		if lot[4] and absf(p.x-lot[0])<=lot[2]*.5 and absf(p.z-lot[1])<=lot[3]*.5:
++			return false
++	return true
++
+ func _physics_process(dt):
+ 	if mode!='play' or hud.phone or locked or changing:return
+ 	var axis=Vector2(float(Input.is_physical_key_pressed(KEY_D))-float(Input.is_physical_key_pressed(KEY_A)),float(Input.is_physical_key_pressed(KEY_S))-float(Input.is_physical_key_pressed(KEY_W))).limit_length()
+@@ -532,7 +544,7 @@
+ 	var crossing=part.get('escape') if chapter_id==3 and part else null
+ 	var tape_low=chapter_id==4 and part and part.puzzle and part.puzzle.crouch
+ 	var low=(secret and secret.crouch) or (crossing and crossing.crouch) or tape_low
+-	var outdoor=body.position.z>1.3 and (body.position.x> -1.92 or body.position.z>5.6 or body.position.x< -5.1)
++	var outdoor=_outdoors(body.position)
+ 	var run=test_sprint if testing else Input.is_physical_key_pressed(KEY_SHIFT)
+ 	var zoom=Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT) and not testing
+ 	var pace=stride.speed(axis,run and not zoom,low,outdoor,calling)

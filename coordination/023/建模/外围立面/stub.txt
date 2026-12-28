@@ -1,0 +1,10 @@
+extends Node3D
+var addresses=[]
+var parts=[]
+var blocks=[]
+func _piece(at:Vector3,size:Vector3,key:String,angle:=Vector3.ZERO):
+	parts.append([[at.x,at.y,at.z],[size.x,size.y,size.z],key,[angle.x,angle.y,angle.z]])
+func _solid(at:Vector3,size:Vector3,key:String):
+	blocks.append(at);_piece(at,size,key)
+func _letters(a,b,c,d):pass
+func _glow(a,b,c,d):pass

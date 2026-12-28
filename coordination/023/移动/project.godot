@@ -1,0 +1,10 @@
+config_version=5
+
+[application]
+config/name="StillHome-StrideQA-023"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="StillHome-StrideQA-023"
+boot_splash/show_image=false
+
+[debug]
+file_logging/enable_file_logging=false

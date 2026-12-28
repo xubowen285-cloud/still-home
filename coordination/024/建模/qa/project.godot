@@ -1,0 +1,7 @@
+; Private headless check only. Keep this directory outside the actual game.
+config_version=5
+[application]
+config/name="T024LocalCheck"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+

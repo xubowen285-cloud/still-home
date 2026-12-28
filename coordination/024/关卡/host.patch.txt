@@ -1,0 +1,42 @@
+--- a/game/village.gd
++++ b/game/village.gd
+@@ -17,4 +17,5 @@
+ var triggered=false
+ var repair=preload('res://repair.gd').new()
++var bus_ticket=preload('res://bus_ticket.gd').new()
+ var rural_sound=preload('res://village_sound.gd').new()
+ var font:=SystemFont.new()
+@@ -171,4 +172,5 @@
+ 	var verge=preload('res://verge.gd').new();add_child(verge);verge.build(self)
+ 	var station=preload('res://station_detail.gd').new();add_child(station);station.build(self)
++	add_child(bus_ticket);bus_ticket.build(self)
+ 	add_child(repair);repair.build(self)
+ 	_flush()
+@@ -186,4 +188,6 @@
+ 	var match_hint=repair.hint()
+ 	if match_hint!='':cursor='repair';return match_hint
++	var bus_hint=bus_ticket.hint()
++	if bus_hint!='':cursor='route';return bus_hint
+ 	var p=g.cam.global_position
+ 	for data in [[BREAKER,'power','拉下院灯闸' if circuit else '合上院灯闸'],[NOTICE,'bus','读末班车时刻'],[Vector3(3.82,1.36,38.77),'shop','看停业牌'],[NORTH,'lane','看巷口路牌']]:
+@@ -193,4 +197,6 @@
+ func use():
+ 	if cursor=='repair':repair.use();return
++	if cursor=='route':bus_ticket.use();return
++	if cursor=='bus':bus_ticket.read_notice()
+ 	if cursor=='power':
+ 		toggle(not circuit);g.sound.play('radio_key',-3,BREAKER)
+@@ -203,4 +209,5 @@
+ func tick(dt):
+ 	clock+=dt
++	bus_ticket.tick(dt)
+ 	if g.chapter_id==6 and not day:
+ 		day=true
+--- a/game/main.gd
++++ b/game/main.gd
+@@ -506,4 +506,5 @@
+ 		return
+ 	if key and village.switch and village.repair.input(key):return
++	if key and village.switch and village.bus_ticket.input(key):return
+ 	if secret and secret.input(key):return
+ 	if e is InputEventMouseMotion and not testing:

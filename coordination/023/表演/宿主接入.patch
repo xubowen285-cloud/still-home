@@ -1,0 +1,142 @@
+--- a/game/main.gd
++++ b/game/main.gd
+@@ -495,6 +495,8 @@
+ 	if Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT) and not testing:pace*=.55
+ 	if calling:pace*=.78
+ 	if secret:pace=secret.pace(axis,dt,pace)
++	var crossing=part.escape if chapter_id==3 and part else null
++	if crossing and crossing.crouch:pace=minf(pace,.54)
+ 	var flat=Vector2(body.velocity.x,body.velocity.z).move_toward(Vector2(v.x,v.z)*pace,dt*7.0)
+ 	body.velocity=Vector3(flat.x,-2.1 if body.is_on_floor() else body.velocity.y-12.0*dt,flat.y)
+ 	var prev=body.position
+@@ -504,7 +506,8 @@
+ 	walk+=moved*5.1
+ 	if step_dist>.61:
+ 		step_dist-=.61
+-		if secret:
++		if crossing:crossing.footstep()
++		elif secret:
+ 			secret.footstep()
+ 			if secret.crouch:sound.play('step_wood' if body.position.z<.25 else 'step_cement',-21.,body.position+Vector3.UP*.11,.87)
+ 			else:sound.step(body.position.z<.25)
+@@ -530,6 +533,7 @@
+ 		part.tick(dt)
+ 		return
+ 	var height=.805 if secret and secret.crouch else 1.61
++	if chapter_id==3 and part and part.escape and part.escape.crouch:height=.52
+ 	head.position.y=move_toward(head.position.y,height+roll*.022*sin(walk*2.0)+.003*sin(elapsed*2.5)-bow*.08,3.6*dt)
+ 	head.rotation.x=pitch-bow*.19
+ 	cam.rotation.z=.005*roll*sin(walk)
+--- a/game/supper.gd
++++ b/game/supper.gd
+@@ -20,6 +20,15 @@
+ var step:int=0
+ var busy:float=0.
+ var wake:=false
++var escape
++
++func _physics_process(dt:float):
++	if escape:escape.tick(dt)
++
++func cleanup():
++	if escape:escape.cleanup()
++	super.cleanup()
++
+ var chapter_index:=0
+ var elapsed:=0.
+ var anim:=0.
+@@ -87,6 +96,8 @@
+ 	return delta.length()<reach and -g.cam.global_basis.z.dot(delta.normalized())>cosine
+ 
+ func available():
++	if escape:return false
++	if wake and step==5:return busy<=0 and g.body.position.z> -3.3 and sees(corpse.mark.global_position,1.79,.94)
+ 	if busy>0 or step>=8:return false
+ 	if not wake and step==5 and g.locked:return true
+ 	if g.body.position.z>.04:return false
+@@ -99,9 +110,11 @@
+ 	return ''
+ 
+ func guide():
++	if escape:escape.guide();return
+ 	if step<8 and busy<=0:g.hud.say(GUIDES[chapter_index][step],3.3)
+ 
+ func use():
++	if escape:return
+ 	if busy>0 or step>=8:return
+ 	if not available():
+ 		match extra():
+@@ -122,6 +135,7 @@
+ 	start_action()
+ 
+ func handle(e:InputEvent)->bool:
++	if escape:return escape.handle(e)
+ 	if (e is InputEventKey and e.keycode in [KEY_E,KEY_SPACE,KEY_ENTER]) or (e is InputEventMouseButton and e.button_index==MOUSE_BUTTON_LEFT):
+ 		if not e.pressed:held=false
+ 	return false
+@@ -132,6 +146,7 @@
+ 	if wake and step==4 and busy<=0:open_lid(0.)
+ 
+ func paint(h,c:Vector2):
++	if escape:escape.paint(h,c);return
+ 	if hold>0 and busy<=0:h.draw_arc(c,19,-PI/2,-PI/2+TAU*hold/threshold,40,Color('edcf92'),3,true)
+ 
+ func audio(id:String,at:Vector3,db:float=-5):
+@@ -154,7 +169,14 @@
+ 			1:audio('oil',OIL)
+ 			2:audio('window',WINDOW)
+ 			3:audio('wood_tick',DOOR)
+-			5:g.trace.burn=true
++			5:
++				g.trace.burn=true
++				step=6
++				busy=0.
++				g.locked=false
++				escape=preload('res://wake_escape.gd').new()
++				escape.begin(self)
++				return
+ 			6:audio('chopsticks',HAND)
+ 			7:audio('keys',HAND)
+ 	else:
+@@ -181,6 +203,7 @@
+ 	g.cam.fov=lerpf(old_fov,fov,mix)
+ 
+ func tick(dt:float):
++	if escape:return
+ 	elapsed+=dt
+ 	if step>=8:return
+ 	if tv_on:
+@@ -426,12 +449,6 @@
+ 		4:
+ 			open_lid(1)
+ 			if once('breath',.42):g.hud.say('先看见的，是她搭在身上的那只手。',2.7)
+-		5:
+-			var inspect:=smoothstep(1.65,2.88,anim)
+-			var at:Vector3=corpse.mark.global_position
+-			focus(Vector3(2.19,1.337,-3.302).lerp(Vector3(1.985,1.485,-3.205),inspect),at.lerp(Vector3(1.91,.94,-3.69),inspect),lerpf(34,46,inspect))
+-			if once('scar',.62):g.hud.say('右手背，月牙形的旧烫伤。刚才在灶房里，我见过。',3.56)
+-			if once('click',3.03):audio('chopsticks',HAND,-2)
+ 		6:
+ 			focus(Vector3(-1.214,1.386,-1.638),FACE.lerp(HAND,offer*.59),40)
+ 			if once('ask',.39):
+--- a/game/supper_actor.gd
++++ b/game/supper_actor.gd
+@@ -1,6 +1,8 @@
+ extends "res://grandma.gd"
+ # The same performer is posed independently at the supper table and in the coffin.
+ var still := false
++var wake_yaw:=INF
++var wake_look:=0.
+ var sticks:Node3D
+ var mark:Node3D
+ var seat := Vector3(-1.38,-.14,-2.73)
+@@ -104,6 +106,9 @@
+ 	if view:look=actor.to_local(view.global_position)-Vector3(0,1.39,.19)
+ 	var yaw:=lerpf(clampf(atan2(look.x,look.z),-.78,.78),-1.12,turn_tv)*(1.0-up)
+ 	var tilt:=lerpf(.23,-.23,talk)+.22*touch+.13*eating+.44*up-.18*turn_tv+.025*sin(time*2.3)
++	if is_finite(wake_yaw):
++		yaw=wake_yaw
++		tilt=lerpf(tilt,-.17,wake_look)
+ 	var neck:=Basis(Vector3.UP,yaw*.45)*Basis(Vector3.RIGHT,(lean+tilt)*.5)
+ 	var head:=Basis(Vector3.UP,yaw)*Basis(Vector3.RIGHT,tilt)*Basis(Vector3.BACK,.03+.02*sin(time))
+ 	_set_rotation('neck',chest,neck)

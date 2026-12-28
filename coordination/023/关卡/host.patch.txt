@@ -1,0 +1,88 @@
+--- a/game/tape.gd
++++ b/game/tape.gd
+@@ -36,4 +36,5 @@
+ var focus := Vector3.ZERO
+ var checked := false
++var puzzle = preload("res://tape_puzzle.gd").new(self)
+ 
+ func setup(host, _chapter:int):
+@@ -282,4 +283,5 @@
+ func _need() -> String:
+ 	if state=='hall':return '堂屋西墙，老电视。'
++	if found.has('tape'):return '可带回堂屋放映，也可以先翻看床边和柜里的旧物。'
+ 	if not open:return '靠窗的木柜。握着铜把手，向上推。'
+ 	for id in CLUES:
+@@ -288,4 +290,5 @@
+ 
+ func guide():
++	if puzzle.guide():return
+ 	if state=='film':g.hud.say('空格暂停或继续，按住 R 倒带。',2.7)
+ 	elif state=='after':g.hud.say('去小时候睡的床边。',2.4)
+@@ -293,4 +296,5 @@
+ 
+ func handle(e:InputEvent) -> bool:
++	if puzzle.handle(e):return true
+ 	if e is InputEventKey and e.keycode==KEY_R and state=='film':
+ 		if e.pressed and not rewind:g.sound.play('radio_key',-7.,TV)
+@@ -302,4 +306,5 @@
+ 
+ func use():
++	if puzzle.use():return
+ 	if state=='after':
+ 		state='done'
+@@ -332,5 +337,5 @@
+ 				peek=2.15
+ 		'door':
+-			if found.size()<4:guide();return
++			if not found.has('tape'):g.hud.say('录像带还在玻璃柜里。',2.6);return
+ 			g.sound.play('door_open',-6.)
+ 			room.hide()
+@@ -377,4 +382,5 @@
+ 	elapsed+=dt
+ 	idle+=dt
++	if puzzle.tick(dt):return
+ 	if state in ['hall','bedroom']:
+ 		if open and opening<1.:
+@@ -392,6 +398,6 @@
+ 		if rewind:
+ 			seconds=maxf(0.,seconds-3.25*dt)
+-			checked=true
+-		elif not paused:seconds+=dt
++			checked=checked or seconds<puzzle.furthest
++		elif not paused:seconds=minf(19.5,seconds+dt)
+ 		player.pitch_scale=1.75 if rewind else 1.0
+ 		player.volume_db=-23. if paused and not rewind else -10.
+@@ -407,8 +413,11 @@
+ 		g.cam.fov=lerpf(origin_fov,39.,w)
+ 		if seconds>=19.5:
++			if puzzle.played:
++				paused=true
++				return
+ 			player.stop()
+ 			state='voice'
+ 			# V09 is the living-room doorway, outside the recording.
+-			g.sound.play('vo_v09',0.,Vector3(.43,1.47,-.41))
++			g.sound.play('vo_v09',0.,puzzle.mouth())
+ 			g.hud.say('「长大了，就想起来了？」',3.4)
+ 	elif state=='voice':
+@@ -419,11 +428,11 @@
+ 			g.cam.fov=lerpf(g.cam.fov,origin_fov,w)
+ 			if seconds>=20.7:g.locked=false
+-		if seconds>=22.31:
++		if seconds>=maxf(22.31,19.5+g.sound.length('vo_v09')):
+ 			g.sound.play('scratch',-2.,g.body.position+Vector3(1.4,.63,-.6))
+-			state='after'
+-			g.hud.hint='E　去童年卧室'
++			puzzle.end_first_play()
+ 	elif state=='after':g.hud.hint='E　去童年卧室'
+ 
+ func paint(h,c:Vector2):
++	if puzzle.paint(h,c):return
+ 	if state=='film' and seconds>=.78:
+ 		var status:='◀◀  REW' if rewind else ('Ⅱ  PAUSE' if paused else '▶  PLAY')
+@@ -437,4 +446,5 @@
+ 
+ func cleanup():
++	puzzle.cleanup()
+ 	if is_instance_valid(screen):screen.material_override=previous
+ 	if is_instance_valid(player):player.stop()
