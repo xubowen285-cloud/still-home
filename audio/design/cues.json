@@ -1,0 +1,1864 @@
+{
+  "events": {
+    "A01": {
+      "id": "A01",
+      "source": "设计",
+      "priority": 1,
+      "mode": "持续",
+      "signal": "weather.wind",
+      "gate": "村道、院、檐外有风",
+      "action": "宽阔远风叠一个近树冠，风向同屋檐和叶片；跨门调传声量",
+      "assets": [
+        "wind",
+        "leaves"
+      ],
+      "exit": "风弱先撤叶片，留远风；进屋不重启",
+      "lines": []
+    },
+    "A02": {
+      "id": "A02",
+      "source": "设计",
+      "priority": 1,
+      "mode": "间隔",
+      "signal": "weather.field",
+      "gate": "地图确有竹林或玉米地且有阵风",
+      "action": "按实际田块选一种，竹匾不当竹林，晾玉米不当田",
+      "assets": [
+        "bamboo",
+        "corn"
+      ],
+      "exit": "一阵 8–20 秒，退场后至少 35 秒；不存在的地物禁用",
+      "lines": []
+    },
+    "A03": {
+      "id": "A03",
+      "source": "设计",
+      "priority": 1,
+      "mode": "间隔",
+      "signal": "yard.insects",
+      "gate": "黄昏至深夜，院外墙根与草丛",
+      "action": "皖北深秋，虫声稀，分左右两簇，间隔错开",
+      "assets": [
+        "insect"
+      ],
+      "exit": "每簇间隔 6–25 秒，天亮散去；紧张时可仅停一簇",
+      "lines": []
+    },
+    "A04": {
+      "id": "A04",
+      "source": "设计",
+      "priority": 1,
+      "mode": "间隔",
+      "signal": "field.frogs",
+      "gate": "水边且季节、天气和地景放行",
+      "action": "远处零星一两声，首章深秋默认关闭",
+      "assets": [
+        "frog"
+      ],
+      "exit": "60–180 秒，近宅不出声；错过就略过",
+      "lines": []
+    },
+    "A05": {
+      "id": "A05",
+      "source": "设计",
+      "priority": 1,
+      "mode": "间隔",
+      "signal": "village.dogs",
+      "gate": "户外无对白及强事件",
+      "action": "隔两户和村口两处，先近后远或只一处，不绑玩家",
+      "assets": [
+        "dog"
+      ],
+      "exit": "35–110 秒，停播时清预约，恢复不齐叫",
+      "lines": []
+    },
+    "A06": {
+      "id": "A06",
+      "source": "设计",
+      "priority": 1,
+      "mode": "间隔",
+      "signal": "road.passing",
+      "gate": "傍晚村道仍有人活动，车道段存在",
+      "action": "沿外围路移动，地形遮挡，过路后自然远去",
+      "assets": [
+        "motorbike"
+      ],
+      "exit": "每次回家至多一辆，错过不补；不进院",
+      "lines": []
+    },
+    "A07": {
+      "id": "A07",
+      "source": "设计",
+      "priority": 1,
+      "mode": "间隔",
+      "signal": "house.settle",
+      "gate": "普通探索，房梁或瓦在场",
+      "action": "木榫轻响随温差，檐瓦只跟阵风，别在棺盖和床底播",
+      "assets": [
+        "wood_tick",
+        "tile"
+      ],
+      "exit": "同屋间隔 40–120 秒，进主线即撤预约",
+      "lines": []
+    },
+    "A08": {
+      "id": "A08",
+      "source": "设计",
+      "priority": 1,
+      "mode": "持续",
+      "signal": "appliance.power",
+      "gate": "场景确装设备且通电",
+      "action": "吊扇跟转速，镇流器跟灯管；白炽灯下禁止镇流器",
+      "assets": [
+        "fan",
+        "ballast"
+      ],
+      "exit": "停转或断电退场，重进按电源重建",
+      "lines": []
+    },
+    "A09": {
+      "id": "A09",
+      "source": "首版",
+      "priority": 1,
+      "mode": "持续",
+      "signal": "stove.heat",
+      "gate": "柴灶有火",
+      "action": "灶膛近火跟火势，走过窗外时向窗泄出，勿跟随砧板移动",
+      "assets": [
+        "fire"
+      ],
+      "exit": "余火降密度，火灭结束，重返保留原火势",
+      "lines": []
+    },
+    "A10": {
+      "id": "A10",
+      "source": "设计",
+      "priority": 3,
+      "mode": "触点",
+      "signal": "player.foot",
+      "gate": "足底着地且有接触速度",
+      "action": "逐脚射线按水泥、泥、碎石、木板、夯实路面择一，脚下偏左右",
+      "assets": [
+        "step_cement",
+        "step_soil",
+        "step_gravel",
+        "step_wood",
+        "step_path"
+      ],
+      "exit": "同脚同帧只响一次，悬空、原地转头和停步不补步",
+      "lines": []
+    },
+    "A11": {
+      "id": "A11",
+      "source": "设计",
+      "priority": 2,
+      "mode": "触点",
+      "signal": "player.move",
+      "gate": "弯腰、抬臂或翻找带动衣襟",
+      "action": "胸前低位，按角速度和布料位移选轻重",
+      "assets": [
+        "cloth"
+      ],
+      "exit": "衣料静止不发；同一动作只保留一个滑动层",
+      "lines": []
+    },
+    "A12": {
+      "id": "A12",
+      "source": "设计",
+      "priority": 2,
+      "mode": "持续",
+      "signal": "player.respire",
+      "gate": "视角主体在呼吸",
+      "action": "近身微居中，紧张先缩短换气间隔，短屏气可停；勿加鬼声",
+      "assets": [
+        "breath"
+      ],
+      "exit": "按有效动作恢复下一口，读档从换气缝接回；车尾退出",
+      "lines": []
+    },
+    "A13": {
+      "id": "A13",
+      "source": "设计",
+      "priority": 2,
+      "mode": "触点",
+      "signal": "player.swallow",
+      "gate": "主角有明确吞咽动作",
+      "action": "喉部近声，记录本次变体给第五章模仿",
+      "assets": [
+        "swallow"
+      ],
+      "exit": "无动作不响，不在台词中插入；错过不补",
+      "lines": []
+    },
+    "A14": {
+      "id": "A14",
+      "source": "设计",
+      "priority": 3,
+      "mode": "触点",
+      "signal": "actor.foot",
+      "gate": "奶奶脚落地，当前服装决定鞋型",
+      "action": "拖鞋擦地、布鞋落地按当场模型二选一，转身才响拧脚；绑定左右足",
+      "assets": [
+        "slipper",
+        "cotton_step",
+        "turn"
+      ],
+      "exit": "不动不响，转身不重复脚步；离场后清缓存",
+      "lines": []
+    },
+    "A15": {
+      "id": "A15",
+      "source": "设计",
+      "priority": 3,
+      "mode": "触点",
+      "signal": "door.motion",
+      "gate": "院门、门扇、窗棂或插销实际运动",
+      "action": "轴心响动，先解闩再推，撞框才闭合；门洞传声按开度连续算",
+      "assets": [
+        "gate",
+        "door_open",
+        "door_close",
+        "window",
+        "bolt"
+      ],
+      "exit": "门框无扇不得响；中途反向取消未发生的碰撞",
+      "lines": []
+    },
+    "A16": {
+      "id": "A16",
+      "source": "设计",
+      "priority": 3,
+      "mode": "触点",
+      "signal": "prop.touch",
+      "gate": "拉抽屉、开柜、普通拿放",
+      "action": "把手、滑轨或物品接触点，专用拟音优先",
+      "assets": [
+        "drawer",
+        "cupboard",
+        "pickup"
+      ],
+      "exit": "阻挡时只播实际小位移，同一触点不再叠通用拾取",
+      "lines": []
+    },
+    "A17": {
+      "id": "A17",
+      "source": "设计",
+      "priority": 2,
+      "mode": "触点",
+      "signal": "kitchen.tools",
+      "gate": "锅铲碰锅、洗碗、搪瓷缸落下、舀水",
+      "action": "实际锅沿、水池、杯底、缸口各自定位",
+      "assets": [
+        "wok",
+        "wash",
+        "mug",
+        "water"
+      ],
+      "exit": "对应动作为零时停，不用全套厨房声填满空房",
+      "lines": []
+    },
+    "A18": {
+      "id": "A18",
+      "source": "设计",
+      "priority": 2,
+      "mode": "持续",
+      "signal": "radio.transport",
+      "gate": "收录机按键压下或释放，带轮实际转动",
+      "action": "春声机身 Key_Play 发机械声，轮转才有磁带声",
+      "assets": [
+        "radio_key",
+        "tape"
+      ],
+      "exit": "停机撤电机、保留按键回弹；关机无低语，无节目音乐",
+      "lines": []
+    },
+    "A19": {
+      "id": "A19",
+      "source": "设计",
+      "priority": 2,
+      "mode": "持续",
+      "signal": "tv.power",
+      "gate": "显像管电视通电且有显示",
+      "action": "机内电路声在机壳，旁观录像的内容另走屏幕扬声器",
+      "assets": [
+        "tv"
+      ],
+      "exit": "熄屏退电流，暂停录像保留机声；不替电视编节目",
+      "lines": []
+    },
+    "C101": {
+      "id": "C101",
+      "source": "首版",
+      "priority": 3,
+      "mode": "持续",
+      "signal": "home.enter",
+      "gate": "初次由院门进入，奶奶仍在切菜",
+      "action": "A01、A03、A05、A09 先立住，间歇露出案板声",
+      "assets": [],
+      "exit": "到灵堂或直奔厨房均保留同一组声源，不因切区重启",
+      "lines": []
+    },
+    "C102": {
+      "id": "C102",
+      "source": "首版",
+      "priority": 4,
+      "mode": "触点",
+      "signal": "knife.contact",
+      "gate": "未停刀且确有刀刃落板",
+      "action": "西灶房榆木砧板，隔墙听到木头，越门槛才露出菜叶脆响",
+      "assets": [
+        "chop"
+      ],
+      "exit": "停刀立即撤预约，留上次落刀尾音；不以注视为条件",
+      "lines": []
+    },
+    "C103": {
+      "id": "C103",
+      "source": "首版",
+      "priority": 2,
+      "mode": "一次",
+      "signal": "portrait.seen",
+      "gate": "看到遗像",
+      "action": "不加提示音、哭声和尖响。保留堂屋透进的锅火和切菜",
+      "assets": [],
+      "exit": "错过不阻断，父亲文字和院中亮堂仍能补信息",
+      "lines": []
+    },
+    "C104": {
+      "id": "C104",
+      "source": "首版",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "kitchen.turn",
+      "gate": "进入表演范围且奶奶接到转身指令",
+      "action": "先停 C102，端盘离台、拧脚和围裙按各触点走，复用 A14 不双播",
+      "assets": [
+        "bowl",
+        "turn",
+        "cloth"
+      ],
+      "exit": "退到门外也从原位置继续，重进不重演",
+      "lines": []
+    },
+    "C105": {
+      "id": "C105",
+      "source": "首版",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "kitchen.greet",
+      "gate": "C104 转身抬头，动画给开口帧",
+      "action": "V01 在奶奶嘴边，环境轻让，停刀不能复起",
+      "assets": [],
+      "exit": "抬头即说，背对也有字幕；对白收尾后开放通话",
+      "lines": [
+        "V01"
+      ]
+    },
+    "C106": {
+      "id": "C106",
+      "source": "首版",
+      "priority": 4,
+      "mode": "触点",
+      "signal": "phone.dial",
+      "gate": "C105 完成，回院主动拨出且无活动通话",
+      "action": "手机随手靠耳，电路接通轻响，不用外放来电铃",
+      "assets": [
+        "phone"
+      ],
+      "exit": "接通停拨号，取消可再拨；连点只允许一个会话",
+      "lines": []
+    },
+    "C107": {
+      "id": "C107",
+      "source": "首版",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "phone.connected",
+      "gate": "有效外拨会话接通，父亲尚未问完",
+      "action": "两路都按 V17 → 约两秒停顿 → V02 → V27 → V18。父亲两句用同一听筒。清掉散发狗声和木响预约，不叠配乐",
+      "assets": [],
+      "exit": "句末再归还环境，保留自由视角；检查点恢复至拨号前",
+      "lines": [
+        "V17",
+        "V02",
+        "V27",
+        "V18"
+      ]
+    },
+    "C108": {
+      "id": "C108",
+      "source": "首版",
+      "priority": 3,
+      "mode": "一次",
+      "signal": "phone.ended",
+      "gate": "父亲通话完句且挂断，玩家可自行回望",
+      "action": "院声和炉火保留，停刀后不恢复切菜。按执行稿取消旧原型挂断后的单响",
+      "assets": [],
+      "exit": "首版到此，不另加单响。回望或不回望都不重播问候",
+      "lines": []
+    },
+    "X08": {
+      "id": "X08",
+      "source": "原型",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "phone.prototype",
+      "gate": "历史原型，仅回归对照，主流程以 C107 为准。旧版没看遗像才在 V02 前显示 V17，V02 后接 V18",
+      "action": "旧版 V17 仅字幕。V18 为听筒，跟 V02 共用通话。结束后工程曾有降调 chop2 单响",
+      "assets": [],
+      "exit": "正式交接先核对停刀要求，禁将挂断后的额外敲板自动带进正式版",
+      "lines": [
+        "V17",
+        "V18"
+      ]
+    },
+    "X01": {
+      "id": "X01",
+      "source": "提案",
+      "priority": 4,
+      "mode": "触点",
+      "signal": "lid.blocked",
+      "gate": "移桌前试推棺盖，只能滑一指",
+      "action": "盖沿短涩响、桌沿木碰、勺碰碗。奶奶确能听见且仍切菜才停刀",
+      "assets": [
+        "coffin",
+        "bowl"
+      ],
+      "exit": "挡住即停；重复只有手边反馈，不反复停刀。恢复由切菜动画决定",
+      "lines": []
+    },
+    "X02": {
+      "id": "X02",
+      "source": "提案",
+      "priority": 3,
+      "mode": "触点",
+      "signal": "table.solo",
+      "gate": "独自拉满桌碗碟的八仙桌",
+      "action": "桌脚蹭地一点，汤晃在碗边",
+      "assets": [
+        "table_drag",
+        "bowl"
+      ],
+      "exit": "手松停；不得发整桌抬离或落地声",
+      "lines": []
+    },
+    "X03": {
+      "id": "X03",
+      "source": "提案",
+      "priority": 3,
+      "mode": "触点",
+      "signal": "cabinet.locked",
+      "gate": "未获钥匙，试拉玻璃柜环",
+      "action": "铜环短碰锁面，更新是否拉过、奶奶是否能听见两项事实",
+      "assets": [
+        "brass_ring"
+      ],
+      "exit": "锁舌未开不播柜门，重复不触发新对白",
+      "lines": []
+    },
+    "X04": {
+      "id": "X04",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "cabinet.heard",
+      "gate": "X03 传到奶奶处，且剧情准许开口",
+      "action": "V03 在她实际站位，隔门衰减",
+      "assets": [],
+      "exit": "听不见、首章问候冲突或演员已移开即略过，不延后追播",
+      "lines": [
+        "V03"
+      ]
+    },
+    "X05": {
+      "id": "X05",
+      "source": "提案",
+      "priority": 2,
+      "mode": "触点",
+      "signal": "bed.inspect",
+      "gate": "录像前蹲下看床底",
+      "action": "A11 弯腰衣料，床底安静",
+      "assets": [],
+      "exit": "只记是否看过，不播抓木、弹珠滚出、腕镯或语音",
+      "lines": []
+    },
+    "X06": {
+      "id": "X06",
+      "source": "提案",
+      "priority": 3,
+      "mode": "触点",
+      "signal": "yard.errand",
+      "gate": "提前取油、关窗、井边调查",
+      "action": "取到才响物件，窗按 A15，井边无操作不喷水",
+      "assets": [
+        "pickup",
+        "water"
+      ],
+      "exit": "物件和开度归档，回访不重复获得，院角无强制惊吓",
+      "lines": []
+    },
+    "C201": {
+      "id": "C201",
+      "source": "总稿",
+      "priority": 3,
+      "mode": "触点",
+      "signal": "meal.serve",
+      "gate": "通话后正式入席，玩家递碗、夹菜",
+      "action": "桌边有手递碗和筷尖剐瓷，跟实际餐具移动",
+      "assets": [
+        "bowl",
+        "chopsticks"
+      ],
+      "exit": "每次接触只发一个近声；收碗后清理",
+      "lines": []
+    },
+    "C202": {
+      "id": "C202",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "meal.sleeve",
+      "gate": "奶奶替玩家卷袖",
+      "action": "记住第一次选中的布样，折两道后指甲刮平，近腕部",
+      "assets": [
+        "sleeve"
+      ],
+      "exit": "动作完成存布样索引供车内呼应，不能由闲置随机重播",
+      "lines": []
+    },
+    "C203": {
+      "id": "C203",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "meal.hand",
+      "gate": "C202 握住手时",
+      "action": "V04 后掌心两下触肉，勾指后只留轻微衣物声；不可用镯响代替",
+      "assets": [
+        "palm",
+        "cloth"
+      ],
+      "exit": "等实际手势，保存双触节律；未做不自动判定后续结局",
+      "lines": [
+        "V04"
+      ]
+    },
+    "C204": {
+      "id": "C204",
+      "source": "总稿",
+      "priority": 3,
+      "mode": "触点",
+      "signal": "meal.observe",
+      "gate": "奶奶夹菜到嘴边，玩家可以靠近",
+      "action": "咀嚼位置不加吞咽。主角吞咽只用 A13，避免同拍误归给她",
+      "assets": [
+        "chopsticks"
+      ],
+      "exit": "看漏不补。绝不单独放一段静音音频来表现没咽",
+      "lines": []
+    },
+    "C205": {
+      "id": "C205",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "meal.test",
+      "gate": "反复换位观察，剧情确认怀疑上升",
+      "action": "她把碗递到玩家跟前，靠近自然变清，静候",
+      "assets": [
+        "bowl",
+        "cloth"
+      ],
+      "exit": "正常接碗或做事即恢复，不用一次扫视触发",
+      "lines": []
+    },
+    "C206": {
+      "id": "C206",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "meal.drop",
+      "gate": "筷子落地，俯捡时托住手腕",
+      "action": "桌下筷子触地，随后手腕突然止住，袖口摩擦断在半程",
+      "assets": [
+        "chopsticks",
+        "sleeve"
+      ],
+      "exit": "玩家提前看她也不补背后声，手收回即清",
+      "lines": []
+    },
+    "C207": {
+      "id": "C207",
+      "source": "总稿",
+      "priority": 2,
+      "mode": "触点",
+      "signal": "meal.clean",
+      "gate": "看电视反光、回头、擦毛巾或帮忙洗碗",
+      "action": "门边站人只在脚落地时发 A14，电视按 A19，毛巾在手边，洗碗按 A17",
+      "assets": [
+        "cloth"
+      ],
+      "exit": "不回头不追播，人已静止不假造脚声；可错过",
+      "lines": []
+    },
+    "C208": {
+      "id": "C208",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "meal.move_table",
+      "gate": "用餐末段奶奶招呼，双方抬桌",
+      "action": "V05 后桌脚脱地，碗碟随动，落地只响一次",
+      "assets": [
+        "table_drag",
+        "bowl"
+      ],
+      "exit": "确认桌已移开才解除 X01，不能由音频提前解锁",
+      "lines": [
+        "V05"
+      ]
+    },
+    "C209": {
+      "id": "C209",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "meal.leave",
+      "gate": "她端脸盆去院里洗脸",
+      "action": "搪瓷盆在手中，脚声跟随到门外，水声随实际洗脸",
+      "assets": [
+        "basin",
+        "water"
+      ],
+      "exit": "留下清楚的空间距离，面盆不能用小茶缸冒充",
+      "lines": []
+    },
+    "C301": {
+      "id": "C301",
+      "source": "总稿",
+      "priority": 3,
+      "mode": "触点",
+      "signal": "wake.ritual",
+      "gate": "奶奶离席，添香、续油和查门窗",
+      "action": "火柴与线香靠香炉，油入青釉灯，门窗遵循 A15",
+      "assets": [
+        "incense",
+        "oil"
+      ],
+      "exit": "提前有灯油可直接续；不重复发取油声",
+      "lines": []
+    },
+    "C302": {
+      "id": "C302",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "触点",
+      "signal": "wake.slide",
+      "gate": "用餐结束且剧情许可，主动推开棺盖",
+      "action": "H_Coffin_lid 接触面随滑移发木响，停手留涩响尾",
+      "assets": [
+        "coffin"
+      ],
+      "exit": "中途松手立即停摩擦；回访只按真实位移，新旧状态由游戏记录",
+      "lines": []
+    },
+    "C303": {
+      "id": "C303",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "wake.scar",
+      "gate": "看清手背旧烫伤，剧情认定发现异常",
+      "action": "维持环境音量，保留自己的衣物和院外远风，不加鬼哭",
+      "assets": [],
+      "exit": "不用音量揭示答案，若采用 D14 则等她确实回到桌边",
+      "lines": []
+    },
+    "X07": {
+      "id": "X07",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "wake.keys",
+      "gate": "棺盖已开，玩家刚想拿遗体手下的草莓钥匙",
+      "action": "同款串钥匙从饭桌处响起，绝不能从眼前遗体上响。手收回、合盖才接 C304",
+      "assets": [
+        "keys"
+      ],
+      "exit": "不论是否提前拉过柜环都保留；再查遗体只剩原物，不重复桌边响声",
+      "lines": []
+    },
+    "C304": {
+      "id": "C304",
+      "source": "总稿",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "wake.return",
+      "gate": "已开棺，回桌问话；走向别屋时由剧情给出同一触发",
+      "action": "最后一筷落定，V06 从真实桌边问，余音后才继续动筷",
+      "assets": [
+        "chopsticks"
+      ],
+      "exit": "走动中仍能听完，错过可查字幕记录，不以重进房间复播",
+      "lines": [
+        "V06"
+      ]
+    },
+    "C305": {
+      "id": "C305",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "wake.key_offer",
+      "gate": "V06 完成，奶奶主动递钥匙",
+      "action": "由剧情传入台词分支，V07 或 V08。钥匙在手中一响，退开时落到桌面",
+      "assets": [
+        "keys"
+      ],
+      "exit": "只播所选一条。退开仍可回桌取物，台词不重置，开柜后钥匙留锁上",
+      "lines": [
+        "V07",
+        "V08"
+      ]
+    },
+    "C401": {
+      "id": "C401",
+      "source": "总稿",
+      "priority": 3,
+      "mode": "触点",
+      "signal": "vhs.obtain",
+      "gate": "回桌后获准打开玻璃柜，取旧带和照片",
+      "action": "柜门声与实物拿取，若钥匙方案落地再补锁芯",
+      "assets": [
+        "cupboard",
+        "pickup"
+      ],
+      "exit": "旧带未进机器不转，不在此播床底线索",
+      "lines": []
+    },
+    "C402": {
+      "id": "C402",
+      "source": "总稿",
+      "priority": 3,
+      "mode": "持续",
+      "signal": "vhs.transport",
+      "gate": "装带、播放、暂停、倒带、退带",
+      "action": "装带机芯一次，转动层跟设备，电视扬声器跟媒体时钟，暂停保留 A19",
+      "assets": [
+        "vhs_load",
+        "vhs"
+      ],
+      "exit": "倒带撤媒体人声与旧帧预约，定位后从真实帧重建，退带停转",
+      "lines": []
+    },
+    "C403": {
+      "id": "C403",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "媒体",
+      "signal": "vhs.wrist",
+      "gate": "录像里镯先碰木，床下手才托腕，孩子翻身",
+      "action": "镯、被褥和床沿松动都来自电视，单声道窄带。记住镯样本索引",
+      "assets": [
+        "bracelet",
+        "sheet",
+        "bed_release"
+      ],
+      "exit": "只随时间码，暂停冻结，倒回可复看同一镯响；不能从眼前床下先响",
+      "lines": []
+    },
+    "C404": {
+      "id": "C404",
+      "source": "总稿",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "vhs.look",
+      "gate": "画面第一次完整到达转头帧，真人在场",
+      "action": "V09 换至真人口部，距离、混响随现实，别提高音量",
+      "assets": [],
+      "exit": "停录像仍说完，游戏暂停则冻结；倒带不再接话，提前回头仍在原位",
+      "lines": [
+        "V09"
+      ]
+    },
+    "C405": {
+      "id": "C405",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "vhs.black",
+      "gate": "关键片段已看完且黑屏，由剧情确认抓木",
+      "action": "童年床同一处板底沿纹理慢划，隔室按路径衰减；只剩听觉线索",
+      "assets": [
+        "scratch"
+      ],
+      "exit": "V09 未完则等句末。提前蹲下仍在原板底发声，重进床边不补吓",
+      "lines": []
+    },
+    "C406": {
+      "id": "C406",
+      "source": "提案",
+      "priority": 3,
+      "mode": "一次",
+      "signal": "vhs.marble",
+      "gate": "先前看过床底且弹珠确实滚出",
+      "action": "弹珠由床下至床沿逐次减速，抓响后才滚",
+      "assets": [
+        "marble"
+      ],
+      "exit": "未看过或无动画即不放，不影响进入装睡",
+      "lines": []
+    },
+    "C501": {
+      "id": "C501",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "sleep.ready",
+      "gate": "看完录像且收到并读完父亲短信，主动上床",
+      "action": "手机无提示声，贴身布料、被单和床面受力，玩家换气可听",
+      "assets": [
+        "cloth",
+        "sheet",
+        "bed_load"
+      ],
+      "exit": "两条件不齐保留普通探索；已读短信不变成父亲耳语",
+      "lines": []
+    },
+    "C502": {
+      "id": "C502",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "sleep.enter",
+      "gate": "床边戏开始，奶奶进屋",
+      "action": "门外到床边逐步接近，A14 跟脚，坐下才加载床架，拍被子逐渐停",
+      "assets": [
+        "slipper",
+        "bed_load",
+        "quilt"
+      ],
+      "exit": "已提前守在门边就缩短路径，不补远步；最后一拍后留空",
+      "lines": []
+    },
+    "C503": {
+      "id": "C503",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "sleep.cover",
+      "gate": "第一次勾指前，左手抢先拉下袖口",
+      "action": "袖口从腕擦到指尖，再入被，沿手部移动，给闭眼者明确机会",
+      "assets": [
+        "sleeve",
+        "sheet"
+      ],
+      "exit": "手收进后转 C504，失手等姿势重置，不因静止自行过关",
+      "lines": []
+    },
+    "C504": {
+      "id": "C504",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "触点",
+      "signal": "sleep.withdraw",
+      "gate": "真实起身，玩家观察或成功翻身",
+      "action": "床板先松、床垫回弹，随后拖鞋才远去。退开后留 3–5 秒安静",
+      "assets": [
+        "bed_release",
+        "slipper"
+      ],
+      "exit": "只随真实卸重，缺回弹绝不假放；同次退开不叠 A14",
+      "lines": []
+    },
+    "C505": {
+      "id": "C505",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "sleep.feint",
+      "gate": "有怀疑且上次一听拖鞋就翻身，确认她仍坐着",
+      "action": "只让鞋移向门口，床仍陷着，口部留近，禁止 C504 的松床声",
+      "assets": [
+        "slipper"
+      ],
+      "exit": "此时翻身则按实际俯身缩短距离；调整呼吸后仍有机会",
+      "lines": []
+    },
+    "C506": {
+      "id": "C506",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "sleep.unroll",
+      "gate": "第二次手沿袖口回卷，手势朝外",
+      "action": "反向动作重新拟音，衣料一小段一小段刮过指尖，跟床载荷配合",
+      "assets": [
+        "sleeve",
+        "bed_load"
+      ],
+      "exit": "每段跟动作停，不能将整个文件倒放；平复呼吸可再护手",
+      "lines": []
+    },
+    "C507": {
+      "id": "C507",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "sleep.echo",
+      "gate": "主角实际吞咽后，奶奶开始模仿",
+      "action": "复用 A13 的具体变体，隔一口气在她的嘴边播出，位置与上一次不同",
+      "assets": [
+        "swallow"
+      ],
+      "exit": "没吞过不触发，若遇下一关键动作则放弃，不随机加第二个活人",
+      "lines": []
+    },
+    "C508": {
+      "id": "C508",
+      "source": "总稿",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "sleep.test",
+      "gate": "本次由戏剧状态选择持续追视或闭眼辨声，二选一",
+      "action": "追视用枕旁 V10；闭眼先在腕边碰框，再在另一耳附近用口腔模仿",
+      "assets": [
+        "bracelet"
+      ],
+      "exit": "两演法共用消费位，开眼切换不追加另一演法，避开掌心轻点",
+      "lines": [
+        "V10",
+        "V25"
+      ]
+    },
+    "C509": {
+      "id": "C509",
+      "source": "总稿",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "sleep.final",
+      "gate": "玩家完成主动辨声和护手，最后一轮拍被停止",
+      "action": "撤随机声和威胁预约，掌心轻点两下，在手上清楚可辨。只播一次双触素材",
+      "assets": [
+        "palm"
+      ],
+      "exit": "两下结束才开放回应，读档保留动作阶段，不用时钟判结局",
+      "lines": []
+    },
+    "C510": {
+      "id": "C510",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "sleep.cold",
+      "gate": "双触结束、她仍等回应",
+      "action": "轻声 V11，之后等，保留很低的房间和呼吸",
+      "assets": [],
+      "exit": "已回应即不插话，不能为了听完台词吞掉玩家有效操作",
+      "lines": [
+        "V11"
+      ]
+    },
+    "C511": {
+      "id": "C511",
+      "source": "总稿",
+      "priority": 3,
+      "mode": "一次",
+      "signal": "sleep.wait",
+      "gate": "长时间静止，演员换姿势再递手",
+      "action": "被角轻动一次，掌心不自动重敲，禁止按定时器循环刺激",
+      "assets": [
+        "sheet"
+      ],
+      "exit": "继续等新的主动操作，翻眼、长按和连键都不触发结局",
+      "lines": []
+    },
+    "C512": {
+      "id": "C512",
+      "source": "总稿",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "sleep.hide",
+      "gate": "程序确认最后主动翻身收手",
+      "action": "布料收进被窝，床沿升起，最后一声拖鞋停在门外",
+      "assets": [
+        "sleeve",
+        "sheet",
+        "bed_release",
+        "slipper"
+      ],
+      "exit": "锁定收手路径的音频分支，清回握预约。天亮由玩家自己掀帐",
+      "lines": []
+    },
+    "C513": {
+      "id": "C513",
+      "source": "总稿",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "sleep.hold",
+      "gate": "程序确认最后主动勾住小指",
+      "action": "掌心合拢，照晚饭那样轻碰衣料，留安心的停顿，无怪声",
+      "assets": [
+        "cloth"
+      ],
+      "exit": "锁定回握路径的音频分支，清收手预约。床底揭晓前不播另一个自己",
+      "lines": []
+    },
+    "C601": {
+      "id": "C601",
+      "source": "总稿",
+      "priority": 3,
+      "mode": "一次",
+      "signal": "dawn.rise",
+      "gate": "仅收手线，天亮主动掀开蚊帐",
+      "action": "床面卸重和手边帐布，外面渐有晨声",
+      "assets": [
+        "bed_release",
+        "net"
+      ],
+      "exit": "站起恢复正常脚步，不触发上方应声",
+      "lines": []
+    },
+    "C602": {
+      "id": "C602",
+      "source": "总稿",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "dawn.answer",
+      "gate": "仅回握线，床下视角已建立",
+      "action": "院中父亲 V12，隔窗后床边上方 V13 以主角本人音色答应",
+      "assets": [],
+      "exit": "两句按顺序，从未回握的存档绝不能听见 V13",
+      "lines": [
+        "V12",
+        "V13"
+      ]
+    },
+    "C603": {
+      "id": "C603",
+      "source": "总稿",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "dawn.transfer",
+      "gate": "仅回握线，床边人蹲下藏手，袖口遮眼",
+      "action": "同一段布料连续跨视角，原主角呼吸从耳边移至床下，玩家再亲手放床单",
+      "assets": [
+        "sleeve",
+        "breath",
+        "sheet"
+      ],
+      "exit": "不重放布料起音，不留双监听器。放下床单才收尾",
+      "lines": []
+    },
+    "C604": {
+      "id": "C604",
+      "source": "总稿",
+      "priority": 2,
+      "mode": "持续",
+      "signal": "dawn.yard",
+      "gate": "两线出院，靠近车",
+      "action": "院外晨鸟稀疏回归，夜虫已散，父亲此时无异常音色",
+      "assets": [
+        "bird"
+      ],
+      "exit": "进车后玻璃衰减，离开村口淡出，不能闯入末句",
+      "lines": []
+    },
+    "C605": {
+      "id": "C605",
+      "source": "总稿",
+      "priority": 2,
+      "mode": "持续",
+      "signal": "car.drive",
+      "gate": "上车、启动、行车、靠边、再起步",
+      "action": "车门、发动机与路噪按速度变化，约两三分钟普通车程，不播恐怖音乐",
+      "assets": [
+        "car_door",
+        "car"
+      ],
+      "exit": "停车留怠速，恢复按车速，不把车声当摩托车声",
+      "lines": []
+    },
+    "C606": {
+      "id": "C606",
+      "source": "总稿",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "car.self",
+      "gate": "仅收手线，停车接过早饭，自己卷袖",
+      "action": "本人一侧普通衣料摩擦，不复制奶奶那套两折刮平",
+      "assets": [
+        "cloth"
+      ],
+      "exit": "动作后回正常车内声，不能听到另一线闲话截断",
+      "lines": []
+    },
+    "C607": {
+      "id": "C607",
+      "source": "总稿",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "car.recognize",
+      "gate": "仅回握线，替父亲卷右袖，父亲递左手停住",
+      "action": "取 C202 同一布样复现两折一刮，位置在驾驶座。V14 自然说到一半停住",
+      "assets": [
+        "sleeve"
+      ],
+      "exit": "保留沉默和怠速，即使看窗外也可听，不再追播；父亲至此才认出",
+      "lines": [
+        "V14"
+      ]
+    },
+    "C608": {
+      "id": "C608",
+      "source": "总稿",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "car.question",
+      "gate": "两线停车动作已完成，主角询问，随后父亲重新起步作答",
+      "action": "V15 副驾驶近身，V16 驾驶座。末句底下保留正常车辆低层",
+      "assets": [
+        "car"
+      ],
+      "exit": "问答不重叠，V16 落字后除车声外全部退出，界面不补结局提示音",
+      "lines": [
+        "V15",
+        "V16"
+      ]
+    },
+    "D01": {
+      "id": "D01",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.threshold",
+      "gate": "C102 已切了一阵，过门槛",
+      "action": "真实刀隙中从隔壁传来 V23。别让咳嗽盖过第一句",
+      "assets": [],
+      "exit": "已直奔灶房或开始转身就略过",
+      "lines": [
+        "V23"
+      ]
+    },
+    "D02": {
+      "id": "D02",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "dir.welcome",
+      "gate": "C104、C105，认出熟悉衣袖",
+      "action": "V01 留自然尾气，往旁边让位置只跟真实拧脚",
+      "assets": [
+        "turn"
+      ],
+      "exit": "不在脸上加异常细音",
+      "lines": [
+        "V01"
+      ]
+    },
+    "D03": {
+      "id": "D03",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.window",
+      "gate": "变，C107 说到问句时按人物视线与玩家所在处选路",
+      "action": "窗下轻拨闩，亮处围裙擦玻璃，均由窗前实体发声",
+      "assets": [
+        "bolt",
+        "cloth"
+      ],
+      "exit": "一次一支，不能中断通话，没有动作就没有声音",
+      "lines": []
+    },
+    "D04": {
+      "id": "D04",
+      "source": "提案",
+      "priority": 3,
+      "mode": "一次",
+      "signal": "dir.paper",
+      "gate": "支，通话后去旱厕，她已在院中晾衣",
+      "action": "门外拖鞋靠近、蹲下放纸，动作仅有手部和轻触",
+      "assets": [
+        "slipper",
+        "cloth",
+        "pickup"
+      ],
+      "exit": "提前开门看得到真实步行，不追加贴脸",
+      "lines": []
+    },
+    "D05": {
+      "id": "D05",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.rice",
+      "gate": "变，C204 盯碗或看嘴",
+      "action": "转碗才响瓷声；看嘴只有主角吞咽，奶奶等着模仿，停筷后桌声全停",
+      "assets": [
+        "bowl",
+        "chopsticks",
+        "swallow"
+      ],
+      "exit": "以一次夹菜收尾，错过不补",
+      "lines": []
+    },
+    "D06": {
+      "id": "D06",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.ring",
+      "gate": "变、支，X03 铜环声有可达声路",
+      "action": "X04 第一次隔屋问，再试放下东西，沿真实路径到门外",
+      "assets": [
+        "brass_ring",
+        "pickup"
+      ],
+      "exit": "记下是否听见给 C305，无声路不回应",
+      "lines": [
+        "V03"
+      ]
+    },
+    "D07": {
+      "id": "D07",
+      "source": "提案",
+      "priority": 3,
+      "mode": "一次",
+      "signal": "dir.mirror",
+      "gate": "变、支，换位置再次从镜子看她",
+      "action": "视线相接不加声，改为直视才随折抹布响",
+      "assets": [
+        "cloth"
+      ],
+      "exit": "离镜即停，勿用循环布声",
+      "lines": []
+    },
+    "D08": {
+      "id": "D08",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.sticks",
+      "gate": "C206 俯身捡筷，手腕被托",
+      "action": "另一手的敲碗声固定在桌上方，不跟垂下的视角移动",
+      "assets": [
+        "bowl",
+        "chopsticks"
+      ],
+      "exit": "起身即撤下一敲",
+      "lines": []
+    },
+    "D09": {
+      "id": "D09",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.overflow",
+      "gate": "变、支，帮忙后两次在水盆后方停下",
+      "action": "水漫过碗沿，仍盯着才从水盆上方说 V19",
+      "assets": [
+        "water",
+        "wash"
+      ],
+      "exit": "提前走只听溢水。她倒碗后恢复正常洗碗",
+      "lines": [
+        "V19"
+      ]
+    },
+    "D10": {
+      "id": "D10",
+      "source": "提案",
+      "priority": 3,
+      "mode": "一次",
+      "signal": "dir.pass",
+      "gate": "变、支，连续退回或堵门",
+      "action": "堵门时肩侧掸灰，后退时才推门；先让开出口",
+      "assets": [
+        "cloth",
+        "door_open"
+      ],
+      "exit": "停着不动她先退，不刷进门声",
+      "lines": []
+    },
+    "D11": {
+      "id": "D11",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.flask",
+      "gate": "看电视，挂钟到点，屏幕短暂变暗",
+      "action": "A19 机声不断，挂钟单跳，画面恢复才在暖水瓶位置拔塞",
+      "assets": [
+        "clock",
+        "cork"
+      ],
+      "exit": "玩家先转头也在同一动作帧，不绑耳边",
+      "lines": []
+    },
+    "D12": {
+      "id": "D12",
+      "source": "提案",
+      "priority": 3,
+      "mode": "一次",
+      "signal": "dir.oil",
+      "gate": "变、支，取油或已取后续油，读取上次窗态",
+      "action": "开窗从井边说 V20；已关窗则依压水杆停止后的行走时间在窗外擦印",
+      "assets": [
+        "pump",
+        "water",
+        "cloth"
+      ],
+      "exit": "已在井边就不同时出现在窗边",
+      "lines": [
+        "V20"
+      ]
+    },
+    "D13": {
+      "id": "D13",
+      "source": "提案",
+      "priority": 2,
+      "mode": "一次",
+      "signal": "dir.towel",
+      "gate": "支，查看盆架毛巾",
+      "action": "只保留周围环境与接触，不用解释音效",
+      "assets": [],
+      "exit": "错过无影响",
+      "lines": []
+    },
+    "D14": {
+      "id": "D14",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "dir.coffin",
+      "gate": "强，C302–C303 最后一段露出脸，奶奶真正到桌边",
+      "action": "V24 从桌边响，环境总量保持；动作太快先有放盆和进屋脚步",
+      "assets": [
+        "basin",
+        "slipper"
+      ],
+      "exit": "立刻回头无第二次刺激，未回桌绝不提前清嗓",
+      "lines": [
+        "V24"
+      ]
+    },
+    "D15": {
+      "id": "D15",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "dir.keys",
+      "gate": "变，X07、C304、C305，玩家取钥匙或看奶奶",
+      "action": "伸手则桌边先响钥匙，看着她则按解钥匙动作走。停筷问话、再吃、递钥匙分开",
+      "assets": [
+        "keys"
+      ],
+      "exit": "锁环响与眼珠落回手上对齐，错过不补",
+      "lines": [
+        "V06",
+        "V07",
+        "V08"
+      ]
+    },
+    "D16": {
+      "id": "D16",
+      "source": "提案",
+      "priority": 3,
+      "mode": "一次",
+      "signal": "dir.recheck",
+      "gate": "支，开柜后复查，且奶奶已走到柜前",
+      "action": "隔壁锁上钥匙轻碰一次，棺内原物没有响",
+      "assets": [
+        "keys"
+      ],
+      "exit": "没人走到柜边则略过",
+      "lines": []
+    },
+    "D17": {
+      "id": "D17",
+      "source": "提案",
+      "priority": 4,
+      "mode": "媒体",
+      "signal": "dir.birthday",
+      "gate": "C402 旧带生日片段",
+      "action": "V21 和蹭话筒的镯响同在电视内，切卧室后留腕部空白",
+      "assets": [
+        "bracelet"
+      ],
+      "exit": "倒回可重听，不能在当下屋里发人声",
+      "lines": [
+        "V21"
+      ]
+    },
+    "D18": {
+      "id": "D18",
+      "source": "提案",
+      "priority": 5,
+      "mode": "媒体",
+      "signal": "dir.third_hand",
+      "gate": "强，C403 先让观众熟悉拍被节奏",
+      "action": "电视内镯敲木，拍被再两下，孩子收手，床边人摸空。录入板下划痕声供 D20 对照",
+      "assets": [
+        "quilt",
+        "bracelet",
+        "scratch",
+        "sheet"
+      ],
+      "exit": "不压缩动作，逐帧可复看，不重播现实接话",
+      "lines": []
+    },
+    "D19": {
+      "id": "D19",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "dir.reply",
+      "gate": "变，C404，演员已走到房门附近",
+      "action": "跟实际口部的 V09，前半句后暂停带机不妨碍后半句说完",
+      "assets": [],
+      "exit": "面向门看她也不移动音源；倒带只剩带内声音",
+      "lines": [
+        "V09"
+      ]
+    },
+    "D20": {
+      "id": "D20",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.board",
+      "gate": "C405–C406 黑屏且机壳余响已散",
+      "action": "床板底复用 D18 的同次抓挠，弹珠滚到床腿止",
+      "assets": [
+        "scratch",
+        "marble"
+      ],
+      "exit": "导演稿允许未到过床下也听到，按剧情分支开关执行",
+      "lines": []
+    },
+    "D21": {
+      "id": "D21",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.net",
+      "gate": "支，晚饭后首次走向村路尽头并拨开纱",
+      "action": "室外风退至门外，掀开蚊帐的布声跨空间不断开",
+      "assets": [
+        "net",
+        "wind"
+      ],
+      "exit": "第二次走只变声路，不重演；不能提前进装睡",
+      "lines": []
+    },
+    "D22": {
+      "id": "D22",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.arrival",
+      "gate": "变，C502，看门缝或持续闭眼",
+      "action": "看门缝先停门外；闭眼则门口脱鞋，赤脚到松板，压床确认位置",
+      "assets": [
+        "slipper",
+        "barefoot",
+        "wood_tick",
+        "bed_load"
+      ],
+      "exit": "记录脱鞋状态，后续不能凭空响鞋",
+      "lines": []
+    },
+    "D23": {
+      "id": "D23",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.breathe",
+      "gate": "变，坐下后听呼吸",
+      "action": "屏气则同时停，玩家恢复后晚半拍跟上；呼吸稳定则只模仿一次 C507",
+      "assets": [
+        "breath",
+        "swallow"
+      ],
+      "exit": "贴近声随上身，无屏气致死或自动结局",
+      "lines": []
+    },
+    "D24": {
+      "id": "D24",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "dir.pillow",
+      "gate": "变、强，C508 拍被停止后选一支",
+      "action": "主动追视才 V10，闭眼为腕边银镯后另一耳的 V25。吸气与模仿同一张嘴",
+      "assets": [
+        "bracelet"
+      ],
+      "exit": "中途睁眼口部位置不变，退开再到袖口，不补另一支",
+      "lines": [
+        "V10",
+        "V25"
+      ]
+    },
+    "D25": {
+      "id": "D25",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.slipper",
+      "gate": "变，C504、C505，记住上次是否随鞋声翻身",
+      "action": "已脱鞋先起身穿回，真走床回弹，假走只有鞋。保持不动时轻叹 V26",
+      "assets": [
+        "bed_release",
+        "slipper"
+      ],
+      "exit": "抢翻身改为听呼吸，仍能恢复",
+      "lines": [
+        "V26"
+      ]
+    },
+    "D26": {
+      "id": "D26",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "dir.below",
+      "gate": "变、强，床边脸已退开",
+      "action": "床底 V22，看向床沿则上方压紧床单；闭眼则抓响移至枕下，止在耳边同时压枕角",
+      "assets": [
+        "sheet",
+        "scratch"
+      ],
+      "exit": "等玩家主动调呼吸或视线，不给虚假攻略标记",
+      "lines": [
+        "V22"
+      ]
+    },
+    "D27": {
+      "id": "D27",
+      "source": "提案",
+      "priority": 5,
+      "mode": "触点",
+      "signal": "dir.practice",
+      "gate": "C503、C506 练习收手",
+      "action": "袖口掠指，翻身、摸空后撤重。失误等下一次动作",
+      "assets": [
+        "sleeve",
+        "sheet",
+        "bed_release"
+      ],
+      "exit": "成功练过一次才进入 D28，不从计时器重复",
+      "lines": []
+    },
+    "D28": {
+      "id": "D28",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "dir.answer",
+      "gate": "强仅回握，C509–C513，最后双触后 V11",
+      "action": "收手线导演稿另拟轻拍到天亮；回握线由 C602 在床底揭示上方的自己",
+      "assets": [
+        "palm",
+        "quilt"
+      ],
+      "exit": "先响应玩家主动操作，绝不以超时选路。收手尾声与总稿二选一",
+      "lines": [
+        "V11",
+        "V12",
+        "V13"
+      ]
+    },
+    "D29": {
+      "id": "D29",
+      "source": "提案",
+      "priority": 4,
+      "mode": "一次",
+      "signal": "dir.breakfast",
+      "gate": "C606 或 C607，停车拿豆浆",
+      "action": "收手线正常递袋，回握线替父亲卷袖时塑料袋声随他的手突然停住",
+      "assets": [
+        "bag",
+        "sleeve",
+        "cloth"
+      ],
+      "exit": "收手线谁卷袖按剧情版本绑定，不在两个位置同播",
+      "lines": []
+    },
+    "D30": {
+      "id": "D30",
+      "source": "提案",
+      "priority": 5,
+      "mode": "一次",
+      "signal": "dir.last",
+      "gate": "C608，车重新起步",
+      "action": "问答共用两人本来的声线。V16 后只留车，不替模仿的手势配强调音",
+      "assets": [
+        "car"
+      ],
+      "exit": "终场保持自由视角，不追吓",
+      "lines": [
+        "V15",
+        "V16"
+      ]
+    }
+  },
+  "lines": {
+    "V01": {
+      "id": "V01",
+      "source": "首版",
+      "actor": "奶奶",
+      "text": "回来啦，饿不饿？",
+      "direction": "停刀端菜，转到看清孩子才开口。前半句松口气，后半句习惯性关心。声音在灶房口部，别贴着玩家耳朵。",
+      "take_groups": [
+        "vo_grandma"
+      ]
+    },
+    "V02": {
+      "id": "V02",
+      "source": "首版",
+      "actor": "父亲",
+      "text": "她看见你打电话了吗？",
+      "direction": "玩家外拨，接通后先留一口气。父亲压低正常说话声，急着确认。短促但字清，起句不加喂。听筒滤波走运行时。",
+      "take_groups": [
+        "vo_father"
+      ]
+    },
+    "V03": {
+      "id": "V03",
+      "source": "提案",
+      "actor": "奶奶",
+      "text": "找什么呢？",
+      "direction": "只在真的听见早拉柜环时从当下的位置问。隔屋滤波，别让她跟着听者移动。",
+      "take_groups": [
+        "vo_v03"
+      ]
+    },
+    "V04": {
+      "id": "V04",
+      "source": "提案",
+      "actor": "奶奶",
+      "text": "怎么这么凉。",
+      "direction": "晚饭摸到手时随口说，随后让掌心两下有位置。",
+      "take_groups": [
+        "vo_v04"
+      ]
+    },
+    "V05": {
+      "id": "V05",
+      "source": "缺词",
+      "actor": "奶奶",
+      "text": "—",
+      "direction": "招呼挪饭桌，待剧情出词。不可把动机说明变成台词。",
+      "take_groups": []
+    },
+    "V06": {
+      "id": "V06",
+      "source": "总稿",
+      "actor": "奶奶",
+      "text": "你刚才去看我了？",
+      "direction": "回桌，停筷。语气像问一道菜，不重读我。听完一拍，继续吃。",
+      "take_groups": [
+        "vo_v06"
+      ]
+    },
+    "V07": {
+      "id": "V07",
+      "source": "提案",
+      "actor": "奶奶",
+      "text": "刚才没拉开吧？",
+      "direction": "总稿写来过卧室，底稿细化为拉过环且她听见。以剧情传入的分支为准，与 V08 二选一，等 V06 完成。",
+      "take_groups": [
+        "vo_v07"
+      ]
+    },
+    "V08": {
+      "id": "V08",
+      "source": "提案",
+      "actor": "奶奶",
+      "text": "你小时候那几盘，在我屋玻璃柜里。",
+      "direction": "首次告知柜子线索。平常的叮嘱，盒带不出声。",
+      "take_groups": [
+        "vo_v08"
+      ]
+    },
+    "V09": {
+      "id": "V09",
+      "source": "总稿",
+      "actor": "奶奶",
+      "text": "长大了，就想起来了？",
+      "direction": "当下的奶奶接话。全句由现实声源承担，画面暂停仍说完。不得烘进录像。站位跟演员，导演稿为房门附近。",
+      "take_groups": [
+        "vo_v09"
+      ]
+    },
+    "V10": {
+      "id": "V10",
+      "source": "总稿",
+      "actor": "奶奶",
+      "text": "刚才眼珠动了一下",
+      "direction": "持续追视后的低语。人物俯身，声源随头，绝不尖叫。",
+      "take_groups": [
+        "vo_v10"
+      ]
+    },
+    "V11": {
+      "id": "V11",
+      "source": "提案",
+      "actor": "奶奶",
+      "text": "今儿个，奶奶手冷。",
+      "direction": "最后一轮两下轻点收完再说。等孩子回应，不复读，不暗示下场。",
+      "take_groups": [
+        "vo_v11"
+      ]
+    },
+    "V12": {
+      "id": "V12",
+      "source": "缺词",
+      "actor": "父亲",
+      "text": "—",
+      "direction": "天亮在院中喊起床，听感应相信孩子平安。待定叫法和称呼。",
+      "take_groups": []
+    },
+    "V13": {
+      "id": "V13",
+      "source": "缺词",
+      "actor": "主角",
+      "text": "—",
+      "direction": "回握线床边从上方应声，使用主角原声。待定回应原文。",
+      "take_groups": []
+    },
+    "V14": {
+      "id": "V14",
+      "source": "缺词",
+      "actor": "父亲",
+      "text": "—",
+      "direction": "车上停车时闲话，预备完整句及中途停住两种剪辑。待定停字。",
+      "take_groups": []
+    },
+    "V15": {
+      "id": "V15",
+      "source": "提案",
+      "actor": "主角",
+      "text": "爸，你是什么时候知道奶奶被换掉的？",
+      "direction": "两线共用主角声线，收手线想知道父亲瞒了多久，回握线试探父亲。提问原句出自编剧底稿。",
+      "take_groups": [
+        "vo_v15_a",
+        "vo_v15_b"
+      ]
+    },
+    "V16": {
+      "id": "V16",
+      "source": "总稿",
+      "actor": "父亲",
+      "text": "她比我早来这个家几年。",
+      "direction": "两线共同末句，重新起步后说。保持父亲本人的音色，话落只留车声。",
+      "take_groups": [
+        "vo_v16"
+      ]
+    },
+    "V17": {
+      "id": "V17",
+      "source": "首版",
+      "actor": "主角",
+      "text": "爸……你不是说奶奶走了吗？",
+      "direction": "两条路线接通后均轻声问父亲。V17 后给父亲约两秒，再响 V02。",
+      "take_groups": [
+        "vo_v17"
+      ]
+    },
+    "V18": {
+      "id": "V18",
+      "source": "首版",
+      "actor": "父亲",
+      "text": "先别让她知道。你就当……什么都没看见。",
+      "direction": "接在 V27 短答后，延续 V02 的听筒与父亲声线。",
+      "take_groups": [
+        "vo_v18"
+      ]
+    },
+    "V19": {
+      "id": "V19",
+      "source": "提案",
+      "actor": "奶奶",
+      "text": "这碗洗好了没？",
+      "direction": "D09 水盆前的奶奶说，玩家已经走开就不说。",
+      "take_groups": [
+        "vo_v19"
+      ]
+    },
+    "V20": {
+      "id": "V20",
+      "source": "提案",
+      "actor": "奶奶",
+      "text": "风吹着了",
+      "direction": "D12 井边提醒，关窗线不用，不能透过整屋像耳语。",
+      "take_groups": [
+        "vo_v20"
+      ]
+    },
+    "V21": {
+      "id": "V21",
+      "source": "提案",
+      "actor": "父亲",
+      "text": "妈，你镯子蹭着话筒了",
+      "direction": "D17 生日影像里更年轻的父亲，来自电视喇叭，允许重复播放。",
+      "take_groups": [
+        "vo_v21"
+      ]
+    },
+    "V22": {
+      "id": "V22",
+      "source": "提案",
+      "actor": "奶奶",
+      "text": "她走了，可以睁眼了",
+      "direction": "D26 从板底发声。不得让字幕暗示它可靠。",
+      "take_groups": [
+        "vo_v22"
+      ]
+    },
+    "V23": {
+      "id": "V23",
+      "source": "首版",
+      "actor": "奶奶",
+      "text": "[隔墙轻咳两声]",
+      "direction": "D01 无词表演，括号内不念，声源实际在厨房。",
+      "take_groups": []
+    },
+    "V24": {
+      "id": "V24",
+      "source": "提案",
+      "actor": "奶奶",
+      "text": "[清嗓一声]",
+      "direction": "D14 无词表演，桌旁近人声，不加怪声。",
+      "take_groups": []
+    },
+    "V25": {
+      "id": "V25",
+      "source": "提案",
+      "actor": "奶奶",
+      "text": "[吸气后用嘴学镯声，末尾舌尖离开上腭]",
+      "direction": "D24 贴近枕边，无词表演，不能复制金属样本冒充。",
+      "take_groups": []
+    },
+    "V26": {
+      "id": "V26",
+      "source": "提案",
+      "actor": "奶奶",
+      "text": "[轻叹气]",
+      "direction": "D25 玩家没有抢先翻身才用，口部干声。",
+      "take_groups": []
+    },
+    "V27": {
+      "id": "V27",
+      "source": "首版",
+      "actor": "主角",
+      "text": "没有。",
+      "direction": "对应剧情执行稿 S06。主角轻答，给父亲半拍。",
+      "take_groups": [
+        "vo_v27"
+      ]
+    }
+  }
+}

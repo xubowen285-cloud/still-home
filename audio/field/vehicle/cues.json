@@ -1,0 +1,29 @@
+{
+  "rate": 48000,
+  "seconds": 183,
+  "doors_impact_samples": {
+    "car_door_01.wav": 10170,
+    "car_door_02.wav": 7736,
+    "car_door_03.wav": 10739,
+    "car_door_04.wav": 9371,
+    "car_door_05.wav": 8808,
+    "car_door_06.wav": 9113
+  },
+  "loop_frames": 577140,
+  "bed": "car_01.wav",
+  "hold_loop": "car_idle_01.wav",
+  "playhead_s": {
+    "door_start": 0.8,
+    "ignition": 2.5,
+    "moving": 6,
+    "braking": 134,
+    "parked": 141,
+    "branch": 145,
+    "question_window": 160,
+    "resume_drive": 165,
+    "answer_window": 171,
+    "hold_crossfade_start": 150,
+    "return_crossfade_start": 162,
+    "crossfade_length": 0.8
+  }
+}
