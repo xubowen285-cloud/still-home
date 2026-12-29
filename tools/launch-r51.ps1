@@ -5,8 +5,15 @@ $pinConsole='F0336C8B2AE039D39767A64C416F01B1B49D95D8DDE87724012874DD4BE1C1A8'
 $pinGui='A829242096D640007DE9FA93EA923D0F666D13D6A3B472A0231C820BE6DC7627'
 $consoleName='Godot_v4.5.1-stable_win64_console.exe'
 $guiName='Godot_v4.5.1-stable_win64.exe'
+function Get-ExactSha([string]$Path) {
+ $stream=[System.IO.File]::OpenRead($Path)
+ $algorithm=[System.Security.Cryptography.SHA256]::Create()
+ try {
+  return ([BitConverter]::ToString($algorithm.ComputeHash($stream))).Replace('-','').ToLowerInvariant()
+ } finally { $algorithm.Dispose(); $stream.Dispose() }
+}
 function Test-Exact([string]$Path,[string]$Hash) {
- return (Test-Path -LiteralPath $Path -PathType Leaf) -and ((Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash -eq $Hash)
+ return (Test-Path -LiteralPath $Path -PathType Leaf) -and ((Get-ExactSha $Path) -eq $Hash)
 }
 function Require-Exact([string]$Path,[string]$Hash) {
  if(!(Test-Exact $Path $Hash)){throw "Missing or invalid checksum: $Path"}
@@ -42,12 +49,16 @@ function Ensure-Runtime([string]$Runtime,[string]$LocalEngine) {
   if(!(Test-Path -LiteralPath $zip -PathType Leaf)){
    $partial=Join-Path $Runtime ('godot-download-'+[Guid]::NewGuid().ToString('N')+'.partial')
    Write-Host 'First launch: downloading official Godot 4.5.1 (73 MiB). No administrator rights required.'
-   Invoke-WebRequest -UseBasicParsing -Uri 'https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable_win64.exe.zip' -OutFile $partial
+   [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
+   $client=New-Object Net.WebClient
+   $client.Headers['User-Agent']='StillHome-R51-collaboration-launcher'
+   try { $client.DownloadFile('https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable_win64.exe.zip',$partial) } finally { $client.Dispose() }
    Require-Exact $partial $pinZip
    Move-Item -LiteralPath $partial -Destination $zip
   }
   Require-Exact $zip $pinZip
-  Expand-Archive -LiteralPath $zip -DestinationPath $Runtime
+  Add-Type -AssemblyName System.IO.Compression.FileSystem
+  [System.IO.Compression.ZipFile]::ExtractToDirectory($zip,$Runtime)
  }
  Require-Exact $exe $pinConsole
  Require-Exact $gui $pinGui
@@ -72,7 +83,7 @@ function Require-ReleaseClosure([string]$Project,[string]$Manifest,[bool]$Fresh)
 }
 function Get-ImportKey([string]$Manifest) {
  if(!(Test-Path -LiteralPath $Manifest -PathType Leaf)){throw "Missing release manifest: $Manifest"}
- return ('Godot-4.5.1-f62fdbde1 manifest-sha256='+ (Get-FileHash -LiteralPath $Manifest -Algorithm SHA256).Hash.ToLowerInvariant())
+ return ('Godot-4.5.1-f62fdbde1 manifest-sha256='+ (Get-ExactSha $Manifest))
 }
 try {
  if(![Environment]::Is64BitOperatingSystem){throw 'Windows x64 required.'}
@@ -114,4 +125,5 @@ try {
  if($rc -ne 0){throw "Game exited with code $rc; see portable-r51 logs."}
  exit 0
 } catch { Write-Error -ErrorAction Continue $_; exit 1 }
+
 
