@@ -1,13 +1,14 @@
 extends "res://remake47/portable_save_transaction.gd"
 const FILE:="r51_first_night.cfg"
 const CONTACT=preload("res://remake50/contact_receipt.gd")
+var target_filename:=FILE
 var cabin_story
 var quiet
 var unquiet
 var contact:Dictionary={}
 func begin(root:String,filename:String)->bool:
  if filename!="r47_first_night.cfg":return false
- return super.begin(root,FILE)
+ return super.begin(root,target_filename)
 func commit(section:String,values:Dictionary,required:Array)->bool:
  if section!="r47" or not cabin_story or not quiet or not unquiet:return reject("missing actual inherited and new states")
  var cabin:Dictionary=cabin_story.snapshot()
