@@ -2,9 +2,9 @@
 config_version=5
 [application]
 config/name="Still Home — First Watch"
-run/main_scene="res://remake53/slice.tscn"
+run/main_scene="res://remake54/slice.tscn"
 config/use_custom_user_dir=true
-config/custom_user_dir_name="StillHome/R53"
+config/custom_user_dir_name="StillHome/R54"
 config/features=PackedStringArray("4.5", "Forward Plus")
 [display]
 window/size/viewport_width=1920

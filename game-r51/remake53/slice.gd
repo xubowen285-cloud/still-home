@@ -30,6 +30,7 @@ func r47_final_path()->String:
  var d:=DirAccess.open(safe.path_join("userdata"))
  if not d or d.is_link(R53_FILE) or d.dir_exists(R53_FILE):return ""
  return safe.path_join("userdata").path_join(R53_FILE)
+func r53_art_path()->String:return "res://remake53/scene_art_refined.gd"
 func _ready()->void:
  super._ready()
  if not active:return
@@ -37,7 +38,7 @@ func _ready()->void:
  # Exact measured core cue was -35.7dBFS; improve the original private
  # receiver locally, leaving Master/space/other audio unchanged.
  phone_sound.volume_db=-13.
- var script:=load("res://remake53/scene_art_refined.gd") as Script if ResourceLoader.exists("res://remake53/scene_art_refined.gd") else null
+ var script:=load(r53_art_path()) as Script if ResourceLoader.exists(r53_art_path()) else null
  if script:
   r53_art=script.new();r53_art_ready=r53_art.install(self)
  record("r53_actual_candidate_modules",{"ui":r53_ui_ready,"art":r53_art_ready,"actual_portable":r47_final_path(),"scope":"true existing night, separate optional risky vigil episode"})

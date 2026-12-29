@@ -1,0 +1,12 @@
+{
+ "allowed_prior_changes": ["remake53/slice.gd"],
+ "dynamic_prefixes": {
+  "remake22/audio/s23_slipper_0": [
+   "remake22/audio/s23_slipper_01.wav",
+   "remake22/audio/s23_slipper_02.wav",
+   "remake22/audio/s23_slipper_03.wav"
+  ]
+ },
+ "new_asset_licenses": {},
+ "new_license_files": []
+}
