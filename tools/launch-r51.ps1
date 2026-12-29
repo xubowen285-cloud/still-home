@@ -19,10 +19,10 @@ function Require-Exact([string]$Path,[string]$Hash) {
  if(!(Test-Exact $Path $Hash)){throw "Missing or invalid checksum: $Path"}
 }
 function Set-PortableEnvironment([string]$Portable) {
- foreach($dir in @('userdata','logs','appdata','localappdata','tmp','config')){New-Item -ItemType Directory -Force -Path (Join-Path $Portable $dir)|Out-Null}
+ foreach($dir in @('userdata','logs','userdata\appdata','userdata\localappdata','tmp','config')){New-Item -ItemType Directory -Force -Path (Join-Path $Portable $dir)|Out-Null}
  $env:SH_PORTABLE_ROOT=$Portable
- $env:APPDATA=Join-Path $Portable 'appdata'
- $env:LOCALAPPDATA=Join-Path $Portable 'localappdata'
+ $env:APPDATA=Join-Path $Portable 'userdata\appdata'
+ $env:LOCALAPPDATA=Join-Path $Portable 'userdata\localappdata'
  $env:TEMP=Join-Path $Portable 'tmp'
  $env:TMP=$env:TEMP
  $env:XDG_DATA_HOME=$env:APPDATA
@@ -125,5 +125,6 @@ try {
  if($rc -ne 0){throw "Game exited with code $rc; see portable-r51 logs."}
  exit 0
 } catch { Write-Error -ErrorAction Continue $_; exit 1 }
+
 
 
