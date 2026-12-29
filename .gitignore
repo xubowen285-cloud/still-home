@@ -43,3 +43,5 @@ Thumbs.db
 
 # R60 portable local state; never commit runtime, logs or saves
 /portable-r60/
+# Import-only owned override; user-supplied override is preserved.
+/game-r51/override.cfg

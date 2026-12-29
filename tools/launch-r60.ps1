@@ -81,6 +81,37 @@ function Require-ReleaseClosure([string]$Project,[string]$Manifest,[bool]$Fresh)
   }
  }
 }
+function Invoke-SafeImport([string]$Exe,[string]$Project,[string]$ImportLog) {
+ # Godot 4.5 official ProjectSettings editor/import/use_multiple_threads.
+ # This project-local official override applies to editor import only.
+ $path=Join-Path $Project 'override.cfg'
+ $sha='7db21752101e55089deefc8805a3994138bf9256603ca22ed54117eca8de5deb'
+ $content=(@('; StillHome R60 launcher-owned import-only setting','[editor]','import/use_multiple_threads=false','') -join [char]10)
+ $bytes=[System.Text.Encoding]::ASCII.GetBytes($content)
+ $owned=$false
+ if(Test-Path -LiteralPath $path){
+  $item=Get-Item -LiteralPath $path
+  # Existing user config is never replaced or removed.
+  if(!$item.PSIsContainer -and !($item.Attributes -band [IO.FileAttributes]::ReparsePoint) -and (Test-Exact $path $sha)){$owned=$true}
+  else {Write-Host 'Existing project override.cfg preserved. Resource import will use your existing configuration.'}
+ }else{
+  $stream=[System.IO.File]::Open($path,[System.IO.FileMode]::CreateNew,[System.IO.FileAccess]::Write)
+  try{$stream.Write($bytes,0,$bytes.Length)}finally{$stream.Dispose()}
+  Require-Exact $path $sha
+  $owned=$true
+ }
+ try{
+  if($owned){Write-Host 'First-time resource import: bounded peak-memory sequential Godot import; no runtime visual settings changed.'}
+  & $Exe --headless --path $Project --editor --import --log-file $ImportLog
+  $importExit=$LASTEXITCODE
+  if($importExit -ne 0){throw "Godot import exited $importExit"}
+ }finally{
+  if($owned -and (Test-Path -LiteralPath $path -PathType Leaf)){
+   $item=Get-Item -LiteralPath $path
+   if(!($item.Attributes -band [IO.FileAttributes]::ReparsePoint) -and (Test-Exact $path $sha)){Remove-Item -LiteralPath $path}
+  }
+ }
+}
 function Get-ImportKey([string]$Manifest) {
  if(!(Test-Path -LiteralPath $Manifest -PathType Leaf)){throw "Missing release manifest: $Manifest"}
  return ('Godot-4.5.1-f62fdbde1 manifest-sha256='+ (Get-ExactSha $Manifest))
@@ -116,7 +147,7 @@ try {
  if($Import -or !(Test-Path -LiteralPath $cache -PathType Container) -or $cachedKey -ne $key){
   Require-ReleaseClosure $project (Join-Path $root 'RELEASE-MANIFEST-R60.json') (!(Test-Path -LiteralPath $cache -PathType Container))
   Write-Host 'Preparing original project resources. First launch can take several minutes; please wait.'
-  & $exe --headless --path $project --editor --import --log-file (Join-Path $log "import-$stamp.log")
+  Invoke-SafeImport $exe $project (Join-Path $log "import-$stamp.log")
   if($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $cache -PathType Container)){throw 'Godot import failed; see portable-r60 logs.'}
   & $exe --headless --path $project --check-only --script 'res://remake60/slice.gd' --log-file (Join-Path $log "check-$stamp.log")
   if($LASTEXITCODE -ne 0){throw 'Project dependency or script check failed; see logs.'}
@@ -131,4 +162,3 @@ try {
  if($rc -ne 0){throw "Game exited with code $rc; see portable-r60 logs."}
  exit 0
 } catch { Write-Error -ErrorAction Continue $_; exit 1 }
-
