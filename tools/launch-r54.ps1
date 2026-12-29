@@ -68,7 +68,7 @@ function Ensure-Runtime([string]$Runtime,[string]$LocalEngine) {
 }
 function Require-ReleaseClosure([string]$Project,[string]$Manifest,[bool]$Fresh) {
  $doc=Get-Content -LiteralPath $Manifest -Raw | ConvertFrom-Json
- if($doc.schema -ne 1 -or $doc.entry -ne 'res://remake53/slice.tscn' -or $doc.engine -ne '4.5.1.stable.official.f62fdbde1'){throw 'Invalid R54 release manifest'}
+ if($doc.schema -ne 1 -or $doc.entry -ne 'res://remake54/slice.tscn' -or $doc.engine -ne '4.5.1.stable.official.f62fdbde1'){throw 'Invalid R54 release manifest'}
  Require-Exact (Join-Path $Project 'project.godot') $doc.project_config.sha256
  $groups=@($doc.resources,$doc.license_provenance)
  if($Fresh){$groups+=@($doc.source_import_metadata)}
@@ -89,8 +89,8 @@ try {
  if(![Environment]::Is64BitOperatingSystem){throw 'Windows x64 required.'}
  $root=(Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..')).Path
  $project=Join-Path $root 'game-r51'
- $entry='res://remake53/slice.tscn'
- foreach($req in @('project.godot','remake53/slice.tscn','remake53/slice.gd')){
+ $entry='res://remake54/slice.tscn'
+ foreach($req in @('project.godot','remake54/slice.tscn','remake54/slice.gd')){
   if(!(Test-Path -LiteralPath (Join-Path $project $req) -PathType Leaf)){throw "Missing project file: $req. Extract or clone the entire release."}
  }
  $key=Get-ImportKey (Join-Path $root 'RELEASE-MANIFEST-R54.json')
@@ -118,7 +118,7 @@ try {
   Write-Host 'Preparing original project resources. First launch can take several minutes; please wait.'
   & $exe --headless --path $project --editor --import --log-file (Join-Path $log "import-$stamp.log")
   if($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $cache -PathType Container)){throw 'Godot import failed; see portable-r54 logs.'}
-  & $exe --headless --path $project --check-only --script 'res://remake53/slice.gd' --log-file (Join-Path $log "check-$stamp.log")
+  & $exe --headless --path $project --check-only --script 'res://remake54/slice.gd' --log-file (Join-Path $log "check-$stamp.log")
   if($LASTEXITCODE -ne 0){throw 'Project dependency or script check failed; see logs.'}
   Set-Content -LiteralPath $marker -Value $key -Encoding ASCII
  }
