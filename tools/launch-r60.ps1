@@ -85,8 +85,8 @@ function Invoke-SafeImport([string]$Exe,[string]$Project,[string]$ImportLog) {
  # Godot 4.5 official ProjectSettings editor/import/use_multiple_threads.
  # This project-local official override applies to editor import only.
  $path=Join-Path $Project 'override.cfg'
- $sha='7db21752101e55089deefc8805a3994138bf9256603ca22ed54117eca8de5deb'
- $content=(@('; StillHome R60 launcher-owned import-only setting','[editor]','import/use_multiple_threads=false','') -join [char]10)
+ $sha='f90d195713ea609b9083c122657311cc7a914860decf5a2089be5de1b97f6b49'
+ $content=(@('; StillHome R60 launcher-owned import-only setting','[editor]','import/use_multiple_threads=false','[rendering]','textures/lossless_compression/force_png=true','') -join [char]10)
  $bytes=[System.Text.Encoding]::ASCII.GetBytes($content)
  $owned=$false
  if(Test-Path -LiteralPath $path){
@@ -101,7 +101,7 @@ function Invoke-SafeImport([string]$Exe,[string]$Project,[string]$ImportLog) {
   $owned=$true
  }
  try{
-  if($owned){Write-Host 'First-time resource import: bounded peak-memory sequential Godot import; no runtime visual settings changed.'}
+  if($owned){Write-Host 'First-time resource import: bounded peak-memory sequential Godot import with lossless PNG storage; no runtime visual settings changed.'}
   & $Exe --headless --path $Project --editor --import --log-file $ImportLog
   $importExit=$LASTEXITCODE
   if($importExit -ne 0){throw "Godot import exited $importExit"}
