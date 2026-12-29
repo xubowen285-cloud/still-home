@@ -1,0 +1,190 @@
+{
+  "source": "original author homestead.glb project-only collaboration",
+  "source_sha256": "6bbc9b63965d384bf01291f0b541e273dc475de92e02ae850ecea8a4a5a34f56",
+  "geometry_views": [
+    {
+      "source": 1255,
+      "destination": 0,
+      "bytes": 264,
+      "sha256": "3a9db727613a4656541185d877def5a14271129e21e7e38d0f5b601cf685e2a7"
+    },
+    {
+      "source": 1783,
+      "destination": 1,
+      "bytes": 1152,
+      "sha256": "32b5756adb86bd31ba3d558899ef0629a2f92b1ddabaff681452d5a2205d2d37"
+    },
+    {
+      "source": 1784,
+      "destination": 2,
+      "bytes": 1152,
+      "sha256": "4024a4aa22ee9f2000390d501e9db95ef7759953a2efba23fb34a809aae83a5b"
+    },
+    {
+      "source": 1785,
+      "destination": 3,
+      "bytes": 768,
+      "sha256": "5a368f51eece9cd668846c5240be27edaf72be6ec2d3d0c20b8e04bc8d8da9c7"
+    },
+    {
+      "source": 1786,
+      "destination": 4,
+      "bytes": 1536,
+      "sha256": "0fba47f75165109c6ff1404fd9de6b5fca04706134c48a07682cf11e9d93f518"
+    },
+    {
+      "source": 1791,
+      "destination": 5,
+      "bytes": 960,
+      "sha256": "085f24399c094d78e170ccb5ce7e7440a698e3f2c5a9018de2f8194c1af809dc"
+    },
+    {
+      "source": 1787,
+      "destination": 6,
+      "bytes": 2280,
+      "sha256": "bc55d3e30894eae070268ca4f6789f5951dfd6a5a584679ab84ab9f7ec2451f2"
+    },
+    {
+      "source": 1788,
+      "destination": 7,
+      "bytes": 2280,
+      "sha256": "14cc00e7d65dbcac00402ae8ca4c3d681720c26be4687060f97e5ccea771cae7"
+    },
+    {
+      "source": 1789,
+      "destination": 8,
+      "bytes": 1520,
+      "sha256": "1a073ecaa28410b6bd58f4fc370dea4dd787cd0db8dd59f1a74e4df8ae1c0147"
+    },
+    {
+      "source": 1790,
+      "destination": 9,
+      "bytes": 3040,
+      "sha256": "ae71588ae84b5b3588f8dd8478ea8477037bf8217ef5326397ba3d60c92b3d9d"
+    },
+    {
+      "source": 1796,
+      "destination": 10,
+      "bytes": 7128,
+      "sha256": "a7038dfac0806499bbd92551fd93cc9e480cf53a7aa3a0dbd5ba7b6cd394e578"
+    },
+    {
+      "source": 1792,
+      "destination": 11,
+      "bytes": 9060,
+      "sha256": "8be407ed1cdb60affb602ea1d96a8337afdd82d7226fa115c7ae51079872887c"
+    },
+    {
+      "source": 1793,
+      "destination": 12,
+      "bytes": 9060,
+      "sha256": "fbb5537c0a1618ab7cb3d7347d92e590ec485eaf50d93595e1e85435a2f59622"
+    },
+    {
+      "source": 1794,
+      "destination": 13,
+      "bytes": 6040,
+      "sha256": "19ede3aae982ae2569e3cb036dbc715fab91949d5ad16be6cc8eac97bc632e0d"
+    },
+    {
+      "source": 1795,
+      "destination": 14,
+      "bytes": 12080,
+      "sha256": "e959818f54e023b13d33cbb55dec65df1d77ae17ff98945924076639d7cec92b"
+    },
+    {
+      "source": 1801,
+      "destination": 15,
+      "bytes": 3708,
+      "sha256": "0c50e09c34366c6af51a856ad568889083905ed4e377bb980adf008a231deea8"
+    },
+    {
+      "source": 1797,
+      "destination": 16,
+      "bytes": 4944,
+      "sha256": "87c0da8350c6c81c6a0b07adf4e604cb31e7e9feccf88475ce63b24f4010dd45"
+    },
+    {
+      "source": 1798,
+      "destination": 17,
+      "bytes": 4944,
+      "sha256": "b9d50962dcd02c304f80b41749ff1dbf0be2dc7e4a68888695bedb0031728510"
+    },
+    {
+      "source": 1799,
+      "destination": 18,
+      "bytes": 3296,
+      "sha256": "6a1937d021d686afa91308d43c7cd1bb83f8109ddf101d9527c3679eb2edf5e6"
+    },
+    {
+      "source": 1800,
+      "destination": 19,
+      "bytes": 6592,
+      "sha256": "61f104368d8ca2bad8a7bb0e96ee3c1ce54efab124ba0cfdc45be2f00ade85af"
+    }
+  ],
+  "textures": [
+    {
+      "source": "homestead_F_16_2048_Normal.jpg",
+      "new": "textures/homestead_F_16_2048_Normal.jpg",
+      "sha256": "9868fae075e994af8a26a83ddd2b1d635ea4a6cc575d536cbdc258c7a5efb30f",
+      "bytes": 1478843
+    },
+    {
+      "source": "homestead_F_16_2048_ORM.jpg",
+      "new": "textures/homestead_F_16_2048_ORM.jpg",
+      "sha256": "2ae81e28d6ef4c00a02804c4d2657ac736d279fb265ef75378d2876bfc59a520",
+      "bytes": 785939
+    },
+    {
+      "source": "homestead_F_16_2048_BaseColor.jpg",
+      "new": "textures/homestead_F_16_2048_BaseColor.jpg",
+      "sha256": "aea730842de3fa5f7330a010bab82a3c39f15bd8a4f10d6b8cf349aad4643365",
+      "bytes": 1309199
+    },
+    {
+      "source": "homestead_F_17_512_Normal.jpg",
+      "new": "textures/homestead_F_17_512_Normal.jpg",
+      "sha256": "30bd71d471fa4e4de9b6e2e881e64c242aea34fa90c7e76e3220823b8c35cdc0",
+      "bytes": 50130
+    },
+    {
+      "source": "homestead_F_17_512_ORM.jpg",
+      "new": "textures/homestead_F_17_512_ORM.jpg",
+      "sha256": "0b4ce24f4adf1d212e6b64fa84ef6c4d0b2f4d4bbd0c380eecfbc4ba3eb77732",
+      "bytes": 52151
+    },
+    {
+      "source": "homestead_F_17_512_BaseColor.jpg",
+      "new": "textures/homestead_F_17_512_BaseColor.jpg",
+      "sha256": "3a30cc12a76c270f5ae7c75b2f76749bb678e11816d6afdf2a22bcf664901075",
+      "bytes": 104060
+    }
+  ],
+  "selected": [
+    {
+      "node": 100,
+      "name": "F_围裙_木钩",
+      "triangles": 204,
+      "translation": [
+        3.1,
+        2.19,
+        -3.205
+      ]
+    },
+    {
+      "node": 101,
+      "name": "F_蓝印花围裙",
+      "triangles": 1806,
+      "translation": [
+        3.102,
+        2.224,
+        -3.099
+      ]
+    }
+  ],
+  "hook_pbr": "original native mesh roles; runtime replace only original wood hook with existing original scan wood countertop PBR. Source cloth textures remain exact.",
+  "sha_gltf": "8569e536c82daeaf6fb9dfe3edfbabd82f9508bb3426c0d821d8ba9395f86522",
+  "sha_bin": "6eb58daad7f0610a6db6b1d3353d95d1530294cd0a575776545086fbe1721044",
+  "raw_bytes": 3867593
+}

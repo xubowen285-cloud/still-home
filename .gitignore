@@ -37,3 +37,6 @@ Thumbs.db
 /portable-r53/
 # R54 portable local runtime and saves
 /portable-r54/
+
+# R56 portable local state; never commit runtime, logs or saves
+/portable-r56/

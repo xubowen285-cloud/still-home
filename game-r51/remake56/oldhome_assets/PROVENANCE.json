@@ -1,0 +1,37 @@
+{
+  "scope": "Derivative color of existing project-authorized R12 actual scan paint, sRGB->linear paint hue transfer preserving source crack/wood and full UV. All normal/ORM source files remain exact. No external asset. Cabinet body instance only; original atlas other users unaffected.",
+  "mask": "smoothstep(.18,.42,luminance)*(1-smoothstep(.17,.35,linear chroma)); linear pigment multiplier(.39,.31,.17)",
+  "source_cabinet_glb_sha256": "cc905fd6961800b729c452ac5f6b7a24aea3a09e714a692b0eac8a7bfd8475ec",
+  "files": [
+    {
+      "role": "donor_1_diff",
+      "source_sha256": "8c2114233c0d425cad46dbd7853d8e5d88615c28f712673ba5949868d8008213",
+      "new_file": "donor_1_diff_old_ochre.png",
+      "new_sha256": "956d8c2cbcd0ce82a9ec5a5127aede6f390d360ad4790a5cdcdc0ef84dc25221",
+      "size": [
+        563,
+        409
+      ]
+    },
+    {
+      "role": "donor_2_diff",
+      "source_sha256": "ea8667ce72b4106bd8cf0a738e77bc8c4a5848f305ef1328c3dfd7c76dc7047a",
+      "new_file": "donor_2_diff_old_ochre.png",
+      "new_sha256": "25383781943d7db17fb415699ecab074842b5efac7b93b7bc5be88c0eafe47f4",
+      "size": [
+        536,
+        388
+      ]
+    },
+    {
+      "role": "cabinet original atlas body only",
+      "source_sha256": "4d6fe281dd8c5b9fb9f6ea8db40862e1bce69490ccce7c7f84f1a0851b983edd",
+      "new_file": "cabinet_body_old_ochre.png",
+      "new_sha256": "a105f099a85c281db928c3c28c58373370ce4397806d1145c8b1f98c252b755f",
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  ]
+}
