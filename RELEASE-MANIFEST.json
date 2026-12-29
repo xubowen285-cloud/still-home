@@ -3310,6 +3310,246 @@
     "remake22/bedroom/bed_2.png.import": {
       "bytes": 1002,
       "sha256": "e1045257af9a99d152d2ae84c9fffd5023a7b6dd24eba9f45673d4c3fd51c0f4"
+    },
+    "remake39/investigate_memory.gd.uid": {
+      "bytes": 19,
+      "sha256": "2f4457b1551b000c0f2f05979d868b66755d3cb333dc310bc02dfc11e43b7fc7"
+    },
+    "remake39/investigation_risk.gd.uid": {
+      "bytes": 19,
+      "sha256": "686ca548608c0387813348e6a519b655e2729e8e49961cf5f299d222855e3582"
+    },
+    "remake39/presence_dynamic.gd.uid": {
+      "bytes": 19,
+      "sha256": "ca98d91e10705968f916dc5ecbc849a868f790c4ab5b7030062aa91363419280"
+    },
+    "remake39/step_stimulus.gd.uid": {
+      "bytes": 20,
+      "sha256": "fd70e056b0278eab3b215ceeb0fb124b616238ef36ed0881671f4ac3f7381bca"
+    },
+    "remake39/unknown_presence_visual.gd.uid": {
+      "bytes": 20,
+      "sha256": "993ff49269533c6cb6109266d20aa33c6070df6b3493a8a4c04dc01131041bf7"
+    },
+    "remake39c/bedside_oil_c.gd.uid": {
+      "bytes": 19,
+      "sha256": "3d9322b51751a696348cfd67d7bb0331bb4c505c9e5141b0d671bf484bd1866a"
+    },
+    "remake39c/paper_figure.gd.uid": {
+      "bytes": 19,
+      "sha256": "fff2717ab1aa4a65c5cc6d12057f7a329baf36ad14e69cdd08fb92a4d441b9e6"
+    },
+    "remake39c/slice.gd.uid": {
+      "bytes": 20,
+      "sha256": "a9249a88d7a980cd783277a963072f441d66b230ab6cf7a06d7c816466b330cc"
+    },
+    "remake40/manifestation_gate.gd.uid": {
+      "bytes": 20,
+      "sha256": "126a4daaf0281f7b1d25e48bf089d464d3f859b277f13078776319d2e46c11f0"
+    },
+    "remake40/slice.gd.uid": {
+      "bytes": 19,
+      "sha256": "ff083c360dceead57dc1908ce021dacff8b640e66a576b40684e49b001e63611"
+    },
+    "remake40/unknown_presence_visual.gd.uid": {
+      "bytes": 19,
+      "sha256": "8558446780437ad6cea4c5707d1c6e3c3a02016044c7301edbc7a21169818155"
+    },
+    "remake40b/manifestation_gate.gd.uid": {
+      "bytes": 20,
+      "sha256": "04b4095ce026ac5895645ebdb89d8a661eae90fe55a791b1afb6441849f0491d"
+    },
+    "remake40b/slice.gd.uid": {
+      "bytes": 19,
+      "sha256": "dc753bda390266dfe8640040e92da33fcede98a5c54bdd1bdf617668443709d4"
+    },
+    "remake41/unknown_presence_visual.gd.uid": {
+      "bytes": 20,
+      "sha256": "078916b2edb9ff82742198299ae0f642bc0e592b21201f2edb98ca38822375e6"
+    },
+    "remake41b/passage_oil.gd.uid": {
+      "bytes": 20,
+      "sha256": "febb93888b9859a34b89ae9f2d98a5dee8118cd5041cc1f72d557afa0f650a15"
+    },
+    "remake42/replaced_high_light.gd.uid": {
+      "bytes": 19,
+      "sha256": "cc32b12ad7c5085343806f2eca39165785cd3b30b0c6dfcc66cbcf2a7db20d87"
+    },
+    "remake43/face_local_variant.gd.uid": {
+      "bytes": 20,
+      "sha256": "fe5242c92844f137046446ba01cc525a4ffd175895c955cf92f6f8ecbe0c2a67"
+    },
+    "remake43b/mesh_variant_receipt.gd.uid": {
+      "bytes": 20,
+      "sha256": "dc6728a159d2fd7b3619a1700f9c34c2ad83c1807bf40489023fae63e85e8c45"
+    },
+    "remake43b/unknown_presence_visual.gd.uid": {
+      "bytes": 20,
+      "sha256": "bb8ef48e179cab9bad66162aba08f33bc313be62716bb6ad77b3e0c4dee22aa7"
+    },
+    "remake44/door_foley.gd.uid": {
+      "bytes": 20,
+      "sha256": "deb429401bfaa4560d322ed8f674c05dec4285f14ea110c55846bdfaa2b3d049"
+    },
+    "remake44/unknown_presence_visual.gd.uid": {
+      "bytes": 20,
+      "sha256": "8e8a25e114a6733581e235477ea4b217b57d850a5f021d95172bfaf11a7e277b"
+    },
+    "remake44b/slice.gd.uid": {
+      "bytes": 19,
+      "sha256": "cd3393f4c37b43282bffa4faed9b866e73db0769d44ab2182413d8d3bb658259"
+    },
+    "remake44b/unknown_presence_visual.gd.uid": {
+      "bytes": 20,
+      "sha256": "d7cbbf3ad4ede601d84e332ed534bc77c8a731db4b8649166a84eda370c626b1"
+    },
+    "remake47/bedside_hand_choice.gd.uid": {
+      "bytes": 20,
+      "sha256": "8f7bd987d628a36cd1adcdbb8d63e5efd06d2f57065650521027470be82904d1"
+    },
+    "remake47/bedside_hand_foley.gd.uid": {
+      "bytes": 20,
+      "sha256": "c5ea6ce870fdb4acc394994b526dd3dd21ed4b638555599957f58caa76b4bd56"
+    },
+    "remake47/bedside_hand_intent.gd.uid": {
+      "bytes": 20,
+      "sha256": "e4b3ff59b01aeba1ed169f37333c5877caf974b3ddd5bec00ec4af6610582ea3"
+    },
+    "remake47/bedside_near_witness.gd.uid": {
+      "bytes": 19,
+      "sha256": "6733a838921ff8ccc2f92ef9251a0c69970f9efd17370fa87fb479e58ac6e561"
+    },
+    "remake47/hero_arm_pose.gd.uid": {
+      "bytes": 20,
+      "sha256": "1e22a630c6c6298ad66d150fcdd106500e3db195c8db54ba16160dbb1ecd9a0d"
+    },
+    "remake47/portable_save_transaction.gd.uid": {
+      "bytes": 20,
+      "sha256": "318a8e1e1b75842e2ce5332a36b1ef47d58cc74fc38cea03f5c18520d396a3c0"
+    },
+    "remake47/slice.gd.uid": {
+      "bytes": 20,
+      "sha256": "d4965b9979fb6f0793f1b54491adb9feab18ef0fa9b78afdc81a2e1415e4e60b"
+    },
+    "remake48/assets/sedan_glass.gdshader.uid": {
+      "bytes": 20,
+      "sha256": "5d3cc99e4594814ac43a63a474be5c988e1436519f4af4e97471284d1bd651d7"
+    },
+    "remake48/cabin_checkpoint_transaction.gd.uid": {
+      "bytes": 20,
+      "sha256": "5f785ab73dc7b5313d253111fde86190d4df738f1365ee81cde26a302b0d056b"
+    },
+    "remake48/cabin_cloth_foley.gd.uid": {
+      "bytes": 20,
+      "sha256": "b8cb9ccbf442f63d9d7af8da8b48a7825ea6866dd60fc1a78ef2a0d068b46e2e"
+    },
+    "remake48/cabin_geometry.gd.uid": {
+      "bytes": 19,
+      "sha256": "49d192e4979c299ec40ab1c217bac20732b788b15227e9e9f0085a5421bec7a3"
+    },
+    "remake48/cabin_story_flow.gd.uid": {
+      "bytes": 20,
+      "sha256": "146251f767bd5f11ee91d921c078263690b43cca9acf690bdb9dbead14df1341"
+    },
+    "remake48/parked_cabin_actors.gd.uid": {
+      "bytes": 20,
+      "sha256": "b15d10ea3430ceaf5f60cf93a5ee27f28048890b28467c37984760345c2102ee"
+    },
+    "remake48/slice.gd.uid": {
+      "bytes": 19,
+      "sha256": "624bad7e965853f289061d8e55be678e9a78261129980c3f26a1dd27ab8eb94f"
+    },
+    "remake49/checkpoint_transaction.gd.uid": {
+      "bytes": 20,
+      "sha256": "5b0758fe8a61da89c127bba65e97c4175293dc38f48ba0098c45325cbdb69bcd"
+    },
+    "remake49/exit_witness.gd.uid": {
+      "bytes": 20,
+      "sha256": "02fc7ce9d8b18467c76ad866acdbfa28f163e16ccb5804313ce03286ec204c6c"
+    },
+    "remake49/quiet_ending.gd.uid": {
+      "bytes": 20,
+      "sha256": "49d18ae1b353484a9da9514d94cc99d28c598d6f32e9729f5a656334b66f2ef9"
+    },
+    "remake49/slice.gd.uid": {
+      "bytes": 19,
+      "sha256": "c678b2337fc6e2bac77961d3ae6d5231bd617c538c496cbf562fec31d3a2adb8"
+    },
+    "remake50/checkpoint_transaction.gd.uid": {
+      "bytes": 20,
+      "sha256": "7f5cc2debef7be0cc8f73e57a590209611a26215539a34cbca1c689b57c3fe87"
+    },
+    "remake50/contact_branch.gd.uid": {
+      "bytes": 20,
+      "sha256": "5a3d03186256df28b65e75a8a6fbcb2ed781200be7d727488f5fe15e1c3251f5"
+    },
+    "remake50/contact_presence.gd.uid": {
+      "bytes": 19,
+      "sha256": "c0f512731ea97ac4db1409e3efc3f2a00c23376baa06335b17d174c6e79d230b"
+    },
+    "remake50/contact_receipt.gd.uid": {
+      "bytes": 20,
+      "sha256": "5b0700bfa82c38d7dbb4bf84a98215413a3e8294c1e54005d66a1126527c9269"
+    },
+    "remake50/grounded_contact_pose.gd.uid": {
+      "bytes": 20,
+      "sha256": "03c11179ac09551a702d42936a457a6d646a032ad932c1181ad5b7e275a9d7fd"
+    },
+    "remake50/local_source_route.gd.uid": {
+      "bytes": 20,
+      "sha256": "c5ec915115685b4ae313b0db798a2c69a10ede5ae74d83381f6906dc72e0d415"
+    },
+    "remake50/native_skin_contact.gd.uid": {
+      "bytes": 20,
+      "sha256": "98f1e7792c21496474ee3de23ca71957b805a8d2b0febfa8f9b738b210b051db"
+    },
+    "remake50/physical_contact_session.gd.uid": {
+      "bytes": 20,
+      "sha256": "eff8ec4b790dda6f769f26db6e6316c872fbda26137cc336889381d154b5c150"
+    },
+    "remake50/signed_triangle_map.gd.uid": {
+      "bytes": 19,
+      "sha256": "3c985ebe7911eb472a0a046c3428bc7e72c8b0924586095a2aa4f0d1434b738f"
+    },
+    "remake50/slice.gd.uid": {
+      "bytes": 20,
+      "sha256": "94b9970d75243cc018de9d41610d57324a4522e1890853bfcd336d42f15574e2"
+    },
+    "remake50/transition_runtime.gd.uid": {
+      "bytes": 20,
+      "sha256": "99f32fa41365dbc5f6266bec7143886a696c38dfc95d2056003727a924e38fcc"
+    },
+    "remake51/audio/car_cuff_01.wav.import": {
+      "bytes": 506,
+      "sha256": "c7bc250e47e9f35ecb3555592c44d8ce7952aeee34f392e006fd71ccafc51fe3"
+    },
+    "remake51/checkpoint_transaction.gd.uid": {
+      "bytes": 20,
+      "sha256": "06d87aac69964109da9c8b21b3296b5c08859bee76392e706e4b05aeabfd74e3"
+    },
+    "remake51/cuff_audio.gd.uid": {
+      "bytes": 20,
+      "sha256": "ec3989d7e313542e8f73391e373a7cec6ec71db5e71ff33336bfa3cfe785c390"
+    },
+    "remake51/cuff_morph.gd.uid": {
+      "bytes": 20,
+      "sha256": "7aadb25aab58ad7237324f1b3ecb11fc2891e0f9f919af8f045852a213fe1bde"
+    },
+    "remake51/cuff_observation.gd.uid": {
+      "bytes": 20,
+      "sha256": "f308776abe1fa6792cfa311c462684649ccb542efd19019dface42d3da5f5f9e"
+    },
+    "remake51/father_cuff_driver.gd.uid": {
+      "bytes": 19,
+      "sha256": "bb7cc2607898b6e017d3392be37256103ca78d2d435026cabf7a9b5dff085265"
+    },
+    "remake51/slice.gd.uid": {
+      "bytes": 19,
+      "sha256": "afc71b5e5369bafbbbbda92219d4e035327adaf954fb40250648e251ded9a641"
+    },
+    "remake51/unquiet_ending.gd.uid": {
+      "bytes": 19,
+      "sha256": "567d23df6aeca8a7db016b77f407e14694e931bec3194f664cb6f1e54eed107a"
     }
   }
 }
