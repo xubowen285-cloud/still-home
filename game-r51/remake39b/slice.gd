@@ -89,6 +89,8 @@ func form_visible_at(p:Vector3)->bool:
 func form_story_visible(p:Vector3)->bool:
  if paper_ready:return paper.readable_samples()>=2
  return super.form_story_visible(p)
+func paper_motion_near_lamp(actual_local_proximity:bool)->bool:
+ return actual_local_proximity
 func tick_form(dt:float)->void:
  if not paper_ready:return super.tick_form(dt)
  if paper_lamp_installed and not bedside_oil.active and lamp_validation_age<.65:
@@ -103,6 +105,7 @@ func tick_form(dt:float)->void:
  if moon_ready:moon_cloud.step(dt,reduced_flicker,r39b_qa_matched_moon_factor if qa else -1.)
  var known:bool=verified_photo or stage in ["r19_phone","r20_recheck_incense","r20_end"] or (next_flow and next_flow.message_acknowledged)
  var near_lamp:bool=bedside_oil.active and cam.global_position.distance_to(bedside_oil.source.global_position)<2.55
+ near_lamp=paper_motion_near_lamp(near_lamp)
  # Only the loose normal/after read dwell is sampled. Motion safety queries
  # actual whole sweeps on every tick where a pose can move, not a cached view.
  paper_observation_scan-=dt

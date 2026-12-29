@@ -98,14 +98,19 @@ func r38_do_catch(contact:Dictionary)->void:
 func request_r38_retry()->bool:
  if not r38_ready or not threat.failed or r38_failure_age<.95:return false
  r38_retry_pending=true;return true
+func r38_checkpoint_position()->Vector3:
+ return R38_CHECKPOINT
+func r38_checkpoint_face()->Vector3:
+ return Vector3(2.10,1.6,2.45)
 func r38_checkpoint_floor()->bool:
+ var checkpoint_position:=r38_checkpoint_position()
  var shell:=body.get_child(0) as CollisionShape3D
  if not shell or not shell.shape:return false
  var world:=body.get_world_3d().direct_space_state;var ex:Array[RID]=[body.get_rid()]
- var shape:=PhysicsShapeQueryParameters3D.new();shape.shape=shell.shape;shape.transform=Transform3D(Basis.IDENTITY,R38_CHECKPOINT+shell.position);shape.collision_mask=1;shape.exclude=ex;shape.collide_with_areas=false;shape.collide_with_bodies=true
- var q:=PhysicsRayQueryParameters3D.create(R38_CHECKPOINT+Vector3(0.,.25,0.),R38_CHECKPOINT-Vector3(0.,.20,0.),1,ex)
+ var shape:=PhysicsShapeQueryParameters3D.new();shape.shape=shell.shape;shape.transform=Transform3D(Basis.IDENTITY,checkpoint_position+shell.position);shape.collision_mask=1;shape.exclude=ex;shape.collide_with_areas=false;shape.collide_with_bodies=true
+ var q:=PhysicsRayQueryParameters3D.create(checkpoint_position+Vector3(0.,.25,0.),checkpoint_position-Vector3(0.,.20,0.),1,ex)
  var hit:=world.intersect_ray(q)
- return world.intersect_shape(shape,1).is_empty() and not hit.is_empty() and float(hit.position.y)<=R38_CHECKPOINT.y+.025 and float(hit.normal.y)>.85
+ return world.intersect_shape(shape,1).is_empty() and not hit.is_empty() and float(hit.position.y)<=checkpoint_position.y+.025 and float(hit.normal.y)>.85
 func r38_recover()->bool:
  var checkpoint:=r38_checkpoint()
  if not bool(checkpoint.verified) or not r38_checkpoint_floor() or not director.anchors.has("kitchen_center") or not is_instance_valid(director.source):return false
@@ -117,7 +122,7 @@ func r38_recover()->bool:
  rest_attempt.restore(false);previous_rest_phase="idle";bedside.stand();bedside.height=1.60
  next_flow.close_message();phone_label.text="";phone_label.set_meta("remaining",0.)
  body.velocity=Vector3.ZERO;drive=Vector2.ZERO;stride=0.
- body.global_position=R38_CHECKPOINT;body.force_update_transform();head.position.y=1.60;face(Vector3(2.10,1.6,2.45))
+ body.global_position=r38_checkpoint_position();body.force_update_transform();head.position.y=1.60;face(r38_checkpoint_face())
  director.current="kitchen_center";director.at=director.v(director.anchors[director.current]["xz"]);director.target="";director.path.clear();director.cursor=0;director.previous_anchor="";director.mode_required="";director.holding=false;director.hidden_time=0.;director.dwell=1.18;director.step_dist=0.;director.step_number=0;director.audible_last={};director.source.stop();director.source.global_position=director.at+Vector3(0.,.085,0.);director.since_sound=30.;director.hush.stop();director.hush.volume_db=-60.
  previous_move_number=director.actual_move_count;r38_last_player=body.global_position;r38_previous_source=director.at
  r38_voice.stop();r38_ring_wait=false;r38_retry_pending=false;r38_failure_age=0.;r38_cover.visible=false;r38_failure_label.visible=false

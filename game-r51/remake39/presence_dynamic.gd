@@ -55,7 +55,8 @@ func investigation_allowed(game:Node3D)->bool:
  # Original bedroom sequence remains separately authored; its real movement
  # and stillness rules take precedence. No investigation during daylight.
  var follow=game.get("next_flow")
- return follow!=null and follow.message_acknowledged and not bool(game.get("dawn_installed")) and special_phase()=="idle"
+ var early:bool=game.has_method("r53_actual_early_investigation") and bool(game.call("r53_actual_early_investigation"))
+ return (early or (follow!=null and follow.message_acknowledged)) and not bool(game.get("dawn_installed")) and special_phase()=="idle"
 func choose_edge(game:Node3D)->bool:
  if not investigation_allowed(game):return super.choose_edge(game)
  if investigation.phase=="search":return false

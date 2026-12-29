@@ -33,3 +33,5 @@ Thumbs.db
 /game-r51/.godot/
 /game-r51/userdata/
 
+# R53 candidate isolated runtime and player state
+/portable-r53/

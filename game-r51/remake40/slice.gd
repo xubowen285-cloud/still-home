@@ -71,8 +71,10 @@ func r38_recover()->bool:
   entity.reset_hidden();director.reset_investigation();manifestation.reset();r39_entity_body.collision_layer=0;r39_last_entity_shown=false;r39_entity_first_seen=false
   record("r39_actual_presence_reset_on_explicit_checkpoint",{"actual_position":str(director.at),"only_player_requested_retry":true})
  return ok
+func r39_actual_story_context()->bool:
+ return next_flow.message_acknowledged and memory_discovered
 func r39_record_visual(dt:float)->void:
- var should_exist:bool=manifestation.wants_body(next_flow.message_acknowledged and memory_discovered and not dawn_installed,threat.phase,threat.step_sequence,entity.is_shown())
+ var should_exist:bool=manifestation.wants_body(r39_actual_story_context() and not dawn_installed,threat.phase,threat.step_sequence,entity.is_shown())
  if director.may_reveal_visual():
   var ok:bool=entity.sync(director.at,dt,should_exist,threat.failed)
   var e:Dictionary=entity.proof()
@@ -118,7 +120,7 @@ func _physics_process(dt:float)->void:
   var distance:float=director.distance_to_player(self,director.at)
   if threat.phase=="idle" and near_seq>r39_last_armed_source_step and distance<=2.10:
    var old_sound:Dictionary=near_evidence.get("source_step",{})
-   if threat.arm_investigation(next_flow.message_acknowledged and memory_discovered,int(near_evidence.get("actual_stimulus_sequence",0)),near_seq,not bool(old_sound.get("visible_at_emit",true)),distance):
+   if threat.arm_investigation(r39_actual_story_context(),int(near_evidence.get("actual_stimulus_sequence",0)),near_seq,not bool(old_sound.get("visible_at_emit",true)),distance):
     r39_last_armed_source_step=near_seq
     record("r39_actual_last_heard_investigation_near_threat_armed",{"source_evidence":near_evidence,"actual_source_position":str(director.at),"actual_body_distance_m":distance,"not_immobile_player_immunity":true});save()
  if threat.phase=="warned" and entity.is_shown():
