@@ -1,0 +1,9 @@
+{
+  "new_asset_origin": "Original local procedural paper fibre and handpainted curved-face texture for Still Home; no third-party imagery, music, character or copied assets. Paper geometry custom original folded shells and bamboo framework. Old kerosene lamp meshes/materials shared from approved existing project.",
+  "generator_sha256": "871d4f0eabf626b030e72418f02b6d5392e83d1ab6f37b9c9d65909201dca951",
+  "textures": {
+    "pulp_fiber.png": "e5d46430aa99e0eee457d9a51921f5b738af93b5aac4b26a41184c3f8afe433c",
+    "handpaint_face.png": "1152f43ac0334011c6d60c1d089a9b222326aa25d97d90ceab83988cb2813c4c"
+  },
+  "scope": "project-specific original material plus author-owned inherited game assets"
+}

@@ -1,0 +1,655 @@
+{
+  "source_file": "game/assets/homestead.glb",
+  "source_sha256": "f3c06b1cef196a072b04dcd11c63928930f12b892af1eef80cb56b1df8e5afa8",
+  "selected_names": [
+    "E01_Neighbours",
+    "D01_Ground",
+    "D04_Persimmon"
+  ],
+  "source_triangles": 30396,
+  "view_proof": [
+    {
+      "old_view": 15,
+      "new_view": 0,
+      "length": 186384,
+      "sha256": "d2a562d31786c0e5e955c68266db33f78c0002095046d9bdc53a93c4c0797c7d"
+    },
+    {
+      "old_view": 16,
+      "new_view": 1,
+      "length": 186384,
+      "sha256": "2c005b0cb1bcb3a382f399eb33473005931b02d2118f7718b01328bf0bdba48f"
+    },
+    {
+      "old_view": 17,
+      "new_view": 2,
+      "length": 124256,
+      "sha256": "29b0e71c32d932d1ba0cb31f574fc7b7ce017f8f7679ec3a01438fb9169cb926"
+    },
+    {
+      "old_view": 18,
+      "new_view": 3,
+      "length": 248512,
+      "sha256": "991f51d1000d24d9550c84ebb374f2f7fb72f0b51b2fdcff902188d21db41bed"
+    },
+    {
+      "old_view": 19,
+      "new_view": 4,
+      "length": 78456,
+      "sha256": "7148ec9085bdeb6d02e524e51d37663f61e8a11d5fec7f6ea7aa623228de2af1"
+    },
+    {
+      "old_view": 20,
+      "new_view": 5,
+      "length": 71280,
+      "sha256": "ff92fcfb07195dc2ab52bbaafb09a24f0c4eadd5cd0d796bdb30fae78387ff37"
+    },
+    {
+      "old_view": 21,
+      "new_view": 6,
+      "length": 71280,
+      "sha256": "46d7fb58eaaa2b0648603393ab7c3c8b4fc5019d4a623f92e7afa2d074ea54c8"
+    },
+    {
+      "old_view": 22,
+      "new_view": 7,
+      "length": 47520,
+      "sha256": "9090dba6dcad5c091ed8643ebb0f973a02212fdfd3c643cc675f1daea3d62a4e"
+    },
+    {
+      "old_view": 23,
+      "new_view": 8,
+      "length": 95040,
+      "sha256": "8f4720f46b1f13911c34e4e63b772d6804e37992c82e67859f435ed4f1ec2001"
+    },
+    {
+      "old_view": 24,
+      "new_view": 9,
+      "length": 31680,
+      "sha256": "1735815d749e3be385989b5e33bef63b55010842bd18592ef628b37d0250251b"
+    },
+    {
+      "old_view": 25,
+      "new_view": 10,
+      "length": 61392,
+      "sha256": "6197c73753db341a65f5280d1c11b781d1b52d974d55765202d091f1684c7e4b"
+    },
+    {
+      "old_view": 26,
+      "new_view": 11,
+      "length": 61392,
+      "sha256": "79e2aab63ea4dfe7bf6256aa3e7e64ec00a483edf9e47677c03abdd5ac1342c6"
+    },
+    {
+      "old_view": 27,
+      "new_view": 12,
+      "length": 40928,
+      "sha256": "9749740921da2bc6499946d7f6e26d36e84c531347303adb452107df6f0d0281"
+    },
+    {
+      "old_view": 28,
+      "new_view": 13,
+      "length": 81856,
+      "sha256": "1484458818f1d0716b701fafb4947e7a6576a49649b0f10b22bbdcf6eda73540"
+    },
+    {
+      "old_view": 29,
+      "new_view": 14,
+      "length": 20064,
+      "sha256": "9e4c837468503af388c11c5d2d667282a11be0b663cdcc9ad5fd1e4b20459214"
+    },
+    {
+      "old_view": 30,
+      "new_view": 15,
+      "length": 43164,
+      "sha256": "9540cab318e49acd047223037e4e6e794dbe12b6a65f40280cfabb82197b5b14"
+    },
+    {
+      "old_view": 31,
+      "new_view": 16,
+      "length": 43164,
+      "sha256": "f723a352fa92de4fa0a4971553022bea4ad505c227036635538eab446cbf1b51"
+    },
+    {
+      "old_view": 32,
+      "new_view": 17,
+      "length": 28776,
+      "sha256": "2053ab784675bcb804a32d79f5b78c7c9c51d0a1730171be47127ea75017a682"
+    },
+    {
+      "old_view": 33,
+      "new_view": 18,
+      "length": 57552,
+      "sha256": "606d953edd47eb6a1f0fac7fca45a6732ae6799d810865e9a9c6db065b351c4e"
+    },
+    {
+      "old_view": 34,
+      "new_view": 19,
+      "length": 11424,
+      "sha256": "e8f0ea0f15fcb19625ef07960dd015c11e7ec7f4768d8280ec9d37c0467c162b"
+    },
+    {
+      "old_view": 35,
+      "new_view": 20,
+      "length": 43992,
+      "sha256": "80f3f80f598e8d79af298327354fbffb7b95624a48a2fa136966d920a0d6a071"
+    },
+    {
+      "old_view": 36,
+      "new_view": 21,
+      "length": 43992,
+      "sha256": "06011f29db01e8337c04f6dc3a4ffdf078d71c572e982b872d0f0a346529bc49"
+    },
+    {
+      "old_view": 37,
+      "new_view": 22,
+      "length": 29328,
+      "sha256": "a24b07d1d61824435dd610fe1c871903cb7771c732f6ea0dd90d1834f120d4da"
+    },
+    {
+      "old_view": 38,
+      "new_view": 23,
+      "length": 58656,
+      "sha256": "c055a8229cb1409fc27161fba38bc0c2eb171893b5c388269a892b8ece0e8176"
+    },
+    {
+      "old_view": 39,
+      "new_view": 24,
+      "length": 11760,
+      "sha256": "f44a0ee8ef9e1b0c31b498755d04363b56b0200d8a9fc93b0795b472944c3d75"
+    },
+    {
+      "old_view": 40,
+      "new_view": 25,
+      "length": 46452,
+      "sha256": "dc27e3e8205fb1a99dbd89339352eb0f155233e4715cb7e354a5809bf2b01a3a"
+    },
+    {
+      "old_view": 41,
+      "new_view": 26,
+      "length": 46452,
+      "sha256": "8aad42b8fb69e711199ba75141e43855c5c745a0dd377255546170f08b686c4d"
+    },
+    {
+      "old_view": 42,
+      "new_view": 27,
+      "length": 30968,
+      "sha256": "ba75a171844238ab94ef48e85090b2cc1c2d5b3a4ebed48f59051f799a86bcff"
+    },
+    {
+      "old_view": 43,
+      "new_view": 28,
+      "length": 61936,
+      "sha256": "085f1215e7b5a8c1b5a6835f5dae8b588cf6791d12e7af4fee567ffcc7875183"
+    },
+    {
+      "old_view": 44,
+      "new_view": 29,
+      "length": 13056,
+      "sha256": "4a907815900f82ad80927a2b1604b1faf8c8cf47dc5c8359232cb7bba0b27cab"
+    },
+    {
+      "old_view": 45,
+      "new_view": 30,
+      "length": 43056,
+      "sha256": "43767a1599d4a9fe7d39016a0896fc5c17d787b710000fe176b66c0cdbf3458a"
+    },
+    {
+      "old_view": 46,
+      "new_view": 31,
+      "length": 43056,
+      "sha256": "d96518e244aa13fcea75e26c99b541d3a707482f5bf829882c7620772e2efacd"
+    },
+    {
+      "old_view": 47,
+      "new_view": 32,
+      "length": 28704,
+      "sha256": "14358cfbd66c91ba4e7cc7f9c51cd1056958cbcad980deeffa3ffa550a2f9bed"
+    },
+    {
+      "old_view": 48,
+      "new_view": 33,
+      "length": 57408,
+      "sha256": "adccdae5cc04b71d638d688a07731e0b4f367ff73bb779c3176566295fbf21e3"
+    },
+    {
+      "old_view": 49,
+      "new_view": 34,
+      "length": 11376,
+      "sha256": "c40b5e16474c1439b195e101c8b53d5ff7b74661e5309ad95477e38239fc54e1"
+    },
+    {
+      "old_view": 50,
+      "new_view": 35,
+      "length": 8184,
+      "sha256": "6e2b673e47372942786a051f39d8f424fcdfdd0a5630fd47cb11689d93d6d4d9"
+    },
+    {
+      "old_view": 51,
+      "new_view": 36,
+      "length": 8184,
+      "sha256": "b865943e5a0af9f4c599870464ca317bef206fc74fa1653d12b5f76d8f3aeafc"
+    },
+    {
+      "old_view": 52,
+      "new_view": 37,
+      "length": 5456,
+      "sha256": "eac3f393954ec33d86003e556290553fb8441fbdccbb7be95bca3ed47749d205"
+    },
+    {
+      "old_view": 53,
+      "new_view": 38,
+      "length": 10912,
+      "sha256": "26c72b38c50c4616ef16dbcf50329d20cead30c3a2db406321d8ca2ef1f62b3a"
+    },
+    {
+      "old_view": 54,
+      "new_view": 39,
+      "length": 2976,
+      "sha256": "61d6ff6664ab660b0001cd82306578c4692f0a1b849149c0f78aa33ce9218483"
+    },
+    {
+      "old_view": 88,
+      "new_view": 40,
+      "length": 288,
+      "sha256": "cdfa9bd1b59f1379d4b559c1df9e279aeba5f770dfa50b241082b14ffe888347"
+    },
+    {
+      "old_view": 89,
+      "new_view": 41,
+      "length": 288,
+      "sha256": "8a5340a25651704b418a214e28c79f528754d505fbef28c471425df86b0ffab3"
+    },
+    {
+      "old_view": 90,
+      "new_view": 42,
+      "length": 192,
+      "sha256": "b830b95ede8380ee51a5550e948abc99af04e5fc7f362f836bf2fd6d03f0864b"
+    },
+    {
+      "old_view": 91,
+      "new_view": 43,
+      "length": 384,
+      "sha256": "473f591c69b25ef0dec816bf555c27407131878d3c3f00b7a5e3c8dcbd16d61b"
+    },
+    {
+      "old_view": 92,
+      "new_view": 44,
+      "length": 72,
+      "sha256": "5c4b44c222b326908d295c50d4df84b3632ee767d10bc4385c2f35542d2125b0"
+    },
+    {
+      "old_view": 93,
+      "new_view": 45,
+      "length": 864,
+      "sha256": "3fa515d518ca2ab86fe673f31a2396030b9b99ee4005b11e6de3c9339069fbfd"
+    },
+    {
+      "old_view": 94,
+      "new_view": 46,
+      "length": 864,
+      "sha256": "9459c27c635dc6910707578be712c67e36551b65841b7f770692b458f3d33380"
+    },
+    {
+      "old_view": 95,
+      "new_view": 47,
+      "length": 576,
+      "sha256": "6e4578c20b29f4aa49a7a333e7fb71bc6f27fa20450daaee2f62d84829177bca"
+    },
+    {
+      "old_view": 96,
+      "new_view": 48,
+      "length": 1152,
+      "sha256": "9a9c0c888a42d3854a0242e17b486ab977a4f905f854471781b1f09d26a5ddf9"
+    },
+    {
+      "old_view": 97,
+      "new_view": 49,
+      "length": 216,
+      "sha256": "5aeaa8f02d134463a8a91d3bf0ca936fa55b1ae1d336981152e9a10279fd7ef2"
+    },
+    {
+      "old_view": 98,
+      "new_view": 50,
+      "length": 576,
+      "sha256": "7b9a0dcda55ddaccfd68dac6416145371a5bd37fd1b5779bb1c8da89dfd8c309"
+    },
+    {
+      "old_view": 99,
+      "new_view": 51,
+      "length": 576,
+      "sha256": "5e9dde13d1468b88336fa2ced4fe218677a43940180ef40a5a18a82585e782b0"
+    },
+    {
+      "old_view": 100,
+      "new_view": 52,
+      "length": 384,
+      "sha256": "baa2528c750daf864651cb9ea574b8bb3607a03f3f8827a0250469e2050bf7ab"
+    },
+    {
+      "old_view": 101,
+      "new_view": 53,
+      "length": 768,
+      "sha256": "dda5de0304af4e2aaaa87e9d30dec989511505ca94672ff0b595cd19a7d015aa"
+    },
+    {
+      "old_view": 102,
+      "new_view": 54,
+      "length": 144,
+      "sha256": "c027b6e397158e17c48c3a82767cf74287e06d1cbb33a9d0e0c429dd9d61748a"
+    },
+    {
+      "old_view": 103,
+      "new_view": 55,
+      "length": 1152,
+      "sha256": "2873468b8b43402ed7388f8ef64dfe011d224a941d4e637b9804e4f5d51bdc1d"
+    },
+    {
+      "old_view": 104,
+      "new_view": 56,
+      "length": 1152,
+      "sha256": "1bcf8bf37ddffe3fba9eae2d8252e15b3595c5bca35416b83e15dbd26bdb9d10"
+    },
+    {
+      "old_view": 105,
+      "new_view": 57,
+      "length": 768,
+      "sha256": "014d11353dab1b33178024fc05354ca9ac6c12e2d13c0d0796844030f2a828c3"
+    },
+    {
+      "old_view": 106,
+      "new_view": 58,
+      "length": 1536,
+      "sha256": "d034e5af161ab7c12119ae102877109d1954d867806156f8523652887280dfb5"
+    },
+    {
+      "old_view": 107,
+      "new_view": 59,
+      "length": 288,
+      "sha256": "5fc52ca4da24cc2f7f77555d2c75a8073138b4105fd4ae45db99a63b09d9204e"
+    },
+    {
+      "old_view": 108,
+      "new_view": 60,
+      "length": 2880,
+      "sha256": "1005a53a3cc956d7e7c5a40d7ade00e18cb82a716618e6375a4dee7efe055839"
+    },
+    {
+      "old_view": 109,
+      "new_view": 61,
+      "length": 2880,
+      "sha256": "0a616b311495883ffa8682a38aff8b2bac2c8c5b7e80ed316caae5a22ff174a4"
+    },
+    {
+      "old_view": 110,
+      "new_view": 62,
+      "length": 1920,
+      "sha256": "ab6e1002f32ca990fde38344d86b97020fe63221714456769f83e62da736bb10"
+    },
+    {
+      "old_view": 111,
+      "new_view": 63,
+      "length": 3840,
+      "sha256": "353eb2a0fd1d806bf0cdef2d5907c64d5e9ea1a701c89f17ce453da5cde435d5"
+    },
+    {
+      "old_view": 112,
+      "new_view": 64,
+      "length": 720,
+      "sha256": "85d23d9175d00fd452f1af1450b94087299c3041621ad71e61fac5928f0c0f5d"
+    },
+    {
+      "old_view": 113,
+      "new_view": 65,
+      "length": 288,
+      "sha256": "69d27b2543a5bcb9e09370a537eee95ef2454e211521333fd8ecc8bba43d8672"
+    },
+    {
+      "old_view": 114,
+      "new_view": 66,
+      "length": 288,
+      "sha256": "8a5340a25651704b418a214e28c79f528754d505fbef28c471425df86b0ffab3"
+    },
+    {
+      "old_view": 115,
+      "new_view": 67,
+      "length": 192,
+      "sha256": "7a1ed8e5f25219c78e44962374ec6800ac84d3b0e84967bbd3e435c587c0e9f6"
+    },
+    {
+      "old_view": 116,
+      "new_view": 68,
+      "length": 384,
+      "sha256": "473f591c69b25ef0dec816bf555c27407131878d3c3f00b7a5e3c8dcbd16d61b"
+    },
+    {
+      "old_view": 117,
+      "new_view": 69,
+      "length": 72,
+      "sha256": "5c4b44c222b326908d295c50d4df84b3632ee767d10bc4385c2f35542d2125b0"
+    },
+    {
+      "old_view": 118,
+      "new_view": 70,
+      "length": 288,
+      "sha256": "04f326f107417708acdef99e6a0e09b5eb4164e57864c4ff84e17a0595e33437"
+    },
+    {
+      "old_view": 119,
+      "new_view": 71,
+      "length": 288,
+      "sha256": "8a5340a25651704b418a214e28c79f528754d505fbef28c471425df86b0ffab3"
+    },
+    {
+      "old_view": 120,
+      "new_view": 72,
+      "length": 192,
+      "sha256": "02df98b9c5b25f0e9d37733e9fc32c110a7a3c3e33ccfb410d39de37002f6fb1"
+    },
+    {
+      "old_view": 121,
+      "new_view": 73,
+      "length": 384,
+      "sha256": "473f591c69b25ef0dec816bf555c27407131878d3c3f00b7a5e3c8dcbd16d61b"
+    },
+    {
+      "old_view": 122,
+      "new_view": 74,
+      "length": 72,
+      "sha256": "5c4b44c222b326908d295c50d4df84b3632ee767d10bc4385c2f35542d2125b0"
+    }
+  ],
+  "binary_bytes": 2223336,
+  "binary_sha256": "58e7edb836ae94c3bfe595ca58172371e9342ded063aa4693d91e04e576305d8",
+  "texture_images": [
+    {
+      "source_image": 3,
+      "label": "bluebrick_n",
+      "file": "game/assets/homestead_bluebrick_n.jpg",
+      "bytes": 1704793,
+      "sha256": "36fb096d5afea2c61723ae0e4def84a0493c7ab0e86f23cc0c05fb2a872969e8",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ],
+      "destination": "remake35/gate/textures/homestead_bluebrick_n.jpg"
+    },
+    {
+      "source_image": 4,
+      "label": "bluebrick_orm",
+      "file": "game/assets/homestead_bluebrick_orm.jpg",
+      "bytes": 1039343,
+      "sha256": "7f2046dd7c0724da9ca459838dea4d82a90474c8b493c5988d82ab21b49e989b",
+      "roles": [
+        "ao_r_linear",
+        "orm_roughness_g_metallic_b_linear"
+      ],
+      "destination": "remake35/gate/textures/homestead_bluebrick_orm.jpg"
+    },
+    {
+      "source_image": 5,
+      "label": "bluebrick",
+      "file": "game/assets/homestead_bluebrick.jpg",
+      "bytes": 1342412,
+      "sha256": "1769e87b8dc258bde833573a13b9952212d3e0c3a90b8d6caefa4ddbf13df708",
+      "roles": [
+        "base_color_srgb"
+      ],
+      "destination": "remake35/gate/textures/homestead_bluebrick.jpg"
+    },
+    {
+      "source_image": 9,
+      "label": "wood_n",
+      "file": "game/assets/homestead_wood_n.jpg",
+      "bytes": 749433,
+      "sha256": "f66d7b713109e55dd4afcf74c716633b5d66b1f1951d7cdabf6a04020585648c",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ],
+      "destination": "remake35/gate/textures/homestead_wood_n.jpg"
+    },
+    {
+      "source_image": 10,
+      "label": "wood_orm",
+      "file": "game/assets/homestead_wood_orm.jpg",
+      "bytes": 632280,
+      "sha256": "1c7d58f5f74eb2106680ddba16bff4e96227fe29ed21ede6383a5a255a8cadf6",
+      "roles": [
+        "ao_r_linear",
+        "orm_roughness_g_metallic_b_linear"
+      ],
+      "destination": "remake35/gate/textures/homestead_wood_orm.jpg"
+    },
+    {
+      "source_image": 11,
+      "label": "wood",
+      "file": "game/assets/homestead_wood.jpg",
+      "bytes": 1429694,
+      "sha256": "7ebb5cccecae85aa67ebbbef3c60979b50a387206f790c872e63d2c009ce3a56",
+      "roles": [
+        "base_color_srgb"
+      ],
+      "destination": "remake35/gate/textures/homestead_wood.jpg"
+    },
+    {
+      "source_image": 12,
+      "label": "patina",
+      "file": "game/assets/homestead_patina.jpg",
+      "bytes": 1460099,
+      "sha256": "b1d8903b0ef90c6710c365f603a314c131f8357653c999011b0e76c4ef327b90",
+      "roles": [
+        "base_color_srgb"
+      ],
+      "destination": "remake35/gate/textures/homestead_patina.jpg"
+    },
+    {
+      "source_image": 16,
+      "label": "slate_n",
+      "file": "game/assets/homestead_slate_n.jpg",
+      "bytes": 1263758,
+      "sha256": "987959d308562169efabffda9b979c38fc0dff292f53274bddbc45b8db1d2676",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ],
+      "destination": "remake35/gate/textures/homestead_slate_n.jpg"
+    },
+    {
+      "source_image": 17,
+      "label": "slate_orm",
+      "file": "game/assets/homestead_slate_orm.jpg",
+      "bytes": 795948,
+      "sha256": "09d5ed1df18cd134faff3774a43224e3894c5ed4ffd4873d30c2636f5d7f79f7",
+      "roles": [
+        "ao_r_linear",
+        "orm_roughness_g_metallic_b_linear"
+      ],
+      "destination": "remake35/gate/textures/homestead_slate_orm.jpg"
+    },
+    {
+      "source_image": 18,
+      "label": "slate",
+      "file": "game/assets/homestead_slate.jpg",
+      "bytes": 1121058,
+      "sha256": "3dc67ea52d87591a3015b076ed88e94e3a252800754cbccc5e3bac0c56313145",
+      "roles": [
+        "base_color_srgb"
+      ],
+      "destination": "remake35/gate/textures/homestead_slate.jpg"
+    },
+    {
+      "source_image": 19,
+      "label": "soil_n",
+      "file": "game/assets/homestead_soil_n.jpg",
+      "bytes": 2973763,
+      "sha256": "4b8443672751a9bb8b84a2c62dae142157961161b70b8fa7359b221028c2011b",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ],
+      "destination": "remake36/village/textures/homestead_soil_n.jpg"
+    },
+    {
+      "source_image": 20,
+      "label": "soil_orm",
+      "file": "game/assets/homestead_soil_orm.jpg",
+      "bytes": 1654075,
+      "sha256": "1e8223ef657ac1b13ef7fd220cc5fad8795c5a801e202620fa65d02c87e093f0",
+      "roles": [
+        "ao_r_linear",
+        "orm_roughness_g_metallic_b_linear"
+      ],
+      "destination": "remake36/village/textures/homestead_soil_orm.jpg"
+    },
+    {
+      "source_image": 21,
+      "label": "soil",
+      "file": "game/assets/homestead_soil.jpg",
+      "bytes": 2139895,
+      "sha256": "059465c975997e5358f8d450bedc0bd4b0afff2b11cea5efd9c5a35952936a62",
+      "roles": [
+        "base_color_srgb"
+      ],
+      "destination": "remake36/village/textures/homestead_soil.jpg"
+    },
+    {
+      "source_image": 25,
+      "label": "bark_n",
+      "file": "game/assets/homestead_bark_n.jpg",
+      "bytes": 1165978,
+      "sha256": "4ec2bb5e8c39ec468408354eb01b78484f44c792814808749bc922938e3ca5e5",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ],
+      "destination": "remake36/village/textures/homestead_bark_n.jpg"
+    },
+    {
+      "source_image": 26,
+      "label": "bark_orm",
+      "file": "game/assets/homestead_bark_orm.jpg",
+      "bytes": 634492,
+      "sha256": "52f6b911b641f684f4cbb36fc16af7cf977931ea6e4ecb6cba815a75141f3a72",
+      "roles": [
+        "ao_r_linear",
+        "orm_roughness_g_metallic_b_linear"
+      ],
+      "destination": "remake36/village/textures/homestead_bark_orm.jpg"
+    },
+    {
+      "source_image": 27,
+      "label": "bark",
+      "file": "game/assets/homestead_bark.jpg",
+      "bytes": 1365356,
+      "sha256": "2f415b924cbd85ba644258459054e85a7593febbaaca77c239a88ebd3efdc997",
+      "roles": [
+        "base_color_srgb"
+      ],
+      "destination": "remake36/village/textures/homestead_bark.jpg"
+    }
+  ],
+  "source_texture_total_bytes": 21472377,
+  "scope": "Static rigid native subset only; source bufferView bytes exact; world matrices explicitly retained/overridden; project-only rights unchanged.",
+  "geometry_sha256": "58e7edb836ae94c3bfe595ca58172371e9342ded063aa4693d91e04e576305d8",
+  "gltf_sha256": "ed37d4719a2cba5d74b48d9fd864c4bd825d67ce894ed6fbfb4caa6311f6c9ec",
+  "license": "original Still Home ASSETS.md project collaboration; R7 native geometry with exact CC0 textures; all copied bytes provenance.",
+  "selected_actual_house_triangle_count": 252,
+  "chimney_actual_original_geometry_existing_bluebrick_material": "original Y_redbrick chimney geometry uses existing original Y_bluebrick PBR, no new texture or unseen source",
+  "selected_real_ground_triangles": 12
+}

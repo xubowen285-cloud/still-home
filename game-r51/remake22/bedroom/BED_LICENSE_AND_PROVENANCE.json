@@ -1,0 +1,79 @@
+{
+  "source": "Qifan Zhang, An Old Cheap Room in Chinatown, CC BY 4.0, https://sketchfab.com/3d-models/9c2ec26be3cb4d9b91d51755e7210fdd",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source_original_sha256": "55d79cd91060573fd1e1730030181f30611b897f5d55b59149dfc53db3785fa0",
+  "compact_original_sha256": "4e0ecc9f7370dca909de7e18ae450ea8329802427da69f7b7a2d8eeec8c0b934",
+  "candidate_bin_sha256": "f15ed5d064fc6f2b1a9585617f86642f46386369ad8da5ab651798d9fbaa27a6",
+  "candidate_gltf_sha256": "7b4348a89190ff7705f24e431ddeab5c48b668b4a7ad001e3f4f27eeaf184646",
+  "candidate_bin_bytes": 1613690,
+  "scope": "All selected original bed 16440tri position/UV/index/normal buffers exact; standalone native material images revised only to remove unused third-party artwork and unsafe neighboring mip region. No whole original atlas packaged. Explicit image role per actual source. Narrow raw overlap replaced with adjacent legal retained pixels. No visual render claim.",
+  "triangles": 16440,
+  "actual_raw_px": 120082,
+  "actual_raw_px_within_graphic_rectangles_changed_or_replaced": 217,
+  "unchanged_nonexcluded_raw_pixels": 119865,
+  "excluded_rectangles": [
+    [
+      0,
+      270,
+      125,
+      365
+    ],
+    [
+      120,
+      222,
+      252,
+      305
+    ],
+    [
+      10,
+      366,
+      112,
+      488
+    ],
+    [
+      113,
+      360,
+      247,
+      490
+    ],
+    [
+      105,
+      487,
+      248,
+      616
+    ]
+  ],
+  "all_nonimage_bufferViews_byte_exact": true,
+  "source_textures": [
+    {
+      "image": 0,
+      "old_sha256": "54fe3a4ee9abdbec5d37994f4cc5dac5ae7d13f9f45d084e3588378693763c34",
+      "new_sha256": "cbcf0b8ede9729e23cf60aa0f386d04a41f6a81401c7804f69cf9dcc2875fe0d",
+      "byte_size": 103976,
+      "role": "baseColor_sRGB",
+      "source_mode": "RGB",
+      "retains_all_nonexcluded_used_pixels": true,
+      "all_replacement_pixel_sources_from_safe_area": true
+    },
+    {
+      "image": 1,
+      "old_sha256": "1c22cf296121fc0768cad9201615ef15d9359136f9e480740680657340566f8a",
+      "new_sha256": "d53d457082d59620e122856562ecdc60da9f7329c1a236fb1e91d25e7311b5b2",
+      "byte_size": 144720,
+      "role": "ORM_linear",
+      "source_mode": "RGB",
+      "retains_all_nonexcluded_used_pixels": true,
+      "all_replacement_pixel_sources_from_safe_area": true
+    },
+    {
+      "image": 2,
+      "old_sha256": "18f86c0b30ac479871cbad135754c3d782110c2c003ad042af9239abcd82de01",
+      "new_sha256": "d6ce9352dc3e11bf21940a6582aebb141baed93d0e63fa531781e5b157e340f2",
+      "byte_size": 150546,
+      "role": "normal_GL_linear",
+      "source_mode": "RGB",
+      "retains_all_nonexcluded_used_pixels": true,
+      "all_replacement_pixel_sources_from_safe_area": true
+    }
+  ]
+}

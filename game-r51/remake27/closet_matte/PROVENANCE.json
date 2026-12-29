@@ -1,0 +1,33 @@
+{
+  "scope": "Matte-only isolated candidate. 538 metal faces exact all attributes/old material and original sampled textures; 142 paint faces exact all attributes and original base/normal/AO textures, only dielectric roughness=.55. No new image bytes. No original geometry/collision/transform mutation. Real Godot runtime/import/visual A/B pending.",
+  "geometry_exact": true,
+  "triangle_counts": [
+    538,
+    142
+  ],
+  "source_gltf_sha": "840e6d04164a0552c14c1134418e0464d8850166dcccdab8584af458966563b4",
+  "original_textures": [
+    {
+      "path": "remake10/world/textures/87c7d43833e563eba48701fbf8cda6425d4407e6b7ab3198db6a9fe96543465a.png",
+      "sha256": "87c7d43833e563eba48701fbf8cda6425d4407e6b7ab3198db6a9fe96543465a"
+    },
+    {
+      "path": "remake10/world/textures/99068c792f22da423c5a188f6e584bbe120639cd92be0b0bd607a5a5a8aa37e9.png",
+      "sha256": "99068c792f22da423c5a188f6e584bbe120639cd92be0b0bd607a5a5a8aa37e9"
+    },
+    {
+      "path": "remake10/world/textures/9290c2451ba16921880d8f27f1c3dc2bb240f5e4b6584bcaacfd3dc37a23fa74.png",
+      "sha256": "9290c2451ba16921880d8f27f1c3dc2bb240f5e4b6584bcaacfd3dc37a23fa74"
+    }
+  ],
+  "files": {
+    "closet.gltf": {
+      "bytes": 2980,
+      "sha256": "a5acbed1db5c68575253e104e5f02d70ced04392cfe96a723c4aa768537f3b0d"
+    },
+    "closet.bin": {
+      "bytes": 25744,
+      "sha256": "d78c35595d5d6dd46b677054dea0ced240329dfc8db356b427e120ad0ec594ac"
+    }
+  }
+}

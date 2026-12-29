@@ -1,0 +1,92 @@
+{
+  "source_file": "remake6/world/courtyard.gltf",
+  "source_sha256": "d9f336d7f24889f1fb68f53c22818b9cc57a8297e0f59fd349920d29716e1bdf",
+  "selected_names": [
+    "Outdoor court"
+  ],
+  "source_triangles": 188,
+  "view_proof": [
+    {
+      "old_view": 2,
+      "new_view": 0,
+      "length": 1128,
+      "sha256": "3c32520cd53867366ac431b186dc8374c8e4d5e2a9090617072fe871026a02be"
+    },
+    {
+      "old_view": 19,
+      "new_view": 1,
+      "length": 4608,
+      "sha256": "bbe47f465ee71bc87427748b34e4f8ec654a007b6bdbf951b3f1e6f67e3665e4"
+    },
+    {
+      "old_view": 20,
+      "new_view": 2,
+      "length": 4608,
+      "sha256": "27c3ebc7f69388ac0aa38307a621e01d9edf10adaa9d8496ed720bc0c9720084"
+    },
+    {
+      "old_view": 21,
+      "new_view": 3,
+      "length": 3072,
+      "sha256": "b7345a5b266f6a85af93e9379d131988545744afbc0fcadf0e33c178c7264fa2"
+    }
+  ],
+  "binary_bytes": 13416,
+  "binary_sha256": "beaef91e29ca3e0008d02233fe0243cf4889eae2b08212131e1781911d1103a0",
+  "texture_images": [
+    {
+      "source_image": 12,
+      "label": "mossy_cobblestone_nor_gl_2k",
+      "file": "remake6/world/textures/a0013bad4966f6b770acbc95b1beb41624ec3daeca7b3531fbbb9a45d09cc918.jpg",
+      "bytes": 4134638,
+      "sha256": "a0013bad4966f6b770acbc95b1beb41624ec3daeca7b3531fbbb9a45d09cc918",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ]
+    },
+    {
+      "source_image": 13,
+      "label": "mossy_cobblestone_diff_2k",
+      "file": "remake6/world/textures/4acb993f218c8af7ca79b20a0709e1ac31818a5cad88fd5fc2ef4cadfb9cf89e.jpg",
+      "bytes": 4620918,
+      "sha256": "4acb993f218c8af7ca79b20a0709e1ac31818a5cad88fd5fc2ef4cadfb9cf89e",
+      "roles": [
+        "base_color_srgb"
+      ]
+    },
+    {
+      "source_image": 14,
+      "label": "mossy-cobblestone-native-wet-roughness",
+      "file": "remake6/world/textures/5a20827939ed710cabaf0fffb13b0f04fa23cb4607a9aa21b7d6134596144122.png",
+      "bytes": 3723380,
+      "sha256": "5a20827939ed710cabaf0fffb13b0f04fa23cb4607a9aa21b7d6134596144122",
+      "roles": [
+        "orm_roughness_g_metallic_b_linear"
+      ]
+    }
+  ],
+  "source_texture_total_bytes": 12478936,
+  "scope": "Static rigid native subset only; source bufferView bytes exact; world matrices explicitly retained/overridden; project-only rights unchanged.",
+  "actual_ground_bounds": [
+    [
+      4.42,
+      -0.20499999448657036,
+      -6.0
+    ],
+    [
+      8.42,
+      -0.08499999716877937,
+      6.0
+    ]
+  ],
+  "geometry_sha256": "beaef91e29ca3e0008d02233fe0243cf4889eae2b08212131e1781911d1103a0",
+  "gltf_sha256": "133653f1c908d850f7c6eef29621d06ca374a54f0acb4f9d8bc40493912579fe",
+  "original_CC0_source": "https://polyhaven.com/a/mossy_cobblestone",
+  "original_authorized_source_receipt_sha256": "be46aaa9f875c8a6af18657cd00c9c50d957fb71c126568086777340d76f11d4",
+  "existing_texture_paths": [
+    "../../remake6/world/textures/a0013bad4966f6b770acbc95b1beb41624ec3daeca7b3531fbbb9a45d09cc918.jpg",
+    "../../remake6/world/textures/4acb993f218c8af7ca79b20a0709e1ac31818a5cad88fd5fc2ef4cadfb9cf89e.jpg",
+    "../../remake6/world/textures/5a20827939ed710cabaf0fffb13b0f04fa23cb4607a9aa21b7d6134596144122.png"
+  ],
+  "no_new_texture_bytes": true
+}

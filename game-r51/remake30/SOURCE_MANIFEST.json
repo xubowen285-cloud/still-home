@@ -1,0 +1,175 @@
+{
+  "scope": "Original project authorized memory scene only. Reuse R28 original grandmother GLB+texture and R28b original wardrobe already verified locally; no shared writable asset links, no external music, no new assets duplicated in cloud. Original tape and child code rebased and visibility gated. Original body helpers selectively reused. Original memory-only assets are loaded on demand after actual VHS use, not eagerly loaded by game start.",
+  "files": [
+    {
+      "source": "game/assets/hero_hero_detail.png",
+      "destination": "game-r6/remake30/memory_assets/hero_hero_detail.png",
+      "bytes": 2133684,
+      "sha256": "3a22be1a56f28a14e6ec4362f64aac912333593db0943ba7e5c3d0e7dd1a33ef"
+    },
+    {
+      "source": "game/assets/hero_short01_diffuse.png",
+      "destination": "game-r6/remake30/memory_assets/hero_short01_diffuse.png",
+      "bytes": 2354146,
+      "sha256": "f34a0957184e3d1e911ed59245f874f8d4843f61ee44ff49f43edb4be0196949"
+    },
+    {
+      "source": "game/assets/child_face.res",
+      "destination": "game-r6/remake30/memory_assets/child_face.res",
+      "bytes": 252920,
+      "sha256": "a07b878cc6b4370b5a2841cc8fea0aa46a7714169f214af95d734e06bdecedac"
+    },
+    {
+      "source": "game/assets/child_shirt.res",
+      "destination": "game-r6/remake30/memory_assets/child_shirt.res",
+      "bytes": 24522,
+      "sha256": "587582ae89b8c58ccea936c689435189f4c39b8ff0202df40d92d685af7cbb76"
+    },
+    {
+      "source": "game/assets/child_hand.res",
+      "destination": "game-r6/remake30/memory_assets/child_hand.res",
+      "bytes": 99403,
+      "sha256": "ab56a929005c9c1d6aa524e10a4de302815fc83b089d002504aaaaec65e3bd61"
+    },
+    {
+      "source": "game/assets/child_quilt.res",
+      "destination": "game-r6/remake30/memory_assets/child_quilt.res",
+      "bytes": 487517,
+      "sha256": "1d7dcc95679a652d380adc0e9632420f5e14367c6d98cba27119621e72bbce6f"
+    },
+    {
+      "source": "game/assets/homestead_linen.jpg",
+      "destination": "game-r6/remake30/memory_assets/homestead_linen.jpg",
+      "bytes": 973426,
+      "sha256": "2def579bcd01cf4eb531f60e975c2774ede870866720e4d5092703a3d5ce2798"
+    },
+    {
+      "source": "game/assets/homestead_limewall.jpg",
+      "destination": "game-r6/remake30/memory_assets/homestead_limewall.jpg",
+      "bytes": 1575161,
+      "sha256": "e3f4b7e4cca4e3ba134f135cfb93923cf167b3816c979b0870aa075c27ea0254"
+    },
+    {
+      "source": "game/assets/homestead_cement.jpg",
+      "destination": "game-r6/remake30/memory_assets/homestead_cement.jpg",
+      "bytes": 1566927,
+      "sha256": "6d7b0cbb3cf4a75c81017151fc929be9a53e4fdbb44dd9a6deb714a89867ccca"
+    },
+    {
+      "source": "game/assets/homestead_wood.jpg",
+      "destination": "game-r6/remake30/memory_assets/homestead_wood.jpg",
+      "bytes": 1429694,
+      "sha256": "7ebb5cccecae85aa67ebbbef3c60979b50a387206f790c872e63d2c009ce3a56"
+    },
+    {
+      "source": "game/assets/homestead_fine_grained_wood_col_2k.jpg",
+      "destination": "game-r6/remake30/memory_assets/homestead_fine_grained_wood_col_2k.jpg",
+      "bytes": 1327517,
+      "sha256": "d97b1ab2c5206ac43bc0c42f21878da14f4d02497fd21396399406c03f3755a9"
+    },
+    {
+      "source": "game/mix/generated/tape_01.wav",
+      "destination": "game-r6/remake30/memory_assets/tape_01.wav",
+      "bytes": 1321004,
+      "sha256": "26ef37d3d6021e18f80db5ab473f508e02495ad0f690264a349e8256bfb51624"
+    },
+    {
+      "source": "game/mix/generated/vhs_load_01.wav",
+      "destination": "game-r6/remake30/memory_assets/vhs_load_01.wav",
+      "bytes": 103134,
+      "sha256": "9fbf99918ccd3ac7aa2675fac93ec9a828fcdb124b82565c234ae1c284c75544"
+    },
+    {
+      "source": "game/assets/homestead_fine_normal.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_fine_normal.jpg",
+      "bytes": 202764,
+      "sha256": "7dfc7920bfc1f0a305f8ee453324403eec4eca87dfa4b5dbee3b8474b9098384"
+    },
+    {
+      "source": "game/assets/homestead_scuffed_orm.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_scuffed_orm.jpg",
+      "bytes": 1324426,
+      "sha256": "a2de2c204f164079e187a7414b02e22b4bc4d41df9324a6b8ce70bf75098a6f0"
+    },
+    {
+      "source": "game/assets/homestead_metal_orm.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_metal_orm.jpg",
+      "bytes": 1935914,
+      "sha256": "caa35b8772765eec0c6f65b5f6e56d3264082b2dd190619e587a8666a37e5451"
+    },
+    {
+      "source": "game/assets/homestead_wood_table_worn_nor_gl_2k.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_wood_table_worn_nor_gl_2k.jpg",
+      "bytes": 3142587,
+      "sha256": "a90aaa321194fb41d6e44776c6ee88134e4be416051357a3c9e323cc447c4cf0"
+    },
+    {
+      "source": "game/assets/homestead_wood_table_worn_arm_2k.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_wood_table_worn_arm_2k.jpg",
+      "bytes": 3298102,
+      "sha256": "7f6bf892105ec6be35bcdf4fbd8cac9f804c98457ae1cf23f4660f3b35e7c5a2"
+    },
+    {
+      "source": "game/assets/homestead_pine.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_pine.jpg",
+      "bytes": 1338356,
+      "sha256": "fe86915a2d8c6ea7cbbdb92da1bb0fe83e315eae85f47b399a66f040559d2651"
+    },
+    {
+      "source": "game/assets/homestead_wood_table_worn_diff_2k.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_wood_table_worn_diff_2k.jpg",
+      "bytes": 3108339,
+      "sha256": "165cdba449d56ea8e9675116622b95d7af372b7d7c47b8a98a03fcc630f1d51c"
+    },
+    {
+      "source": "game/assets/homestead_rusty_metal_02_nor_gl_2k.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_rusty_metal_02_nor_gl_2k.jpg",
+      "bytes": 1307478,
+      "sha256": "a7aa9c3e4b6859c723c8e9dc5b96d7ed6eed863271358a91641c727555da75ce"
+    },
+    {
+      "source": "game/assets/homestead_rusty_metal_02_diff_2k.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_rusty_metal_02_diff_2k.jpg",
+      "bytes": 1952454,
+      "sha256": "4c887dd400ed8a5964377c65e20654262307d6888443eae85feb80cc6e72287a"
+    },
+    {
+      "source": "game/assets/homestead_iron.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_iron.jpg",
+      "bytes": 1243975,
+      "sha256": "b3cafe0cb9fc5fb0051d8957937a21d1386f66152cefc088be952c403703ebb6"
+    },
+    {
+      "source": "game/assets/homestead_case.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_case.jpg",
+      "bytes": 690398,
+      "sha256": "a56db3ecd706b73d3f9597993101d4552b39da6ec03aac36d621932b44632dd1"
+    },
+    {
+      "source": "game/assets/homestead_black.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_black.jpg",
+      "bytes": 574105,
+      "sha256": "338440a745ae1e4ece56b0098b4e42fdea7433ac2b069b5bd6c4dd0f4512a9da"
+    },
+    {
+      "source": "game/assets/homestead_copper.jpg",
+      "destination": "game-r6/remake30/crt/textures/homestead_copper.jpg",
+      "bytes": 1953649,
+      "sha256": "65717daf2e3a749ddbaf5c75b76f9ff4fc851bbdf759744308c9d8249aa11267"
+    }
+  ],
+  "source_scripts": {
+    "tape_film.gd": {
+      "original_source_sha": "eac258cae9040ed42eb3e65c04552b0625162b446e3c2ec96eb7beba49abe387",
+      "candidate_sha": "575964a6427e23b40c2fba900e8c4f3e35936dad79a3c25d719904b360d42c2c"
+    },
+    "child_actor.gd": {
+      "original_source_sha": "0d7ec05595cfe17011561c803f0dc52436decc0b37191945f89809bfbf6a105f",
+      "candidate_sha": "abab5c53865507cfa7281a931915b9b542cbae03529d0efa06f5b9b94878bb5a"
+    },
+    "memory_performer.gd": {
+      "original_source_sha": "ec5f5f11b335ddf62600e0d5c46cc0796b2e305ca4cf4ee4df250354289a33aa",
+      "candidate_sha": "8e643c1cd221237d11dffbe4d85f3d8baf4b0c8817857ca317c646226f523835"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+Still Home R12 independent experimental native scene. Not published or artistic-quality approved.
+
+Native room source: An Old Cheap Room in Chinatown by Qifan Zhang.
+https://sketchfab.com/3d-models/9c2ec26be3cb4d9b91d51755e7210fdd
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Modified: only reviewed geometry domains retained; excluded unrelated badges and posters, metric surface/UV remapping, protected source atlas replacement, material and native scene changes.
+
+Tea set ceramic bowl models (only two unbranded scanned bowls) by 3dhdscan.
+https://sketchfab.com/3d-models/3e6331747fb84794a35ed869e4f65714
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Modified: selected and recentered two bowls, unified actual size, decimated native mesh, independent world placements; discarded unrelated teapot source.
+
+Poly Haven original CC0 materials and objects: Painted Plaster Wall (Amal Kumar),
+Old Planks 02 (Rob Tuytel), Worn Tile Floor (Dimitrios Savva), Painted Wooden Cabinet
+(Kirill Sannikov; selected real source crop/door module and UV modifications),
+Wooden Cutting Board and Pot Enamel 01 (Kuutti Siitonen), Modified Thermos (Alex Weber),
+Wooden Spoon (Ronnie Barter), the original project's R7 native roof/plaster/wood and
+CC0 Chinese Console Table selected from the verified actual original provenance.
+https://polyhaven.com/license (CC0)
+Photographic sky Kloofendal Overcast Pure Sky by Greg Zaal: https://polyhaven.com/a/kloofendal_overcast_puresky
+See exact per-asset source receipts in development source archive.
+
+Actual environmental rain recording: Light Rain Distant Thunder July 5th 2016 by kvgarlic,
+CC0, https://commons.wikimedia.org/wiki/File:Light_Rain_Distant_Thunder_July_5th_2016.wav
+and Rain.ogg by ジダネ, public-domain author dedication,
+https://commons.wikimedia.org/wiki/File:Rain.ogg
+Modified into quiet environmental loop; no protected external music.
+Original game project-generated interaction Foley and memorial artwork reused.
+Font: Noto CJK, see included remake6/font/LICENSE-Noto.txt (original license text).
+
+This candidate's source closure intentionally omits the four original unsanitized
+M_Kitchen atlas files and any old development scene not required by the selected R12 release.
+The internal baseline QA package, if used, is separate and not intended for release.

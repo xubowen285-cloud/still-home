@@ -1,0 +1,111 @@
+{
+  "source": "Original Still Home authorized collaboration only; ASSETS.md and original MakeHuman/CC0 notices remain with original source. Exact asset bytes unchanged. No portrait or model extracted for other project.",
+  "files": [
+    {
+      "source": "game/assets/grandma.glb",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma.glb",
+      "bytes": 15020056,
+      "sha256": "ba9a9ec3d038af6a35609675810eaaa2319aec8e4a78369946df782b01f8254b"
+    },
+    {
+      "source": "game/assets/grandma_elder_normal.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_elder_normal.png",
+      "bytes": 2228971,
+      "sha256": "ffdd980cef6a932bd459ab5ec5627cf379a13e113ef2f4f886a1019b14d793c8"
+    },
+    {
+      "source": "game/assets/grandma_elder.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_elder.png",
+      "bytes": 2654486,
+      "sha256": "d80f8b283d81e6ff981ffda5bc78abfbbf8a4b861fdcb03ea4a19ec1cf8e608c"
+    },
+    {
+      "source": "game/assets/grandma_elder_orm.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_elder_orm.png",
+      "bytes": 1111610,
+      "sha256": "55c89ef6c3df39267ab2ebaec771e7424fdf0c172755d586b36a59b40a610cfa"
+    },
+    {
+      "source": "game/assets/grandma_umber.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_umber.png",
+      "bytes": 2806594,
+      "sha256": "3dc3930197812874127cf3c2403ba879a1822071d44a56cd6417da10219e27ce"
+    },
+    {
+      "source": "game/assets/grandma_calico_normal.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_calico_normal.png",
+      "bytes": 6902274,
+      "sha256": "bc4d3831f5e06d78f0ed1ec929582b2554f8e7625ff1a2e21caed0f1c967d7b9"
+    },
+    {
+      "source": "game/assets/grandma_calico.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_calico.png",
+      "bytes": 4862891,
+      "sha256": "09e78493998dbf76a20ef8954b55f91a9c628837970a12707b537eaa701177bf"
+    },
+    {
+      "source": "game/assets/grandma_calico_orm.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_calico_orm.png",
+      "bytes": 3536607,
+      "sha256": "5b4cb61cabf3457fe0fb74afed793e9502b4524e9c57125fccd7de2f9917d2e3"
+    },
+    {
+      "source": "game/assets/grandma_woven_edge_normal.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_woven_edge_normal.png",
+      "bytes": 6902274,
+      "sha256": "bc4d3831f5e06d78f0ed1ec929582b2554f8e7625ff1a2e21caed0f1c967d7b9"
+    },
+    {
+      "source": "game/assets/grandma_woven_edge.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_woven_edge.png",
+      "bytes": 3422162,
+      "sha256": "9016670ad9c18d779cbe67c307132e0d739313fc65d90dff42be22b34c3060a7"
+    },
+    {
+      "source": "game/assets/grandma_woven_edge_orm.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_woven_edge_orm.png",
+      "bytes": 3537365,
+      "sha256": "475493765e6d417d9d679c551c36e42f38626d2ffa9c830eee05779144109407"
+    },
+    {
+      "source": "game/assets/grandma_charcoal_normal.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_charcoal_normal.png",
+      "bytes": 7018241,
+      "sha256": "cb017183f83a9f5f8c9f79182aac008047c6052b2856d4dedbf07a18b3db4ed8"
+    },
+    {
+      "source": "game/assets/grandma_charcoal.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_charcoal.png",
+      "bytes": 3502174,
+      "sha256": "3a73023cd4fc839624be3317308aa077a4dad67b998374efdcdbd564e26b71f2"
+    },
+    {
+      "source": "game/assets/grandma_charcoal_orm.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_charcoal_orm.png",
+      "bytes": 3535910,
+      "sha256": "d77bfca1f7be67c2508b5722fab983804c87320f8acd3eb88dafa87d96d98ec4"
+    },
+    {
+      "source": "game/assets/grandma_black_canvas_normal.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_black_canvas_normal.png",
+      "bytes": 6902274,
+      "sha256": "bc4d3831f5e06d78f0ed1ec929582b2554f8e7625ff1a2e21caed0f1c967d7b9"
+    },
+    {
+      "source": "game/assets/grandma_black_canvas.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_black_canvas.png",
+      "bytes": 3418920,
+      "sha256": "dfc657f489dcf9d88984a40ccad4cdc438e05a8ec092096bd0471d26ed8b5044"
+    },
+    {
+      "source": "game/assets/grandma_black_canvas_orm.png",
+      "destination": "game-r6/remake28/meal_actor/assets/grandma_black_canvas_orm.png",
+      "bytes": 3536607,
+      "sha256": "5b4cb61cabf3457fe0fb74afed793e9502b4524e9c57125fccd7de2f9917d2e3"
+    }
+  ],
+  "total_bytes": 80899416,
+  "closure_exact": true,
+  "source_actor_sha256": "ba9a9ec3d038af6a35609675810eaaa2319aec8e4a78369946df782b01f8254b",
+  "native_testing_required": "No Godot started on cloud. Original assets current local repo only; do not duplicate large files unnecessarily. B locate exact existing source or transfer missing only."
+}

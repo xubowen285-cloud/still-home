@@ -1,0 +1,18 @@
+{
+  "license": "Original project audio permitted for this project collaboration under ASSETS.md and repository license scope; not external music. Source verbatim, no normalization.",
+  "files": [
+    {
+      "source": "game/mix/generated/palm_01.wav",
+      "destination": "game-r6/remake47/audio/palm_01.wav",
+      "bytes": 32712,
+      "sha256": "c7a0a1db42e785102d431b9106e11bc08f8cc8c51dfe2e7fadd2941d0a93d264"
+    },
+    {
+      "source": "game/mix/generated/cloth_01.wav",
+      "destination": "game-r6/remake47/audio/cloth_01.wav",
+      "bytes": 41076,
+      "sha256": "202353e5cc850cd3ec080ae254b85e50b37823a6be3525331b087a67ffc22653"
+    }
+  ],
+  "existing_sleeve_source": "game-r6/remake28/audio/sleeve_01.wav (exact original SHA already in its provenance)"
+}

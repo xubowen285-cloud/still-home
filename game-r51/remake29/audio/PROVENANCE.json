@@ -1,0 +1,17 @@
+{
+  "scope": "Original project authorized Foley. Original tape.gd uses pickup on VHS handling; long tape-playback sound is intentionally absent.",
+  "files": [
+    {
+      "original": "game/mix/generated/door_open_01.wav",
+      "filename": "door_open_01.wav",
+      "bytes": 96230,
+      "sha256": "6a72f89dd289da39dd20286bbd698443684c047d30245b19735865c40b81fa4f"
+    },
+    {
+      "original": "game/mix/generated/pickup_01.wav",
+      "filename": "pickup_01.wav",
+      "bytes": 25912,
+      "sha256": "30cb5d991d1b4c6ad581180768eaa0b35766181cb1d754a943d2cd9360de7cb1"
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "scope": "Original project-only rigid porch slipper pair, moved to bed side while preserving original source scale and all 6936 indexed triangles and 3 native material roles. Geometry/static view proof only; not a new render. No external assets or data.",
+  "original_project_source": "still-home original homestead.glb",
+  "source_sha256": "6bbc9b63965d384bf01291f0b541e273dc475de92e02ae850ecea8a4a5a34f56",
+  "source_geometry_node": "P04_PorchShoes",
+  "original_materials": [
+    {
+      "doubleSided": true,
+      "name": "Y_wicker",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8299999833106995,
+        "baseColorFactor": [
+          1.0,
+          0.6573727030523725,
+          0.22053506178608687,
+          1.0
+        ]
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Y_rubber",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8299999833106995,
+        "baseColorFactor": [
+          0.06475077044932893,
+          0.061746840709344275,
+          0.06475077044932893,
+          1.0
+        ]
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Y_teal",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 2
+        },
+        "metallicFactor": 0.3799999952316284,
+        "roughnessFactor": 0.3700000047683716,
+        "baseColorFactor": [
+          0.2082893335704342,
+          0.4183844979592097,
+          0.3578460658083546,
+          1.0
+        ]
+      }
+    }
+  ],
+  "source_texture": {
+    "filename": "homestead_patina.jpg",
+    "bytes": 1460099,
+    "sha256": "b1d8903b0ef90c6710c365f603a314c131f8357653c999011b0e76c4ef327b90",
+    "roles": [
+      "base_color_srgb"
+    ],
+    "visual_inspected": "Actual 2048x2048 unbranded authored grey patina grain; no external artwork"
+  },
+  "license": "Original Still Home project content collaboration only per ASSETS.md, not separate reuse/distribution; retain original author and notices.",
+  "original_source_bufferViews_sha": [
+    {
+      "old_view": 3300,
+      "new_view": 0,
+      "length": 5184,
+      "sha256": "575b68de876ca14f7d61bf0851cf8ce5c9f3c800ae9f197dc42e1f966dd738d6"
+    },
+    {
+      "old_view": 3301,
+      "new_view": 1,
+      "length": 5184,
+      "sha256": "a8cbf2c6ce463846785c2596edbb22fa027aaf175c5ed808a5b3a23f086e46d3"
+    },
+    {
+      "old_view": 3302,
+      "new_view": 2,
+      "length": 3456,
+      "sha256": "615b5ee955c48bbdfaf7ac37e2a72994053128c6b939248b6e2c50ebbff35af6"
+    },
+    {
+      "old_view": 3303,
+      "new_view": 3,
+      "length": 6912,
+      "sha256": "fdd0ae181b8fe4554fb93745c4b58e4f3a6a9a3fce6e8d9091e7016417591a9d"
+    },
+    {
+      "old_view": 3304,
+      "new_view": 4,
+      "length": 1680,
+      "sha256": "4740ed5e479994b42f8b257e4c5501ad451bc651950524fa23e41a50af58b54e"
+    },
+    {
+      "old_view": 3305,
+      "new_view": 5,
+      "length": 76032,
+      "sha256": "9f639a0c5a089dde10d16ae6cec4b788f0891a806040c8dd13c0b5251982de2b"
+    },
+    {
+      "old_view": 3306,
+      "new_view": 6,
+      "length": 76032,
+      "sha256": "f842d922bb1a53183dce83b0eea3d3b97626c6e7e319d2309143341f61377fb7"
+    },
+    {
+      "old_view": 3307,
+      "new_view": 7,
+      "length": 50688,
+      "sha256": "b7174ad26f1877b812fd63934d8ef7eb51c10dcf847781bf4cc4acef01c9c165"
+    },
+    {
+      "old_view": 3308,
+      "new_view": 8,
+      "length": 101376,
+      "sha256": "b9ab54bf5f1b34d33cdde148298bb843e534104ad7f8836ce2911fd3408080e7"
+    },
+    {
+      "old_view": 3309,
+      "new_view": 9,
+      "length": 33792,
+      "sha256": "856ea0fcc148a8b20c94f8681587d4d9759fbb4f049df1053dd543ed7d79ca49"
+    },
+    {
+      "old_view": 3310,
+      "new_view": 10,
+      "length": 13824,
+      "sha256": "454dca057a41702af2e6925258eca0e96bc6ad951131841052c29872ca5b6ca8"
+    },
+    {
+      "old_view": 3311,
+      "new_view": 11,
+      "length": 13824,
+      "sha256": "b337bbcb54b9b57d6407a69f61f769f579d292020790650e0470bb237e5d4edb"
+    },
+    {
+      "old_view": 3312,
+      "new_view": 12,
+      "length": 9216,
+      "sha256": "8782553a2d52ffaf965f2b8e39dac092ecd826663ea6a6b98188a601b0f883b6"
+    },
+    {
+      "old_view": 3313,
+      "new_view": 13,
+      "length": 18432,
+      "sha256": "ae59ebbd338ae84e71e2b641f9680fcd0c712749b28b1e2895795bdfebb8e4ce"
+    },
+    {
+      "old_view": 3314,
+      "new_view": 14,
+      "length": 6144,
+      "sha256": "b1e8d1a860a10bf485d2cf44f28d9f9858d3ce906d576360598c8253071795ec"
+    }
+  ],
+  "selected_accessor_sha": [
+    {
+      "accessor": 0,
+      "bytes": 5184,
+      "sha256": "575b68de876ca14f7d61bf0851cf8ce5c9f3c800ae9f197dc42e1f966dd738d6"
+    },
+    {
+      "accessor": 1,
+      "bytes": 5184,
+      "sha256": "a8cbf2c6ce463846785c2596edbb22fa027aaf175c5ed808a5b3a23f086e46d3"
+    },
+    {
+      "accessor": 2,
+      "bytes": 3456,
+      "sha256": "615b5ee955c48bbdfaf7ac37e2a72994053128c6b939248b6e2c50ebbff35af6"
+    },
+    {
+      "accessor": 3,
+      "bytes": 6912,
+      "sha256": "fdd0ae181b8fe4554fb93745c4b58e4f3a6a9a3fce6e8d9091e7016417591a9d"
+    },
+    {
+      "accessor": 4,
+      "bytes": 1680,
+      "sha256": "4740ed5e479994b42f8b257e4c5501ad451bc651950524fa23e41a50af58b54e"
+    },
+    {
+      "accessor": 5,
+      "bytes": 76032,
+      "sha256": "9f639a0c5a089dde10d16ae6cec4b788f0891a806040c8dd13c0b5251982de2b"
+    },
+    {
+      "accessor": 6,
+      "bytes": 76032,
+      "sha256": "f842d922bb1a53183dce83b0eea3d3b97626c6e7e319d2309143341f61377fb7"
+    },
+    {
+      "accessor": 7,
+      "bytes": 50688,
+      "sha256": "b7174ad26f1877b812fd63934d8ef7eb51c10dcf847781bf4cc4acef01c9c165"
+    },
+    {
+      "accessor": 8,
+      "bytes": 101376,
+      "sha256": "b9ab54bf5f1b34d33cdde148298bb843e534104ad7f8836ce2911fd3408080e7"
+    },
+    {
+      "accessor": 9,
+      "bytes": 33792,
+      "sha256": "856ea0fcc148a8b20c94f8681587d4d9759fbb4f049df1053dd543ed7d79ca49"
+    },
+    {
+      "accessor": 10,
+      "bytes": 13824,
+      "sha256": "454dca057a41702af2e6925258eca0e96bc6ad951131841052c29872ca5b6ca8"
+    },
+    {
+      "accessor": 11,
+      "bytes": 13824,
+      "sha256": "b337bbcb54b9b57d6407a69f61f769f579d292020790650e0470bb237e5d4edb"
+    },
+    {
+      "accessor": 12,
+      "bytes": 9216,
+      "sha256": "8782553a2d52ffaf965f2b8e39dac092ecd826663ea6a6b98188a601b0f883b6"
+    },
+    {
+      "accessor": 13,
+      "bytes": 18432,
+      "sha256": "ae59ebbd338ae84e71e2b641f9680fcd0c712749b28b1e2895795bdfebb8e4ce"
+    },
+    {
+      "accessor": 14,
+      "bytes": 6144,
+      "sha256": "b1e8d1a860a10bf485d2cf44f28d9f9858d3ce906d576360598c8253071795ec"
+    }
+  ],
+  "original_source_TRI": 6936,
+  "compact_source_bytes": 421776,
+  "all_actual_selected_accessors_exact": true,
+  "source_texture_bytes_exact": true,
+  "gltf_sha256": "f754e2d3425addf6194ace8b58c60dd593282774a1b161b09cb6c1c6a8111d46",
+  "bin_sha256": "8a7c4d1bb040d5eaca52c9e163ad6f097b5834b3fe85c06f49a6b1f4175f05f7",
+  "actual_placement": {
+    "target_xz": [
+      2.23,
+      2.95
+    ],
+    "yaw_deg": -90,
+    "actual_bounds_m": [
+      [
+        2.0519999969005585,
+        4.732e-05,
+        2.7723711252212526
+      ],
+      [
+        2.4080000030994415,
+        0.0889089344657135,
+        3.1276288747787477
+      ]
+    ],
+    "min_original_active_route_gap_m": 1.3285463386380294,
+    "closest_original_form_center_m": 0.3750372187664891,
+    "shoe_bed_gap_m": 0.04973487574077273,
+    "sole_contact_point_count": 72,
+    "sole_supported": 72,
+    "direct_C_view": [
+      {
+        "sample": [
+          2.1788804638385773,
+          0.07266872512466431,
+          2.802440357208252
+        ],
+        "screen_uv": [
+          0.42629316198867295,
+          0.9039851714864364
+        ],
+        "visible": true,
+        "first_hit": null
+      },
+      {
+        "sample": [
+          2.178899954557419,
+          0.08183669435150147,
+          2.8439820528030397
+        ],
+        "screen_uv": [
+          0.4274382200039877,
+          0.8939239717192888
+        ],
+        "visible": true,
+        "first_hit": null
+      },
+      {
+        "sample": [
+          2.1788804638385773,
+          0.07266872512466431,
+          2.864059638977051
+        ],
+        "screen_uv": [
+          0.42801416337278186,
+          0.8930530497258059
+        ],
+        "visible": true,
+        "first_hit": null
+      },
+      {
+        "sample": [
+          2.2285512793064117,
+          0.07064860450393677,
+          3.0306907415390016
+        ],
+        "screen_uv": [
+          0.42445204047084556,
+          0.8664389111778952
+        ],
+        "visible": true,
+        "first_hit": null
+      },
+      {
+        "sample": [
+          2.229182313680649,
+          0.07090660320884705,
+          3.0615347146987917
+        ],
+        "screen_uv": [
+          0.4251744044581411,
+          0.8616875851185555
+        ],
+        "visible": true,
+        "first_hit": null
+      },
+      {
+        "sample": [
+          2.228893529176712,
+          0.06950318204528809,
+          3.0946253061294557
+        ],
+        "screen_uv": [
+          0.426084742628501,
+          0.8571460847079885
+        ],
+        "visible": true,
+        "first_hit": null
+      }
+    ],
+    "visible_samples": 6,
+    "final_gltf_world_matrix_column_major": [
+      6.123233995736766e-17,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      -1.0,
+      0.0,
+      6.123233995736766e-17,
+      0.0,
+      2.8299999940395355,
+      -0.17995268715255738,
+      4.466999959945679,
+      1.0
+    ]
+  },
+  "runtime_optional_teal": "Existing authored Y_teal (metallic .38, roughness .37) is a shared paint-like strap parameter; R26 local instance can duplicate and make dielectric/matte, leave underlying source data and actual geometry unchanged."
+}

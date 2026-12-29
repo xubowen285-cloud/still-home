@@ -1,0 +1,23 @@
+{
+  "source": "Original project audio for authorized game-only reuse; no music or voice obtained externally",
+  "files": [
+    {
+      "source": "game/mix/generated/keys_01.wav",
+      "file": "game-r6/remake28/audio/keys_01.wav",
+      "bytes": 61846,
+      "sha256": "04596ab6b0c220674acfd60d5094f7038678a26f85477c5b88216bc68e27ac9b"
+    },
+    {
+      "source": "game/mix/generated/sleeve_01.wav",
+      "file": "game-r6/remake28/audio/sleeve_01.wav",
+      "bytes": 70068,
+      "sha256": "1db2b7e03672ef9d7fd6d50ac3711832c29fdd25e77828b2ca00df6c2faf0d5f"
+    },
+    {
+      "source": "game/mix/generated/bowl_03.wav",
+      "file": "game-r6/remake28/audio/bowl_03.wav",
+      "bytes": 81044,
+      "sha256": "5a72bc3d0f77df33451c63429801d18a545e5ab62822fd8b8131377abe87219a"
+    }
+  ]
+}

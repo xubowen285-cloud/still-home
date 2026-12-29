@@ -1,0 +1,54 @@
+{
+  "start": [
+    -3.35,
+    0.03,
+    0.02
+  ],
+  "portrait": [
+    -3.57447,
+    1.156534,
+    -1.07
+  ],
+  "bowl": [
+    1.9999998807907104,
+    0.9956130981445312,
+    -1.1200000047683716
+  ],
+  "memorial_actual_bounds": {
+    "console": [
+      [
+        -3.7902911490201947,
+        4.4048690794884493e-07,
+        -1.78440930724144
+      ],
+      [
+        -3.5090929016470906,
+        0.7928910011138915,
+        -0.35712080776691446
+      ]
+    ],
+    "portrait_center": [
+      -3.57447,
+      1.156534,
+      -1.07
+    ],
+    "note": "actual GLTF bounds mapped through patched TRS, Godot metres"
+  },
+  "colliders": [
+    {
+      "name": "Memorial table physical",
+      "center": [
+        -3.6496920253336427,
+        0.39644572080039975,
+        -1.0707650575041772
+      ],
+      "size": [
+        0.28119824737310406,
+        0.7928905606269836,
+        1.4272884994745254
+      ]
+    }
+  ],
+  "mesh_count": 105,
+  "source": "R10 actual mature room plus 12 actual native physical exterior mesh objects and original memorial module"
+}

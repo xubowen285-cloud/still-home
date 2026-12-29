@@ -1,0 +1,100 @@
+{
+  "scope": "Original Still Home project-only clothed authored source geometry, unidentifiable dark human silhouette. No claim actual grandmother/face. No textures or external source. Approximate static render proxy; actual backlight/occlusion and fright acceptance requires native GPU.",
+  "source_sha256": "ba9a9ec3d038af6a35609675810eaaa2319aec8e4a78369946df782b01f8254b",
+  "source_bytes": 15020056,
+  "source_components": [
+    {
+      "source_node": "grandma_face_neck",
+      "source_vertices": 71086,
+      "source_triangles": 140352
+    },
+    {
+      "source_node": "grandma_hands",
+      "source_vertices": 14888,
+      "source_triangles": 27808
+    },
+    {
+      "source_node": "Inner hair volume",
+      "source_vertices": 1008,
+      "source_triangles": 1890
+    },
+    {
+      "source_node": "Inner hair volume.001",
+      "source_vertices": 1008,
+      "source_triangles": 1890
+    },
+    {
+      "source_node": "Low tucked chignon",
+      "source_vertices": 856,
+      "source_triangles": 1532
+    },
+    {
+      "source_node": "Cotton jacket",
+      "source_vertices": 6570,
+      "source_triangles": 12816
+    },
+    {
+      "source_node": "Quilted sleeve.R",
+      "source_vertices": 2542,
+      "source_triangles": 4880
+    },
+    {
+      "source_node": "Quilted sleeve.L",
+      "source_vertices": 2542,
+      "source_triangles": 4880
+    },
+    {
+      "source_node": "Twill trousers.R",
+      "source_vertices": 3444,
+      "source_triangles": 6640
+    },
+    {
+      "source_node": "Twill trousers.L",
+      "source_vertices": 3444,
+      "source_triangles": 6640
+    },
+    {
+      "source_node": "Cloth shoe.R",
+      "source_vertices": 583,
+      "source_triangles": 1040
+    },
+    {
+      "source_node": "Cloth shoe.L",
+      "source_vertices": 583,
+      "source_triangles": 1040
+    }
+  ],
+  "source_vertices": 108554,
+  "source_triangles": 211408,
+  "silhouette_vertices": 34216,
+  "silhouette_triangles": 68577,
+  "cluster_step_m": 0.004,
+  "max_actual_vertex_shift_m": 0.004668951537252499,
+  "original_world_bounds_m": [
+    [
+      -0.23432554304599762,
+      0.014000000432133675,
+      -0.13567706942558289
+    ],
+    [
+      0.2355654239654541,
+      1.5330301523208618,
+      0.2259335070848465
+    ]
+  ],
+  "grounded_silhouette_bounds_m": [
+    [
+      -0.23432554304599762,
+      0.0,
+      -0.13567706942558289
+    ],
+    [
+      0.2355654239654541,
+      1.5190300941467285,
+      0.22574374079704285
+    ]
+  ],
+  "glb_bytes": 1645276,
+  "glb_sha256": "0835da830d90b4e9d14371750fd31bf35bcd021792661bb8adb64340c15cff7b",
+  "source_pose": "Authored rest: both arms lowered, clothed, foot ground. Source skin is not animated in this silhouette proxy."
+}

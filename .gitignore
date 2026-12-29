@@ -27,3 +27,9 @@ Thumbs.db
 /audio/raw/
 /audio/candidates/
 /audio/masters/takes/
+
+# R51 portable local state; never commit runtime, logs or saves
+/portable-r51/
+/game-r51/.godot/
+/game-r51/userdata/
+

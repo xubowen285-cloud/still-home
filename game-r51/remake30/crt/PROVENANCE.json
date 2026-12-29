@@ -1,0 +1,931 @@
+{
+  "scope": "Exact original project GLB geometry and actual triangle floor/support/route rays. No GPU or native collision/film playback claim. New authored VCR is a dimensioned unbranded prop, not a scanned asset.",
+  "source_sha256": "6bbc9b63965d384bf01291f0b541e273dc475de92e02ae850ecea8a4a5a34f56",
+  "triangles": 7886,
+  "source_mesh_names": [
+    "H_Television_cabinet",
+    "H_CRT_television",
+    "H_CRT_screen",
+    "H_CRT_button_0",
+    "H_CRT_button_1",
+    "H_CRT_button_2",
+    "H_CRT_button_3",
+    "H_CRT_button_4",
+    "H_CRT_button_5",
+    "H_CRT_power"
+  ],
+  "geometry_view_proof": [
+    {
+      "old_view": 206,
+      "new_view": 0,
+      "length": 12,
+      "sha256": "4a16b824acb5d55f3f9fcaca42323d856db13089fdde0166ae1699c89a2710b0"
+    },
+    {
+      "old_view": 2607,
+      "new_view": 1,
+      "length": 10752,
+      "sha256": "79b4eebe79bfea0e2a76cce3ab7babd16ffbb3a2bd5d8f75b30e05239a2ec5f2"
+    },
+    {
+      "old_view": 2608,
+      "new_view": 2,
+      "length": 10752,
+      "sha256": "e3bfab0d2ccff035f55f94eee7e4068f90ca65bcfbf2985cf6756bad6e7837a2"
+    },
+    {
+      "old_view": 2609,
+      "new_view": 3,
+      "length": 7168,
+      "sha256": "37ab6a10cde41f09855e1a7110ecb8fb284678ded8e8b3821e073fa30c600a63"
+    },
+    {
+      "old_view": 2610,
+      "new_view": 4,
+      "length": 14336,
+      "sha256": "9366caf52484d7c990df8f69ab9ce9ff3e5790584868765dda71a1c45859a0f1"
+    },
+    {
+      "old_view": 2611,
+      "new_view": 5,
+      "length": 2880,
+      "sha256": "4999e7d14d7ad40bc1018284cc331da9f8d03b0cfeb54993819c16049ef1c76a"
+    },
+    {
+      "old_view": 2612,
+      "new_view": 6,
+      "length": 15156,
+      "sha256": "6e2f2956f1766ec8f9fff0a512c014fe13c3892f47c22bacfd699089925a6da6"
+    },
+    {
+      "old_view": 2613,
+      "new_view": 7,
+      "length": 15156,
+      "sha256": "269b37c7247818eb775b5a65304d1e0dcaf81ef87ee6c1d687c46298d9b5cd0f"
+    },
+    {
+      "old_view": 2614,
+      "new_view": 8,
+      "length": 10104,
+      "sha256": "6cbd6b5cabec9e0eb0b5388b42452e7edfe0be8678a2a5ea1a8bd57ab6255754"
+    },
+    {
+      "old_view": 2615,
+      "new_view": 9,
+      "length": 20208,
+      "sha256": "45c3381bd37dec4d8f83d9240e181bbbd6fc09d10d0106b069fb8f262bf6bda8"
+    },
+    {
+      "old_view": 2616,
+      "new_view": 10,
+      "length": 3960,
+      "sha256": "ba1d96269c834449316013186ee8eef5e896468dab3238c2d267cb3651867fc2"
+    },
+    {
+      "old_view": 2617,
+      "new_view": 11,
+      "length": 2184,
+      "sha256": "07b044c15ef5bd12d7d81ceae4b218d7909809df7251f0066c856c6aaf13e62e"
+    },
+    {
+      "old_view": 2618,
+      "new_view": 12,
+      "length": 2184,
+      "sha256": "f53e1ee0b94e8880579861da19febd65b33464cb114ba945747b75647b371721"
+    },
+    {
+      "old_view": 2619,
+      "new_view": 13,
+      "length": 1456,
+      "sha256": "30de019bf24b2809430df733b7f64bec97bc0b30f2f874b35bf3bdbf04c80328"
+    },
+    {
+      "old_view": 2620,
+      "new_view": 14,
+      "length": 2912,
+      "sha256": "162388ee653e8cea50917eed20e8888b1ee70b39eb61192d2443f9b935b97da0"
+    },
+    {
+      "old_view": 2621,
+      "new_view": 15,
+      "length": 1392,
+      "sha256": "4e27638d5bf52224195c68b49bf26da5e45438db33d9a807a1e28fad36160702"
+    },
+    {
+      "old_view": 2627,
+      "new_view": 16,
+      "length": 1440,
+      "sha256": "49b550836f2842ab23c3a964e88d686a465b3219d5dd894d2ff038855cd8e31a"
+    },
+    {
+      "old_view": 2628,
+      "new_view": 17,
+      "length": 1440,
+      "sha256": "b65f2c67dcb988c31b7276506e5e0f550b66b61c099a5087717eed0afc76c51d"
+    },
+    {
+      "old_view": 2629,
+      "new_view": 18,
+      "length": 960,
+      "sha256": "537fc5032e2477e77162245420f1bed64b42c50d2f75eb25d96d722dc3475d43"
+    },
+    {
+      "old_view": 2630,
+      "new_view": 19,
+      "length": 1920,
+      "sha256": "61079ce538c007530c88667d700aa2da3a59b7a5fbbb5e8bd999c36a7e4e6d64"
+    },
+    {
+      "old_view": 2631,
+      "new_view": 20,
+      "length": 360,
+      "sha256": "8d2cfbd90af558eaafa1b2b80cb5fc4b0ad98f9fc9a907e67538e922e4aeccab"
+    },
+    {
+      "old_view": 2632,
+      "new_view": 21,
+      "length": 1440,
+      "sha256": "09b57d28b1a342e2ba2cb8ed8f41765744af5bbd91854f7129105627ca2f98d2"
+    },
+    {
+      "old_view": 2633,
+      "new_view": 22,
+      "length": 1440,
+      "sha256": "c3cfed4210add8fbc92122517b967a0ebc8b058f4267ade207a6ab579780b51b"
+    },
+    {
+      "old_view": 2634,
+      "new_view": 23,
+      "length": 960,
+      "sha256": "71bb519871deab5f6768cd1f11464f179a335f48165e10815bf9c57859d8437c"
+    },
+    {
+      "old_view": 2635,
+      "new_view": 24,
+      "length": 1920,
+      "sha256": "66cc75119ac47cea06bd93b58b7573519dcdd290bc1d988a8ded8d84d43fe0f4"
+    },
+    {
+      "old_view": 2636,
+      "new_view": 25,
+      "length": 360,
+      "sha256": "7381e1ecf5ac6ae7c98560cc96322e1e170628601bd9559fb3a107c3c93e9ab1"
+    },
+    {
+      "old_view": 2637,
+      "new_view": 26,
+      "length": 1440,
+      "sha256": "649c2d99c20b8bc021bcc0ca141475734ae04ae764dd3c1073a25200d7dbcf4e"
+    },
+    {
+      "old_view": 2638,
+      "new_view": 27,
+      "length": 1440,
+      "sha256": "c3cfed4210add8fbc92122517b967a0ebc8b058f4267ade207a6ab579780b51b"
+    },
+    {
+      "old_view": 2639,
+      "new_view": 28,
+      "length": 960,
+      "sha256": "517cda05df69b636cd04457be9a226dcadc89b3268b61e63502596b8586bc5f3"
+    },
+    {
+      "old_view": 2640,
+      "new_view": 29,
+      "length": 1920,
+      "sha256": "00cd6b8737f6a01f026475683f0e2137c9fc8d1870dd04a442dc60295779eecf"
+    },
+    {
+      "old_view": 2641,
+      "new_view": 30,
+      "length": 1440,
+      "sha256": "3903299a2cd9a36bf2b961551a6acbedbab281018314cfa455f6ba9ed93f6264"
+    },
+    {
+      "old_view": 2642,
+      "new_view": 31,
+      "length": 1440,
+      "sha256": "b65f2c67dcb988c31b7276506e5e0f550b66b61c099a5087717eed0afc76c51d"
+    },
+    {
+      "old_view": 2643,
+      "new_view": 32,
+      "length": 960,
+      "sha256": "7ab1b9a20a5fd0f7527ffb85755e7575ee7de1bc144e590a889ac5b338d9b31d"
+    },
+    {
+      "old_view": 2644,
+      "new_view": 33,
+      "length": 1920,
+      "sha256": "2f59b7eaf0ff339d90ba2036820ee046cf51fff753e1a102072c6fe7865ebf46"
+    },
+    {
+      "old_view": 2645,
+      "new_view": 34,
+      "length": 360,
+      "sha256": "6a993045cfe43ccc06b0d8021babfb3ca3e609fa25af368a841451f8268a2371"
+    },
+    {
+      "old_view": 2646,
+      "new_view": 35,
+      "length": 1440,
+      "sha256": "f1d6f4db224b78b6982279d255d26d8917f38376eda83f364d6f65af5e45eb65"
+    },
+    {
+      "old_view": 2647,
+      "new_view": 36,
+      "length": 1440,
+      "sha256": "c3cfed4210add8fbc92122517b967a0ebc8b058f4267ade207a6ab579780b51b"
+    },
+    {
+      "old_view": 2648,
+      "new_view": 37,
+      "length": 960,
+      "sha256": "7555b498201ccd7a55fbe308095b2b1226a7d70012f088242c092de334addd72"
+    },
+    {
+      "old_view": 2649,
+      "new_view": 38,
+      "length": 1920,
+      "sha256": "f66495a8d33362c53b27279ebab7b99e1794f23f6a911889fb2ab5307e2c3c11"
+    },
+    {
+      "old_view": 2650,
+      "new_view": 39,
+      "length": 360,
+      "sha256": "4d3b552919b90a58d4779a038da4aa10b0f4399e8f0c225ebecc38d99fdccb20"
+    },
+    {
+      "old_view": 2651,
+      "new_view": 40,
+      "length": 1440,
+      "sha256": "49b550836f2842ab23c3a964e88d686a465b3219d5dd894d2ff038855cd8e31a"
+    },
+    {
+      "old_view": 2652,
+      "new_view": 41,
+      "length": 1440,
+      "sha256": "b65f2c67dcb988c31b7276506e5e0f550b66b61c099a5087717eed0afc76c51d"
+    },
+    {
+      "old_view": 2653,
+      "new_view": 42,
+      "length": 960,
+      "sha256": "b8caaa7ca17ec5e9b4680211b1809d509cf058995186b58335d84d84fe2ff643"
+    },
+    {
+      "old_view": 2654,
+      "new_view": 43,
+      "length": 1920,
+      "sha256": "ecc7dd0efe9bfd5318c630c8f174ce65a6edfe9af024a13f7a46b94e8ddd9b2a"
+    },
+    {
+      "old_view": 2655,
+      "new_view": 44,
+      "length": 360,
+      "sha256": "f6acaf40f04b7a5bc63f7dfd3bda1aac11078163ad960f3931e360caba7cbdbc"
+    },
+    {
+      "old_view": 2656,
+      "new_view": 45,
+      "length": 1344,
+      "sha256": "ede4f58bc0fa31352f7fd8e2a6bb059eb2e08688ea9a6766054a8679496285a8"
+    },
+    {
+      "old_view": 2657,
+      "new_view": 46,
+      "length": 1344,
+      "sha256": "2062a25999d6c0ebf34572e2bd332ab83f834ad3f5653fa01534c2b252cc7be3"
+    },
+    {
+      "old_view": 2658,
+      "new_view": 47,
+      "length": 896,
+      "sha256": "a0cc15bae55a4e5d423d8a634ed5efdf3dfb397f27450e56ee4391d07e673092"
+    },
+    {
+      "old_view": 2659,
+      "new_view": 48,
+      "length": 1792,
+      "sha256": "40236626c1b89ffe915c73000da39b743696c65b28e6cb669ab0fafe0f7937a7"
+    },
+    {
+      "old_view": 2660,
+      "new_view": 49,
+      "length": 360,
+      "sha256": "98f51535628867ea4d7db4116077fd4c32293468a3eb8d80f8f5f5f002569733"
+    },
+    {
+      "old_view": 2661,
+      "new_view": 50,
+      "length": 18540,
+      "sha256": "1d6acca13232a92a73f75b897cd7bf0b676635cf62e2401ec86d809ae0e42e4a"
+    },
+    {
+      "old_view": 2662,
+      "new_view": 51,
+      "length": 18540,
+      "sha256": "a6ae0b258bfef215c162b97de7c077c75e7f288465b90379ca695ed03550c547"
+    },
+    {
+      "old_view": 2663,
+      "new_view": 52,
+      "length": 12360,
+      "sha256": "dd006d095267acaa5b89c18fd6e593194c2084ff36eb2fe51b4eb538d714d779"
+    },
+    {
+      "old_view": 2664,
+      "new_view": 53,
+      "length": 24720,
+      "sha256": "8180a5ca562c05c6b68aced6a52cda860c4bf3f95e371faec63a970077f0125a"
+    },
+    {
+      "old_view": 2665,
+      "new_view": 54,
+      "length": 6096,
+      "sha256": "94cbd32c99402389e8d063909b02e9875dcfc5cbb802275fb89f75c4ea16ab32"
+    },
+    {
+      "old_view": 2666,
+      "new_view": 55,
+      "length": 61788,
+      "sha256": "bdae9571129d5e898830cbe4ffdc474289ed1ca1c5a26301c73c706d9b622d09"
+    },
+    {
+      "old_view": 2667,
+      "new_view": 56,
+      "length": 61788,
+      "sha256": "49a9cac710c7184feb38e4f59b0417d135b8838c9d4ce3108fa4c2eb4345d19e"
+    },
+    {
+      "old_view": 2668,
+      "new_view": 57,
+      "length": 41192,
+      "sha256": "9a61d7ed0f0fdd9d6f493efc00db00444f69165dd1ecbd41f6bb14e82fa158d5"
+    },
+    {
+      "old_view": 2669,
+      "new_view": 58,
+      "length": 82384,
+      "sha256": "795fc1ea184383e0928d866a5110aaf3630d01d90e2eecd12e68965f63eb6c6c"
+    },
+    {
+      "old_view": 2670,
+      "new_view": 59,
+      "length": 16800,
+      "sha256": "bf06369d9d37769ebf2cf6813f40a8d512eb4760e20b735e89b1126002d0ae9f"
+    },
+    {
+      "old_view": 2671,
+      "new_view": 60,
+      "length": 6516,
+      "sha256": "a2ceb9f47bbf1e7440f1d919b3d1ef2054d88da3ada44be0eaf1cbb586620354"
+    },
+    {
+      "old_view": 2672,
+      "new_view": 61,
+      "length": 6516,
+      "sha256": "132fce0fa5851805746148c8ccdcc0973d9e5a30baf5e00a98503c708afe147d"
+    },
+    {
+      "old_view": 2673,
+      "new_view": 62,
+      "length": 4344,
+      "sha256": "200d92af694e9594216581423360e34fdb1aab88ee1e03b76f3e11e920f6f3a5"
+    },
+    {
+      "old_view": 2674,
+      "new_view": 63,
+      "length": 8688,
+      "sha256": "977bd3a298439f66893d6160b2b6af85b8b16c5ccd21f82c7b4920c4cbd5adea"
+    },
+    {
+      "old_view": 2675,
+      "new_view": 64,
+      "length": 1680,
+      "sha256": "3e191612990a94191c401ee295d5847a0d929ada9f251569dce3750fcd009de2"
+    },
+    {
+      "old_view": 2676,
+      "new_view": 65,
+      "length": 780,
+      "sha256": "4dc79103bdf4b4ae2883a6b5ba47d515784176029131cf072eea08d62f2beb2d"
+    },
+    {
+      "old_view": 2677,
+      "new_view": 66,
+      "length": 780,
+      "sha256": "c80f58f8421a85f32acccdcf55176b565e5a337ad85b5542e4376428684ddc8f"
+    },
+    {
+      "old_view": 2678,
+      "new_view": 67,
+      "length": 520,
+      "sha256": "9dcc484d41fa16b4f00b0be06a307a39055b75d52a044265ac24bc7501bb31f2"
+    },
+    {
+      "old_view": 2679,
+      "new_view": 68,
+      "length": 1040,
+      "sha256": "b14c3073c7b79adccd1355c91689e8778c8a673b7292efc76f341e337f53e347"
+    },
+    {
+      "old_view": 2680,
+      "new_view": 69,
+      "length": 408,
+      "sha256": "15736fc4c6d6c2df93a721649703c9bf96ec551d2d8324d21b8316f44fec9a9c"
+    },
+    {
+      "old_view": 2681,
+      "new_view": 70,
+      "length": 48,
+      "sha256": "22b17ecd342166d1d2e96025f2b40979423634cb52d3717098f9ccdb89a06d92"
+    },
+    {
+      "old_view": 2682,
+      "new_view": 71,
+      "length": 48,
+      "sha256": "afefd1546babde907f5c4bace310b6b87f0f72f5a3cd8832a5c61f477590e759"
+    },
+    {
+      "old_view": 2683,
+      "new_view": 72,
+      "length": 32,
+      "sha256": "b8fc5bdd8797cc5adc1f6bbfb148cb733803ff70bc9c23184551cbde5bf93c39"
+    },
+    {
+      "old_view": 2684,
+      "new_view": 73,
+      "length": 64,
+      "sha256": "4ab2486c475add5769e146e2bd987d4a4871a8ebf79b7848fc3db62b691bb589"
+    },
+    {
+      "old_view": 2685,
+      "new_view": 74,
+      "length": 1056,
+      "sha256": "53c8b422e8f4256de8dfaa3217f0b195b162ddba7659628212e02e7035039ccc"
+    },
+    {
+      "old_view": 2686,
+      "new_view": 75,
+      "length": 1056,
+      "sha256": "6d8b32b74e9cf8332d7df40d18b8d52b41dd934d3f2e4c1ae2234d55c79168fc"
+    },
+    {
+      "old_view": 2687,
+      "new_view": 76,
+      "length": 704,
+      "sha256": "23f400bca1c9cdcbed5a454097b05a80008ccf84b2da2e2238df98ff52fc29b2"
+    },
+    {
+      "old_view": 2688,
+      "new_view": 77,
+      "length": 1408,
+      "sha256": "1be68068f154bdb328076d1fcf8c6f0b3deb4c33ab9d77925065cf637a7445fc"
+    },
+    {
+      "old_view": 2689,
+      "new_view": 78,
+      "length": 336,
+      "sha256": "9e9a1f88678830642ade130069e8ff4009ce747940b5396a18ae53958cf2b7b3"
+    },
+    {
+      "old_view": 2690,
+      "new_view": 79,
+      "length": 11988,
+      "sha256": "73b2606b012081370b29f0801f1fbefd04729a3f824ebbf20ffc789446d0cd9f"
+    },
+    {
+      "old_view": 2691,
+      "new_view": 80,
+      "length": 11988,
+      "sha256": "1f72af500d2f99b48e76cfbb577d490cbbff5a90d311eee04702bb8948a09aee"
+    },
+    {
+      "old_view": 2692,
+      "new_view": 81,
+      "length": 7992,
+      "sha256": "2cf31a0bdee044126a0383a31b079965518bbe75574913f639dd0faa5e5fa10f"
+    },
+    {
+      "old_view": 2693,
+      "new_view": 82,
+      "length": 15984,
+      "sha256": "a0b38816652a5e57dd383ca4b4d41b2ad7ee137fc501f8591ff90dd538ac1df2"
+    },
+    {
+      "old_view": 2694,
+      "new_view": 83,
+      "length": 11232,
+      "sha256": "16bc515f2b8c9eb8950c269c68fabf386dd45afb1ce7d869efe7e10a6e7660be"
+    }
+  ],
+  "textures": [
+    {
+      "source_file": "homestead_fine_normal.jpg",
+      "bytes": 202764,
+      "sha256": "7dfc7920bfc1f0a305f8ee453324403eec4eca87dfa4b5dbee3b8474b9098384",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ]
+    },
+    {
+      "source_file": "homestead_scuffed_orm.jpg",
+      "bytes": 1324426,
+      "sha256": "a2de2c204f164079e187a7414b02e22b4bc4d41df9324a6b8ce70bf75098a6f0",
+      "roles": [
+        "ao_r_linear",
+        "orm_roughness_g_metallic_b_linear"
+      ]
+    },
+    {
+      "source_file": "homestead_metal_orm.jpg",
+      "bytes": 1935914,
+      "sha256": "caa35b8772765eec0c6f65b5f6e56d3264082b2dd190619e587a8666a37e5451",
+      "roles": [
+        "ao_r_linear",
+        "orm_roughness_g_metallic_b_linear"
+      ]
+    },
+    {
+      "source_file": "homestead_wood_table_worn_nor_gl_2k.jpg",
+      "bytes": 3142587,
+      "sha256": "a90aaa321194fb41d6e44776c6ee88134e4be416051357a3c9e323cc447c4cf0",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ]
+    },
+    {
+      "source_file": "homestead_wood_table_worn_arm_2k.jpg",
+      "bytes": 3298102,
+      "sha256": "7f6bf892105ec6be35bcdf4fbd8cac9f804c98457ae1cf23f4660f3b35e7c5a2",
+      "roles": [
+        "ao_r_linear",
+        "orm_roughness_g_metallic_b_linear"
+      ]
+    },
+    {
+      "source_file": "homestead_pine.jpg",
+      "bytes": 1338356,
+      "sha256": "fe86915a2d8c6ea7cbbdb92da1bb0fe83e315eae85f47b399a66f040559d2651",
+      "roles": [
+        "base_color_srgb"
+      ]
+    },
+    {
+      "source_file": "homestead_wood_table_worn_diff_2k.jpg",
+      "bytes": 3108339,
+      "sha256": "165cdba449d56ea8e9675116622b95d7af372b7d7c47b8a98a03fcc630f1d51c",
+      "roles": [
+        "base_color_srgb"
+      ]
+    },
+    {
+      "source_file": "homestead_rusty_metal_02_nor_gl_2k.jpg",
+      "bytes": 1307478,
+      "sha256": "a7aa9c3e4b6859c723c8e9dc5b96d7ed6eed863271358a91641c727555da75ce",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ]
+    },
+    {
+      "source_file": "homestead_rusty_metal_02_diff_2k.jpg",
+      "bytes": 1952454,
+      "sha256": "4c887dd400ed8a5964377c65e20654262307d6888443eae85feb80cc6e72287a",
+      "roles": [
+        "base_color_srgb"
+      ]
+    },
+    {
+      "source_file": "homestead_iron.jpg",
+      "bytes": 1243975,
+      "sha256": "b3cafe0cb9fc5fb0051d8957937a21d1386f66152cefc088be952c403703ebb6",
+      "roles": [
+        "base_color_srgb"
+      ]
+    },
+    {
+      "source_file": "homestead_case.jpg",
+      "bytes": 690398,
+      "sha256": "a56db3ecd706b73d3f9597993101d4552b39da6ec03aac36d621932b44632dd1",
+      "roles": [
+        "base_color_srgb"
+      ]
+    },
+    {
+      "source_file": "homestead_black.jpg",
+      "bytes": 574105,
+      "sha256": "338440a745ae1e4ece56b0098b4e42fdea7433ac2b069b5bd6c4dd0f4512a9da",
+      "roles": [
+        "base_color_srgb"
+      ]
+    },
+    {
+      "source_file": "homestead_copper.jpg",
+      "bytes": 1953649,
+      "sha256": "65717daf2e3a749ddbaf5c75b76f9ff4fc851bbdf759744308c9d8249aa11267",
+      "roles": [
+        "base_color_srgb"
+      ]
+    }
+  ],
+  "texture_unique_bytes": 22072547,
+  "translated_bounds": {
+    "H_Television_cabinet": [
+      [
+        -1.1025000381469725,
+        7.152557379708213e-09,
+        2.5999999504089355
+      ],
+      [
+        0.04249994277954117,
+        0.6810000014305115,
+        3.200000093460083
+      ]
+    ],
+    "H_CRT_television": [
+      [
+        -0.9747994709014891,
+        0.8099999837875367,
+        2.638000057220459
+      ],
+      [
+        -0.08520038604736313,
+        2.0419630222320557,
+        3.205999897003174
+      ]
+    ],
+    "H_CRT_screen": [
+      [
+        -0.7849999237060545,
+        1.011750023841858,
+        2.6459999542236328
+      ],
+      [
+        -0.27500005245208725,
+        1.3942499570846558,
+        2.6680000286102294
+      ]
+    ],
+    "H_CRT_button_0": [
+      [
+        -0.4275000858306883,
+        0.9094999842643738,
+        2.6355
+      ],
+      [
+        -0.39249999999999985,
+        0.9265000038146973,
+        2.6485000114440918
+      ]
+    ],
+    "H_CRT_button_1": [
+      [
+        -0.4754999446868895,
+        0.9094999842643738,
+        2.6355
+      ],
+      [
+        -0.4405000972747801,
+        0.9265000038146973,
+        2.6485000114440918
+      ]
+    ],
+    "H_CRT_button_2": [
+      [
+        -0.5235000419616698,
+        0.9094999842643738,
+        2.6355
+      ],
+      [
+        -0.4884999561309813,
+        0.9265000038146973,
+        2.6485000114440918
+      ]
+    ],
+    "H_CRT_button_3": [
+      [
+        -0.5714999008178709,
+        0.9094999842643738,
+        2.6355
+      ],
+      [
+        -0.5365000534057616,
+        0.9265000038146973,
+        2.6485000114440918
+      ]
+    ],
+    "H_CRT_button_4": [
+      [
+        -0.6194999980926512,
+        0.9094999842643738,
+        2.6355
+      ],
+      [
+        -0.5844999122619627,
+        0.9265000038146973,
+        2.6485000114440918
+      ]
+    ],
+    "H_CRT_button_5": [
+      [
+        -0.6675000953674315,
+        0.9094999842643738,
+        2.6355
+      ],
+      [
+        -0.632500009536743,
+        0.9265000038146973,
+        2.6485000114440918
+      ]
+    ],
+    "H_CRT_power": [
+      [
+        -0.7814999389648436,
+        0.9019999914169312,
+        2.628999994277954
+      ],
+      [
+        -0.7184999752044676,
+        0.9359999709129334,
+        2.6589999656677246
+      ]
+    ]
+  },
+  "removed_original_material_texture_roles": [
+    "H_brand commercial-looking plate",
+    "H_screen prelit picture",
+    "H_led uncontrolled emission"
+  ],
+  "cabinet_floor_support": {
+    "pass": true,
+    "contact_samples": 64,
+    "unsupported_contacts": 0,
+    "wrong_height_contacts": 0,
+    "cardinal_margin_m": 0.006,
+    "unsupported_margin_samples": 0,
+    "wrong_height_margin_samples": 0,
+    "surface_height_range_m": [
+      4.732090819251772e-05,
+      4.732090819251772e-05
+    ],
+    "bottom_offset_m": 7.152557379708213e-09,
+    "allowed_bottom_offset_m": 0.0
+  },
+  "riser_posts_supported": {
+    "pass": true,
+    "contact_samples": 8,
+    "unsupported_contacts": 0,
+    "wrong_height_contacts": 0,
+    "cardinal_margin_m": 0.006,
+    "unsupported_margin_samples": 0,
+    "wrong_height_margin_samples": 0,
+    "surface_height_range_m": [
+      0.6810000014305115,
+      0.6810000014305115
+    ],
+    "bottom_offset_m": 0.0,
+    "allowed_bottom_offset_m": 0.0
+  },
+  "tv_foot_contact_xyz": [
+    [
+      -0.8075,
+      0.81,
+      2.7237
+    ],
+    [
+      -0.8075,
+      0.81,
+      3.0323
+    ],
+    [
+      -0.8063,
+      0.81,
+      2.7225
+    ],
+    [
+      -0.8063,
+      0.81,
+      3.0335
+    ],
+    [
+      -0.7637,
+      0.81,
+      2.7225
+    ],
+    [
+      -0.7637,
+      0.81,
+      3.0335
+    ],
+    [
+      -0.7625,
+      0.81,
+      2.7237
+    ],
+    [
+      -0.7625,
+      0.81,
+      3.0323
+    ],
+    [
+      -0.2975,
+      0.81,
+      2.7237
+    ],
+    [
+      -0.2975,
+      0.81,
+      3.0323
+    ],
+    [
+      -0.2963,
+      0.81,
+      2.7225
+    ],
+    [
+      -0.2963,
+      0.81,
+      3.0335
+    ],
+    [
+      -0.2537,
+      0.81,
+      2.7225
+    ],
+    [
+      -0.2537,
+      0.81,
+      3.0335
+    ],
+    [
+      -0.2525,
+      0.81,
+      2.7237
+    ],
+    [
+      -0.2525,
+      0.81,
+      3.0323
+    ]
+  ],
+  "actual_view_eye": [
+    -0.53,
+    1.6,
+    1.95
+  ],
+  "screen_target": [
+    -0.5299999880790709,
+    1.202999990463257,
+    2.6459999542236328
+  ],
+  "vhs_slot": [
+    -0.53,
+    0.736,
+    2.609
+  ],
+  "slot_horizontal_distance_m": 0.659,
+  "actual_path_waypoints_xz": [
+    [
+      0.15,
+      0.35
+    ],
+    [
+      -0.53,
+      0.95
+    ],
+    [
+      -0.53,
+      1.95
+    ]
+  ],
+  "route_count": 109,
+  "actual_route_tri_floor_count": 109,
+  "wall_clearance_after_radius_m": 0.4151148286836124,
+  "cabinet_path": {
+    "pass": true,
+    "samples": 109,
+    "min_sample_clearance_m": 0.4399999504089356,
+    "min_continuous_lower_bound_after_radius_m": 0.43152537413774916,
+    "max_segment_length_m": 0.01850740252857913,
+    "radius_m": 0.21,
+    "height_m": 1.6,
+    "margin_m": 0.03
+  },
+  "old_anchor_capsule_clearance": {
+    "memorial_approach": 3.4337282832236284,
+    "kitchen_west": 4.290861666537879,
+    "kitchen_center": 4.112870092838513,
+    "dining_far": 4.653435648875089,
+    "dining_aisle": 3.021726511972822,
+    "center_aisle": 2.0425665448866575,
+    "bath_threshold": 1.804325197262862,
+    "bath_inner": 1.3108570228229668,
+    "bath_deep": 0.4946319513524521,
+    "bed_passage": 1.0168073589083741
+  },
+  "geometry_file_bytes": 602124,
+  "geometry_sha256": "3abf8b363399d5ecd0dcfa1a35a392bbc3472b996430a9b4b7587941212c50e7",
+  "gltf_sha256": "6626e11db61476aa448ab64e6918854f4bce381bc507e772ceceaf5c186088a9",
+  "rights": "Original assets only for this project under original ASSETS.md; no remote/third party redistribution."
+}

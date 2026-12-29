@@ -1,0 +1,117 @@
+param([switch]$HeadlessSmoke,[switch]$Import,[string]$EnginePath)
+$ErrorActionPreference='Stop'
+$pinZip='DEFCCC78669E644861B4247626B01AE362CD9F23975EDF19C8BFD2EB1F6A1783'
+$pinConsole='F0336C8B2AE039D39767A64C416F01B1B49D95D8DDE87724012874DD4BE1C1A8'
+$pinGui='A829242096D640007DE9FA93EA923D0F666D13D6A3B472A0231C820BE6DC7627'
+$consoleName='Godot_v4.5.1-stable_win64_console.exe'
+$guiName='Godot_v4.5.1-stable_win64.exe'
+function Test-Exact([string]$Path,[string]$Hash) {
+ return (Test-Path -LiteralPath $Path -PathType Leaf) -and ((Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash -eq $Hash)
+}
+function Require-Exact([string]$Path,[string]$Hash) {
+ if(!(Test-Exact $Path $Hash)){throw "Missing or invalid checksum: $Path"}
+}
+function Set-PortableEnvironment([string]$Portable) {
+ foreach($dir in @('userdata','logs','appdata','localappdata','tmp','config')){New-Item -ItemType Directory -Force -Path (Join-Path $Portable $dir)|Out-Null}
+ $env:SH_PORTABLE_ROOT=$Portable
+ $env:APPDATA=Join-Path $Portable 'appdata'
+ $env:LOCALAPPDATA=Join-Path $Portable 'localappdata'
+ $env:TEMP=Join-Path $Portable 'tmp'
+ $env:TMP=$env:TEMP
+ $env:XDG_DATA_HOME=$env:APPDATA
+ $env:XDG_CACHE_HOME=$env:LOCALAPPDATA
+ $env:XDG_CONFIG_HOME=Join-Path $Portable 'config'
+}
+function Ensure-Runtime([string]$Runtime,[string]$LocalEngine) {
+ New-Item -ItemType Directory -Force -Path $Runtime|Out-Null
+ $exe=Join-Path $Runtime $consoleName
+ $gui=Join-Path $Runtime $guiName
+ if((Test-Path -LiteralPath $exe) -or (Test-Path -LiteralPath $gui)){
+  Require-Exact $exe $pinConsole
+  Require-Exact $gui $pinGui
+ } elseif($LocalEngine) {
+  $source=(Resolve-Path -LiteralPath $LocalEngine).Path
+  $srcConsole=Join-Path $source $consoleName
+  $srcGui=Join-Path $source $guiName
+  Require-Exact $srcConsole $pinConsole
+  Require-Exact $srcGui $pinGui
+  Copy-Item -LiteralPath $srcConsole -Destination $exe
+  Copy-Item -LiteralPath $srcGui -Destination $gui
+ } else {
+  $zip=Join-Path $Runtime 'Godot_v4.5.1-stable_win64.exe.zip'
+  if(!(Test-Path -LiteralPath $zip -PathType Leaf)){
+   $partial=Join-Path $Runtime ('godot-download-'+[Guid]::NewGuid().ToString('N')+'.partial')
+   Write-Host 'First launch: downloading official Godot 4.5.1 (73 MiB). No administrator rights required.'
+   Invoke-WebRequest -UseBasicParsing -Uri 'https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable_win64.exe.zip' -OutFile $partial
+   Require-Exact $partial $pinZip
+   Move-Item -LiteralPath $partial -Destination $zip
+  }
+  Require-Exact $zip $pinZip
+  Expand-Archive -LiteralPath $zip -DestinationPath $Runtime
+ }
+ Require-Exact $exe $pinConsole
+ Require-Exact $gui $pinGui
+ $sc=Join-Path $Runtime '_sc_'
+ if(!(Test-Path -LiteralPath $sc)){New-Item -ItemType File -Path $sc|Out-Null}
+ return $exe
+}
+function Require-ReleaseClosure([string]$Project,[string]$Manifest,[bool]$Fresh) {
+ $doc=Get-Content -LiteralPath $Manifest -Raw | ConvertFrom-Json
+ if($doc.schema -ne 1 -or $doc.entry -ne 'res://remake51/slice.tscn' -or $doc.engine -ne '4.5.1.stable.official.f62fdbde1'){throw 'Invalid R51 release manifest'}
+ Require-Exact (Join-Path $Project 'project.godot') $doc.project_config.sha256
+ $groups=@($doc.resources,$doc.license_provenance)
+ if($Fresh){$groups+=@($doc.source_import_metadata)}
+ foreach($group in $groups){
+  foreach($p in $group.PSObject.Properties){
+   if($p.Name -match '(^|/)(\.\.|\.)($|/)' -or $p.Name -match '[:\\]' -or $p.Name.StartsWith('/')){throw "Invalid relative manifest path: $($p.Name)"}
+   $f=Join-Path $Project ($p.Name -replace '/', '\')
+   if(!(Test-Path -LiteralPath $f -PathType Leaf) -or (Get-Item -LiteralPath $f).Length -ne [long]$p.Value.bytes){throw "Release input missing/incorrect length: $($p.Name)"}
+   Require-Exact $f $p.Value.sha256
+  }
+ }
+}
+function Get-ImportKey([string]$Manifest) {
+ if(!(Test-Path -LiteralPath $Manifest -PathType Leaf)){throw "Missing release manifest: $Manifest"}
+ return ('Godot-4.5.1-f62fdbde1 manifest-sha256='+ (Get-FileHash -LiteralPath $Manifest -Algorithm SHA256).Hash.ToLowerInvariant())
+}
+try {
+ if(![Environment]::Is64BitOperatingSystem){throw 'Windows x64 required.'}
+ $root=(Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..')).Path
+ $project=Join-Path $root 'game-r51'
+ $entry='res://remake51/slice.tscn'
+ foreach($req in @('project.godot','remake51/slice.tscn','remake51/slice.gd')){
+  if(!(Test-Path -LiteralPath (Join-Path $project $req) -PathType Leaf)){throw "Missing project file: $req. Extract or clone the entire release."}
+ }
+ $key=Get-ImportKey (Join-Path $root 'RELEASE-MANIFEST.json')
+ $common=Join-Path $root 'portable-r51'
+ $portable=$common
+ if($HeadlessSmoke){$portable=Join-Path $common ('smoke-'+[Guid]::NewGuid().ToString('N'))}
+ Set-PortableEnvironment $portable
+ $log=Join-Path $portable 'logs'
+ $stamp=Get-Date -Format 'yyyyMMdd-HHmmss-fff'
+ $exe=Ensure-Runtime (Join-Path $common 'runtime') $EnginePath
+ $v=(& $exe --version | Out-String).Trim()
+ if($LASTEXITCODE -ne 0 -or $v -notmatch '^4\.5\.1\.stable\.official\.f62fdbde1'){throw "Unexpected Godot version: $v"}
+ $marker=Join-Path $common 'import-ready-r51.txt'
+ $cache=Join-Path $project '.godot/imported'
+ $cachedKey=''
+ if(Test-Path -LiteralPath $marker -PathType Leaf){$cachedKey=(Get-Content -LiteralPath $marker -Raw).Trim()}
+ if($Import -or !(Test-Path -LiteralPath $cache -PathType Container) -or $cachedKey -ne $key){
+  Require-ReleaseClosure $project (Join-Path $root 'RELEASE-MANIFEST.json') (!(Test-Path -LiteralPath $cache -PathType Container))
+  Write-Host 'Preparing original project resources. First launch can take several minutes; please wait.'
+  & $exe --headless --path $project --editor --import --log-file (Join-Path $log "import-$stamp.log")
+  if($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $cache -PathType Container)){throw 'Godot import failed; see portable-r51 logs.'}
+  & $exe --headless --path $project --check-only --script 'res://remake51/slice.gd' --log-file (Join-Path $log "check-$stamp.log")
+  if($LASTEXITCODE -ne 0){throw 'Project dependency or script check failed; see logs.'}
+  Set-Content -LiteralPath $marker -Value $key -Encoding ASCII
+ }
+ Write-Host "Save target: $(Join-Path $portable 'userdata/r51_first_night.cfg')"
+ $launchArgs=@('--path',$project,'--log-file',(Join-Path $log "play-$stamp.log"))
+ if($HeadlessSmoke){$launchArgs+=@('--headless','--quit-after','360')}else{$launchArgs+=@('--rendering-method','forward_plus','--resolution','1280x720','--windowed')}
+ $launchArgs+=$entry
+ Push-Location -LiteralPath $portable
+ try { & $exe @launchArgs; $rc=$LASTEXITCODE } finally { Pop-Location }
+ if($rc -ne 0){throw "Game exited with code $rc; see portable-r51 logs."}
+ exit 0
+} catch { Write-Error -ErrorAction Continue $_; exit 1 }
+

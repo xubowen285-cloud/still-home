@@ -1,0 +1,323 @@
+{
+  "source_file": "game-r6/remake6/world/courtyard.gltf",
+  "source_sha256": "d9f336d7f24889f1fb68f53c22818b9cc57a8297e0f59fd349920d29716e1bdf",
+  "selected_names": [
+    "Porch",
+    "Outdoor court",
+    "Courtyard gate return",
+    "Courtyard gate return.001",
+    "Courtyard return wall",
+    "Courtyard return wall.001",
+    "R7 real rear gate footing",
+    "Courtyard rear boundary",
+    "R7 enclosed side porch return",
+    "R7 enclosed side porch return.001"
+  ],
+  "source_triangles": 1640,
+  "view_proof": [
+    {
+      "old_view": 0,
+      "new_view": 0,
+      "length": 1128,
+      "sha256": "57b7176eb71dd9cae9528216f2aa22cda8efb8e1c74a01add8725c36b8951ad0"
+    },
+    {
+      "old_view": 1,
+      "new_view": 1,
+      "length": 648,
+      "sha256": "253218f01d389f93b36276aeda65f1442c1f4c7614d6ff0781241ed89e83e350"
+    },
+    {
+      "old_view": 2,
+      "new_view": 2,
+      "length": 1128,
+      "sha256": "3c32520cd53867366ac431b186dc8374c8e4d5e2a9090617072fe871026a02be"
+    },
+    {
+      "old_view": 3,
+      "new_view": 3,
+      "length": 4608,
+      "sha256": "158302a69b555852d1710cfa32fd602811d6853132f96c0658de9f372d84e2a4"
+    },
+    {
+      "old_view": 4,
+      "new_view": 4,
+      "length": 4608,
+      "sha256": "7329cbfe9b21b517aa782acf417740aef53f7343a3a72928274d9821795c6e41"
+    },
+    {
+      "old_view": 5,
+      "new_view": 5,
+      "length": 3072,
+      "sha256": "f40794a02e5be6c800740735e827f3e87edc7c283e0114a86fa54784fac97940"
+    },
+    {
+      "old_view": 6,
+      "new_view": 6,
+      "length": 4608,
+      "sha256": "158302a69b555852d1710cfa32fd602811d6853132f96c0658de9f372d84e2a4"
+    },
+    {
+      "old_view": 7,
+      "new_view": 7,
+      "length": 4608,
+      "sha256": "7329cbfe9b21b517aa782acf417740aef53f7343a3a72928274d9821795c6e41"
+    },
+    {
+      "old_view": 8,
+      "new_view": 8,
+      "length": 3072,
+      "sha256": "f40794a02e5be6c800740735e827f3e87edc7c283e0114a86fa54784fac97940"
+    },
+    {
+      "old_view": 9,
+      "new_view": 9,
+      "length": 4608,
+      "sha256": "b1735066c07c332bf95cec1246c334ee20181e72ef5cb9694c078a6449430401"
+    },
+    {
+      "old_view": 10,
+      "new_view": 10,
+      "length": 4608,
+      "sha256": "51dfd7e7491e436ffb55dd7d4f65f6eb25a5a27de48a5db2478eb0c9a8fc779c"
+    },
+    {
+      "old_view": 11,
+      "new_view": 11,
+      "length": 3072,
+      "sha256": "a94f9d05276ffdbbd232122a3b0d3f5f59a354df0c8302f6d9794561e9988063"
+    },
+    {
+      "old_view": 12,
+      "new_view": 12,
+      "length": 1128,
+      "sha256": "80b5640c93616cc2192838fd40b79dfecfc26cae803e90adceb814188660e787"
+    },
+    {
+      "old_view": 13,
+      "new_view": 13,
+      "length": 4608,
+      "sha256": "231c12a3083971cb012649e1c7220d8bc16f8007a537352203b23104de6e8b5b"
+    },
+    {
+      "old_view": 14,
+      "new_view": 14,
+      "length": 4608,
+      "sha256": "75e0a5d83e51f4c8ddc70e6c0619710811ee647551b8543b6ef83f5ef969138c"
+    },
+    {
+      "old_view": 15,
+      "new_view": 15,
+      "length": 3072,
+      "sha256": "60664e9f1bbb15ecd78701bb8d602c17aa739847adedbd593e929cf20a8f311f"
+    },
+    {
+      "old_view": 16,
+      "new_view": 16,
+      "length": 4608,
+      "sha256": "231c12a3083971cb012649e1c7220d8bc16f8007a537352203b23104de6e8b5b"
+    },
+    {
+      "old_view": 17,
+      "new_view": 17,
+      "length": 4608,
+      "sha256": "75e0a5d83e51f4c8ddc70e6c0619710811ee647551b8543b6ef83f5ef969138c"
+    },
+    {
+      "old_view": 18,
+      "new_view": 18,
+      "length": 3072,
+      "sha256": "60664e9f1bbb15ecd78701bb8d602c17aa739847adedbd593e929cf20a8f311f"
+    },
+    {
+      "old_view": 19,
+      "new_view": 19,
+      "length": 4608,
+      "sha256": "bbe47f465ee71bc87427748b34e4f8ec654a007b6bdbf951b3f1e6f67e3665e4"
+    },
+    {
+      "old_view": 20,
+      "new_view": 20,
+      "length": 4608,
+      "sha256": "27c3ebc7f69388ac0aa38307a621e01d9edf10adaa9d8496ed720bc0c9720084"
+    },
+    {
+      "old_view": 21,
+      "new_view": 21,
+      "length": 3072,
+      "sha256": "b7345a5b266f6a85af93e9379d131988545744afbc0fcadf0e33c178c7264fa2"
+    },
+    {
+      "old_view": 22,
+      "new_view": 22,
+      "length": 4608,
+      "sha256": "f9f1c0cc92e1d65224eec2e5d33044ebc1588e87bd3db35a83d55c600e6b2a01"
+    },
+    {
+      "old_view": 23,
+      "new_view": 23,
+      "length": 4608,
+      "sha256": "f21a5a26ee36b28180d65e095022c0968db4b1d8a57212d155c7b70e66ff0524"
+    },
+    {
+      "old_view": 24,
+      "new_view": 24,
+      "length": 3072,
+      "sha256": "06ee04f12f53f698778b27e53199edf0aef6f9e4a8b5e259060044b6fd6b6b12"
+    },
+    {
+      "old_view": 150,
+      "new_view": 25,
+      "length": 2592,
+      "sha256": "a54de364b5b744c3790833694c4eb0e4f69bd448e8d5fd9cd32e68feab74ddad"
+    },
+    {
+      "old_view": 151,
+      "new_view": 26,
+      "length": 2592,
+      "sha256": "a553841b7a9fc84459f5f7b67de304a9446df28ee718dfdc32a9340848861ad8"
+    },
+    {
+      "old_view": 152,
+      "new_view": 27,
+      "length": 1728,
+      "sha256": "72fc4dc90a9f1e3b783ed7840f5b8f7a96556ad3bc726fec6c8d1e593de204f6"
+    },
+    {
+      "old_view": 153,
+      "new_view": 28,
+      "length": 2592,
+      "sha256": "a54de364b5b744c3790833694c4eb0e4f69bd448e8d5fd9cd32e68feab74ddad"
+    },
+    {
+      "old_view": 154,
+      "new_view": 29,
+      "length": 2592,
+      "sha256": "a553841b7a9fc84459f5f7b67de304a9446df28ee718dfdc32a9340848861ad8"
+    },
+    {
+      "old_view": 155,
+      "new_view": 30,
+      "length": 1728,
+      "sha256": "8e6aabd420547d62de67473dc279e8178fa446d6217fc70c03e4f1e70a47fd6c"
+    },
+    {
+      "old_view": 396,
+      "new_view": 31,
+      "length": 2592,
+      "sha256": "9922feb8a33366977971f4f9ced4976c3a7bfbc5d5a3f09e2040e0628b8e9a70"
+    },
+    {
+      "old_view": 397,
+      "new_view": 32,
+      "length": 2592,
+      "sha256": "5814c93f01c6b9adaffadcd344c18263e5caf2ec6727e18c9fb6487800cc6e63"
+    },
+    {
+      "old_view": 398,
+      "new_view": 33,
+      "length": 1728,
+      "sha256": "2fa74e617dbdf289ab04e8860f8a4152244b06a63f8db4623fe7bd6da860e253"
+    }
+  ],
+  "binary_bytes": 110784,
+  "binary_sha256": "12188d17738dbd30ff3a02adb8d164130586cc4bb1bbb8e034f8d1150d8a2e57",
+  "texture_images": [
+    {
+      "source_image": 3,
+      "label": "painted_plaster_wall_nor_gl_2k",
+      "file": "game-r6/remake6/world/textures/2d601a46ed5ce2af866741c53cafa3cba472620c272e633b6484d4de16a80eb1.jpg",
+      "bytes": 4048392,
+      "sha256": "2d601a46ed5ce2af866741c53cafa3cba472620c272e633b6484d4de16a80eb1",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ]
+    },
+    {
+      "source_image": 4,
+      "label": "painted_plaster_wall_diff_2k",
+      "file": "game-r6/remake6/world/textures/6fd812ed8dd5be1873c29aeef38ce9bf1fb30a22c6d4b3a12db725e98c26a1be.jpg",
+      "bytes": 3132937,
+      "sha256": "6fd812ed8dd5be1873c29aeef38ce9bf1fb30a22c6d4b3a12db725e98c26a1be",
+      "roles": [
+        "base_color_srgb"
+      ]
+    },
+    {
+      "source_image": 5,
+      "label": "painted_plaster_wall_rough_2k",
+      "file": "game-r6/remake6/world/textures/58c139b81ecfe8c1f711f617605c59e67334c0f6215f808b0e8248d98fa984aa.png",
+      "bytes": 3117715,
+      "sha256": "58c139b81ecfe8c1f711f617605c59e67334c0f6215f808b0e8248d98fa984aa",
+      "roles": [
+        "orm_roughness_g_metallic_b_linear"
+      ]
+    },
+    {
+      "source_image": 6,
+      "label": "large_grey_tiles_nor_gl_2k",
+      "file": "game-r6/remake6/world/textures/87183caf28504115fa2001be3c7bbfbc2e1da4313a49ddab23ece6cd5286c03e.jpg",
+      "bytes": 2056176,
+      "sha256": "87183caf28504115fa2001be3c7bbfbc2e1da4313a49ddab23ece6cd5286c03e",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ]
+    },
+    {
+      "source_image": 7,
+      "label": "large_grey_tiles_diff_2k",
+      "file": "game-r6/remake6/world/textures/6ee421e93ecf3d68d4788356a9eba76e0aabab620a7055ef57af34da7898850f.jpg",
+      "bytes": 1864784,
+      "sha256": "6ee421e93ecf3d68d4788356a9eba76e0aabab620a7055ef57af34da7898850f",
+      "roles": [
+        "base_color_srgb"
+      ]
+    },
+    {
+      "source_image": 8,
+      "label": "large_grey_tiles_rough_2k",
+      "file": "game-r6/remake6/world/textures/54a81acf8645b7f6c6d77acb8a097bea798666ac4fa3b79ecc22dbb4627012b3.png",
+      "bytes": 4217644,
+      "sha256": "54a81acf8645b7f6c6d77acb8a097bea798666ac4fa3b79ecc22dbb4627012b3",
+      "roles": [
+        "orm_roughness_g_metallic_b_linear"
+      ]
+    },
+    {
+      "source_image": 12,
+      "label": "mossy_cobblestone_nor_gl_2k",
+      "file": "game-r6/remake6/world/textures/a0013bad4966f6b770acbc95b1beb41624ec3daeca7b3531fbbb9a45d09cc918.jpg",
+      "bytes": 4134638,
+      "sha256": "a0013bad4966f6b770acbc95b1beb41624ec3daeca7b3531fbbb9a45d09cc918",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ]
+    },
+    {
+      "source_image": 13,
+      "label": "mossy_cobblestone_diff_2k",
+      "file": "game-r6/remake6/world/textures/4acb993f218c8af7ca79b20a0709e1ac31818a5cad88fd5fc2ef4cadfb9cf89e.jpg",
+      "bytes": 4620918,
+      "sha256": "4acb993f218c8af7ca79b20a0709e1ac31818a5cad88fd5fc2ef4cadfb9cf89e",
+      "roles": [
+        "base_color_srgb"
+      ]
+    },
+    {
+      "source_image": 14,
+      "label": "mossy-cobblestone-native-wet-roughness",
+      "file": "game-r6/remake6/world/textures/5a20827939ed710cabaf0fffb13b0f04fa23cb4607a9aa21b7d6134596144122.png",
+      "bytes": 3723380,
+      "sha256": "5a20827939ed710cabaf0fffb13b0f04fa23cb4607a9aa21b7d6134596144122",
+      "roles": [
+        "orm_roughness_g_metallic_b_linear"
+      ]
+    }
+  ],
+  "source_texture_total_bytes": 30916584,
+  "scope": "Static rigid native subset only; source bufferView bytes exact; world matrices explicitly retained/overridden; project-only rights unchanged.",
+  "native_geometry_sha": "12188d17738dbd30ff3a02adb8d164130586cc4bb1bbb8e034f8d1150d8a2e57",
+  "native_gltf_sha": "cac5eb875f38033437e29ff6f29c11ea906632f273a082cf15af2cfca76c8cd9",
+  "license": "Original project ASSETS.md collaboration scope and CC0 prior original native surface scans. No extraction outside Still Home.",
+  "no_texture_bytes_duplicated": true
+}

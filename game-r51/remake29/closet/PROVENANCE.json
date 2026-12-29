@@ -1,0 +1,36 @@
+{
+  "scope": "Original project exact closet geometry partition (frame132, leaf10, hardware538), each vertex/normal/UV and source world transform preserved. Original three existing source textures referenced, no new external texture. Small original-project VHS date handwritten raster uses real authored neutral paper crop (not a copied book/brand). Original tape.gd authored 0.214\u00d70.130\u00d70.028m and 1988 July retained. GPU native review pending.",
+  "source_gltf_sha256": "840e6d04164a0552c14c1134418e0464d8850166dcccdab8584af458966563b4",
+  "source_paper_sha256": "35015c9a8837b3b790679eb88984ada68d2671edb2ddd528c6ced1e4e3988bd9",
+  "paper_crop": [
+    654,
+    826,
+    910,
+    1098
+  ],
+  "original_project_license": "ASSETS.md project-collaboration only; original story/date and original image source retained, no cross-project reuse.",
+  "partition_counts": [
+    132,
+    10,
+    538
+  ],
+  "relative_original_texture_paths": [
+    "../../remake10/world/textures/87c7d43833e563eba48701fbf8cda6425d4407e6b7ab3198db6a9fe96543465a.png",
+    "../../remake10/world/textures/99068c792f22da423c5a188f6e584bbe120639cd92be0b0bd607a5a5a8aa37e9.png",
+    "../../remake10/world/textures/9290c2451ba16921880d8f27f1c3dc2bb240f5e4b6584bcaacfd3dc37a23fa74.png"
+  ],
+  "files": {
+    "closet.bin": {
+      "sha256": "37df39e4add462d44d61678ac713d15b9f9d8fcbb13969aa9bcc1b97feec09c7",
+      "bytes": 25744
+    },
+    "closet.gltf": {
+      "sha256": "8cc487be4b7bdc4d6ea3a97217d24a58131f729edfdadcfd07c59f5dddbea0a2",
+      "bytes": 4127
+    },
+    "label.png": {
+      "sha256": "3850312ca2c62f761debd1ec2907013c28aa86bf7ea55bd54d7f9b534ec8ba0d",
+      "bytes": 89404
+    }
+  }
+}

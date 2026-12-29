@@ -1,3 +1,14 @@
+## R51 协作源码候选（本分支）
+
+**Windows：双击仓库根目录的 `Start-R51.cmd`。** 首次会从 Godot 官方获取固定4.5.1 Windows x64引擎（约73MiB），校验原始ZIP和两exe，自动导入本仓已包含的实际资源；首次需联网和若干分钟，之后无需安装其他编辑软件或Git LFS。默认游戏窗使用Forward+。已有正版同版本可运行 `Start-R51.cmd -EnginePath "D:\Godot"` 复用本项目内引擎副本。
+
+- 新候选入口 `game-r51/project.godot`，原作者 `game/` 保留。
+- 所有游戏自身的R51存档在 `portable-r51/userdata/r51_first_night.cfg`，日志和启动器引擎/应用数据在 `portable-r51/`，原生导入缓存在 `game-r51/.godot/`。目录可以整体移动，绝不要提交这些本地文件。
+- 详见 [启动说明](README-launch.md)、[原作者及素材许可](game-r51/RELEASE-ASSET-SCOPE.md)。独立协作版本，当前未宣称原版全部六章、最终恐怖氛围或拟真画质已经正式完成。原有说明以下保留。
+- 贡献者协作分支（不覆盖原 main）：`azhao/r51-playable`。现成R51历史验证证明为安静结局和合法R50接触档恢复后另一结局，QA历史档不包含在可玩版。
+
+---
+
 # 她还在家 · Still Home
 
 末班车刚走。堂屋里摆着奶奶的遗像，灶房里却有人问你，饿不饿。

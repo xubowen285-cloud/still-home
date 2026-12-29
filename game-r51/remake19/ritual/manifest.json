@@ -1,0 +1,242 @@
+{
+  "scope": "Still Home original project collaboration only; no standalone external redistribution; original rights preserved in ASSETS-original.md and notices.",
+  "install_root": "game-r6/remake19/ritual/",
+  "entrypoint": "game-r6/remake19/ritual/ritual.gltf",
+  "original_source_glb_sha256": "6bbc9b63965d384bf01291f0b541e273dc475de92e02ae850ecea8a4a5a34f56",
+  "original_R16_room_sha256": "840e6d04164a0552c14c1134418e0464d8850166dcccdab8584af458966563b4",
+  "native_ember_lamp_positions": {
+    "H_Incense_stick_-1": {
+      "H_pine": {
+        "center": [
+          -3.650052561569214,
+          0.9928202369068149,
+          -0.6266505521722139
+        ],
+        "top": [
+          -3.649765057373047,
+          1.1064748670909885,
+          -0.6192866604775191
+        ]
+      },
+      "H_tip": {
+        "center": [
+          -3.650000119018555,
+          1.105526112541962,
+          -0.6178250001743437
+        ],
+        "top": [
+          -3.650019831466675,
+          1.109070122465897,
+          -0.6161484962701799
+        ]
+      },
+      "H_ash": {
+        "center": [
+          -3.650000119018555,
+          1.114106095061112,
+          -0.61899499963969
+        ],
+        "top": [
+          -3.650006813812256,
+          1.1198136856410983,
+          -0.6172688368707896
+        ]
+      }
+    },
+    "H_Incense_stick_0": {
+      "H_pine": {
+        "center": [
+          -3.6500516317367557,
+          1.000226073488999,
+          -0.6500514980987646
+        ],
+        "top": [
+          -3.651461815643311,
+          1.1211260511730199,
+          -0.6514615896577016
+        ]
+      },
+      "H_tip": {
+        "center": [
+          -3.650000119018555,
+          1.1203460612152103,
+          -0.6505849999142811
+        ],
+        "top": [
+          -3.650019831466675,
+          1.1238900711391453,
+          -0.6489084952836857
+        ]
+      },
+      "H_ash": {
+        "center": [
+          -3.650000119018555,
+          1.128926090225983,
+          -0.6517550000152551
+        ],
+        "top": [
+          -3.650006813812256,
+          1.1346337272975926,
+          -0.6500288371555507
+        ]
+      }
+    },
+    "H_Incense_stick_1": {
+      "H_pine": {
+        "center": [
+          -3.650052189636231,
+          1.0076323749874119,
+          -0.6734507567062974
+        ],
+        "top": [
+          -3.649319853591919,
+          1.1360880782459262,
+          -0.6808132616430521
+        ]
+      },
+      "H_tip": {
+        "center": [
+          -3.650000119018555,
+          1.1351661028717044,
+          -0.6833449992910028
+        ],
+        "top": [
+          -3.650019831466675,
+          1.1387101127956394,
+          -0.6816684953868389
+        ]
+      },
+      "H_ash": {
+        "center": [
+          -3.650000119018555,
+          1.1437460853908543,
+          -0.6845150002092122
+        ],
+        "top": [
+          -3.650006813812256,
+          1.149453675970841,
+          -0.6827888388931751
+        ]
+      }
+    },
+    "H_Flame_2": {
+      "center": [
+        -3.650000068664551,
+        0.9053330437100366,
+        -1.4810620008111
+      ],
+      "top": [
+        -3.650000068664551,
+        0.9350330368435816,
+        -1.4756080104112625
+      ]
+    }
+  },
+  "node_names": [
+    "H_Tripod_incense_burner",
+    "H_Incense_stick_-1",
+    "H_Incense_stick_0",
+    "H_Incense_stick_1",
+    "H_Oil_lamp",
+    "H_Flame_2"
+  ],
+  "files": {
+    "textures/homestead_fine_normal.jpg": {
+      "bytes": 202764,
+      "sha256": "7dfc7920bfc1f0a305f8ee453324403eec4eca87dfa4b5dbee3b8474b9098384",
+      "original_project_source": "game/assets/homestead_fine_normal.jpg"
+    },
+    "textures/homestead_glaze_orm.jpg": {
+      "bytes": 930232,
+      "sha256": "9669c875505add18de8a04a80a1660fe010f3023ad3cf47bdf6a81223f177e48",
+      "original_project_source": "game/assets/homestead_glaze_orm.jpg"
+    },
+    "textures/homestead_scuffed_orm.jpg": {
+      "bytes": 1324426,
+      "sha256": "a2de2c204f164079e187a7414b02e22b4bc4d41df9324a6b8ce70bf75098a6f0",
+      "original_project_source": "game/assets/homestead_scuffed_orm.jpg"
+    },
+    "textures/homestead_metal_orm.jpg": {
+      "bytes": 1935914,
+      "sha256": "caa35b8772765eec0c6f65b5f6e56d3264082b2dd190619e587a8666a37e5451",
+      "original_project_source": "game/assets/homestead_metal_orm.jpg"
+    },
+    "textures/homestead_wood_table_worn_nor_gl_2k.jpg": {
+      "bytes": 3142587,
+      "sha256": "a90aaa321194fb41d6e44776c6ee88134e4be416051357a3c9e323cc447c4cf0",
+      "original_project_source": "game/assets/homestead_wood_table_worn_nor_gl_2k.jpg"
+    },
+    "textures/homestead_wood_table_worn_arm_2k.jpg": {
+      "bytes": 3298102,
+      "sha256": "7f6bf892105ec6be35bcdf4fbd8cac9f804c98457ae1cf23f4660f3b35e7c5a2",
+      "original_project_source": "game/assets/homestead_wood_table_worn_arm_2k.jpg"
+    },
+    "textures/homestead_pine.jpg": {
+      "bytes": 1338356,
+      "sha256": "fe86915a2d8c6ea7cbbdb92da1bb0fe83e315eae85f47b399a66f040559d2651",
+      "original_project_source": "game/assets/homestead_pine.jpg"
+    },
+    "textures/homestead_rusty_metal_02_nor_gl_2k.jpg": {
+      "bytes": 1307478,
+      "sha256": "a7aa9c3e4b6859c723c8e9dc5b96d7ed6eed863271358a91641c727555da75ce",
+      "original_project_source": "game/assets/homestead_rusty_metal_02_nor_gl_2k.jpg"
+    },
+    "textures/homestead_rusty_metal_02_diff_2k.jpg": {
+      "bytes": 1952454,
+      "sha256": "4c887dd400ed8a5964377c65e20654262307d6888443eae85feb80cc6e72287a",
+      "original_project_source": "game/assets/homestead_rusty_metal_02_diff_2k.jpg"
+    },
+    "textures/homestead_wax_orm.jpg": {
+      "bytes": 1359992,
+      "sha256": "75b86067b1f5e7529fd04e8d11f63610ff15a26b87e32cf4c9848ceb8a8a5b9e",
+      "original_project_source": "game/assets/homestead_wax_orm.jpg"
+    },
+    "textures/homestead_black.jpg": {
+      "bytes": 574105,
+      "sha256": "338440a745ae1e4ece56b0098b4e42fdea7433ac2b069b5bd6c4dd0f4512a9da",
+      "original_project_source": "game/assets/homestead_black.jpg"
+    },
+    "textures/homestead_copper.jpg": {
+      "bytes": 1953649,
+      "sha256": "65717daf2e3a749ddbaf5c75b76f9ff4fc851bbdf759744308c9d8249aa11267",
+      "original_project_source": "game/assets/homestead_copper.jpg"
+    },
+    "textures/homestead_jade.jpg": {
+      "bytes": 589687,
+      "sha256": "0d46ff51a9f866a25045896db2cee58c169ce56e0e9ef604c04bfe7c105610bd",
+      "original_project_source": "game/assets/homestead_jade.jpg"
+    },
+    "textures/homestead_ash.jpg": {
+      "bytes": 2284830,
+      "sha256": "92fd61495c2f0b3712aa4d1ec03ed35c5874211b6448f95e16467c3ef7653b8e",
+      "original_project_source": "game/assets/homestead_ash.jpg"
+    },
+    "ritual.bin": {
+      "bytes": 220272,
+      "sha256": "25354bb7874188e32ac60f6961e2a966f676e653b0f660c40dad0ac5201d85db",
+      "derived_native_original_buffer_views_exact": true
+    },
+    "ritual.gltf": {
+      "bytes": 19305,
+      "sha256": "67ff9eea8974f066e1989f730c58414806dec0c3a86dccab04135545012ae157",
+      "source_candidate_sha256": "847addcb35034a4034c9e05d33c500c7189d50041f89d5c2b5561f883f04f06b",
+      "changes": "only relative image and buffer URIs"
+    },
+    "ASSETS-original.md": {
+      "bytes": 1473,
+      "sha256": "cb1a12c6f8a7801c4edd66dbeb5514dfa06e5e41cfe2c690163a56121fb21d40"
+    },
+    "notices/美术来源与许可说明.txt": {
+      "bytes": 4142,
+      "sha256": "7e91f6835ba4d10e9eb677f68ab13f5ad4e5efd99a2312bfee60a565b58ebc1d"
+    },
+    "README-ritual.md": {
+      "bytes": 4532,
+      "sha256": "623a9a7388b432571f5b10921fc84dc80ebbdbe70c339813d7674ba984327759"
+    },
+    "source_proof.json": {
+      "bytes": 30665,
+      "sha256": "61c76370b5872f70f1b79e17687dd8029b3e183509b15f9d43894dfe50d6d585"
+    }
+  }
+}

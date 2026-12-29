@@ -1,0 +1,8 @@
+{
+  "previous": "remake29/font/FirstNightR29.otf",
+  "previous_code_points": 285,
+  "new_code_points": 297,
+  "source_font_sha256": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+  "output_sha256": "b50d8d24590c7e4774fcc17fb17272441a7c973d8d64f6b5c80b8cbfa61d030d",
+  "license": "OFL local Noto; exact license included"
+}

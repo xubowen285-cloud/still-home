@@ -1,0 +1,755 @@
+{
+  "source_file": "game-r6/remake6/world/courtyard.gltf",
+  "source_sha256": "d9f336d7f24889f1fb68f53c22818b9cc57a8297e0f59fd349920d29716e1bdf",
+  "selected_names": [
+    "Porch post",
+    "Porch post.001",
+    "R7 actual overlapping weathered eave tiles",
+    "R7 Eave purlin",
+    "R7 Eave purlin.001",
+    "R7 Eave purlin.002",
+    "R7 Eave purlin.003",
+    "R7 Eave rafter",
+    "R7 Eave rafter.001",
+    "R7 Eave rafter.002",
+    "R7 Eave rafter.003",
+    "R7 Eave rafter.004",
+    "R7 Eave rafter.005",
+    "R7 Eave rafter.006",
+    "R7 Eave rafter.007",
+    "R7 Eave rafter.008",
+    "R7 Eave rafter.009",
+    "R7 Eave rafter.010",
+    "R7 Eave rafter.011",
+    "R7 Eave rafter.012",
+    "R7 Eave rafter.013",
+    "R7 Eave rafter.014",
+    "R7 Eave rafter.015",
+    "R7 Eave rafter.016",
+    "R7 Eave rafter.017",
+    "R7 Eave rafter.018",
+    "R7 front cross tie beam",
+    "R7 Old rain fascia",
+    "R7 Shoulder bearing",
+    "R7 Shoulder bearing.001",
+    "R7 Timber post footing under load",
+    "R7 Timber post footing under load.001"
+  ],
+  "source_triangles": 149588,
+  "view_proof": [
+    {
+      "old_view": 0,
+      "new_view": 0,
+      "length": 1128,
+      "sha256": "57b7176eb71dd9cae9528216f2aa22cda8efb8e1c74a01add8725c36b8951ad0"
+    },
+    {
+      "old_view": 1,
+      "new_view": 1,
+      "length": 648,
+      "sha256": "253218f01d389f93b36276aeda65f1442c1f4c7614d6ff0781241ed89e83e350"
+    },
+    {
+      "old_view": 25,
+      "new_view": 2,
+      "length": 4608,
+      "sha256": "b1a478c26da246e6ef359e9411108050664edc7052e601a6e824f8c270641643"
+    },
+    {
+      "old_view": 26,
+      "new_view": 3,
+      "length": 4608,
+      "sha256": "7329cbfe9b21b517aa782acf417740aef53f7343a3a72928274d9821795c6e41"
+    },
+    {
+      "old_view": 27,
+      "new_view": 4,
+      "length": 3072,
+      "sha256": "3b7d829285996c53f56327ec9ee9ed87ed9cb985e5dcb2bc7552bdc9e054e227"
+    },
+    {
+      "old_view": 28,
+      "new_view": 5,
+      "length": 4608,
+      "sha256": "b1a478c26da246e6ef359e9411108050664edc7052e601a6e824f8c270641643"
+    },
+    {
+      "old_view": 29,
+      "new_view": 6,
+      "length": 4608,
+      "sha256": "7329cbfe9b21b517aa782acf417740aef53f7343a3a72928274d9821795c6e41"
+    },
+    {
+      "old_view": 30,
+      "new_view": 7,
+      "length": 3072,
+      "sha256": "9914509a83e75992f70f577550e0e4a95ed6aa9d63a63be3d9c5e762c77f1f89"
+    },
+    {
+      "old_view": 31,
+      "new_view": 8,
+      "length": 3107520,
+      "sha256": "e68d323bd6d2d8c0a93eadf1d9ae0b7269373427641a6d774b940285ff5d5ec6"
+    },
+    {
+      "old_view": 32,
+      "new_view": 9,
+      "length": 3107520,
+      "sha256": "b0bd61731c485122c0e3335a63af822aeb9ee26d3f7b80d40f5e25cc53c2edd1"
+    },
+    {
+      "old_view": 33,
+      "new_view": 10,
+      "length": 2071680,
+      "sha256": "f0b6ece23f7502f21330a5ca1da37ac00930b210eea50f0a6f8ef50ce837dc6b"
+    },
+    {
+      "old_view": 34,
+      "new_view": 11,
+      "length": 1752960,
+      "sha256": "1e6d794a035fb62cae2703b822ef2f96bb49c8b17bf5673fb9f27f3be86aa81f"
+    },
+    {
+      "old_view": 79,
+      "new_view": 12,
+      "length": 2592,
+      "sha256": "c96233ff9e695b6e990d850de2db3f39f3413389654f9a94874cd1571f26ab51"
+    },
+    {
+      "old_view": 80,
+      "new_view": 13,
+      "length": 2592,
+      "sha256": "cb3be4b15a8e5197a23fa4b710d0251605eea2d76d8d9f6638e1954fc6554f21"
+    },
+    {
+      "old_view": 81,
+      "new_view": 14,
+      "length": 1728,
+      "sha256": "e526951d1ad0b24fe40b249ede7e585bb833460e455596a50f4495cd1eb7a961"
+    },
+    {
+      "old_view": 82,
+      "new_view": 15,
+      "length": 648,
+      "sha256": "5d4e400bf731a72729fd8936e6e5455358e933a09a4e44f53116bda70f584c6e"
+    },
+    {
+      "old_view": 83,
+      "new_view": 16,
+      "length": 2592,
+      "sha256": "c96233ff9e695b6e990d850de2db3f39f3413389654f9a94874cd1571f26ab51"
+    },
+    {
+      "old_view": 84,
+      "new_view": 17,
+      "length": 2592,
+      "sha256": "cb3be4b15a8e5197a23fa4b710d0251605eea2d76d8d9f6638e1954fc6554f21"
+    },
+    {
+      "old_view": 85,
+      "new_view": 18,
+      "length": 1728,
+      "sha256": "ab873b999c3a73850fd7d2bf72ab966a28b675727b9ef08424d258857850cf41"
+    },
+    {
+      "old_view": 86,
+      "new_view": 19,
+      "length": 2592,
+      "sha256": "c96233ff9e695b6e990d850de2db3f39f3413389654f9a94874cd1571f26ab51"
+    },
+    {
+      "old_view": 87,
+      "new_view": 20,
+      "length": 2592,
+      "sha256": "cb3be4b15a8e5197a23fa4b710d0251605eea2d76d8d9f6638e1954fc6554f21"
+    },
+    {
+      "old_view": 88,
+      "new_view": 21,
+      "length": 1728,
+      "sha256": "96225b1b0ad7d44088e1df9ef908843df48ef91f8879d702dd24428db88fc74b"
+    },
+    {
+      "old_view": 89,
+      "new_view": 22,
+      "length": 2592,
+      "sha256": "c96233ff9e695b6e990d850de2db3f39f3413389654f9a94874cd1571f26ab51"
+    },
+    {
+      "old_view": 90,
+      "new_view": 23,
+      "length": 2592,
+      "sha256": "cb3be4b15a8e5197a23fa4b710d0251605eea2d76d8d9f6638e1954fc6554f21"
+    },
+    {
+      "old_view": 91,
+      "new_view": 24,
+      "length": 1728,
+      "sha256": "ff226a42ab029ce71c04b9c5ce142fe2324db5780c8bfe93433a499516f80af9"
+    },
+    {
+      "old_view": 92,
+      "new_view": 25,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 93,
+      "new_view": 26,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 94,
+      "new_view": 27,
+      "length": 1728,
+      "sha256": "bb90625c7a20e9ea97c189b3734a31a5eb6835549e57c59f7af74f99264f8ab2"
+    },
+    {
+      "old_view": 95,
+      "new_view": 28,
+      "length": 648,
+      "sha256": "2c214dcd7b5ce67b4a4fb1a58e77448ccee1166099401c3d3ad94e5701650066"
+    },
+    {
+      "old_view": 96,
+      "new_view": 29,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 97,
+      "new_view": 30,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 98,
+      "new_view": 31,
+      "length": 1728,
+      "sha256": "e29b8c03e0ec2ccd53dd238322bca194ef1769e2f7e3e0827a0747b955a803f3"
+    },
+    {
+      "old_view": 99,
+      "new_view": 32,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 100,
+      "new_view": 33,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 101,
+      "new_view": 34,
+      "length": 1728,
+      "sha256": "c6a40c6eed3177c1c046051b0a736a6899f6ebef1db0aed27b641fbbe4f484bd"
+    },
+    {
+      "old_view": 102,
+      "new_view": 35,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 103,
+      "new_view": 36,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 104,
+      "new_view": 37,
+      "length": 1728,
+      "sha256": "6ee8bb955c7b5bc3ac6a24d63197437c6aba636074267b8e78a3c22cd1b3defd"
+    },
+    {
+      "old_view": 105,
+      "new_view": 38,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 106,
+      "new_view": 39,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 107,
+      "new_view": 40,
+      "length": 1728,
+      "sha256": "7ab83186a1e7b952efc165f8441b616dcd746438df5063759aaabcda983cad90"
+    },
+    {
+      "old_view": 108,
+      "new_view": 41,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 109,
+      "new_view": 42,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 110,
+      "new_view": 43,
+      "length": 1728,
+      "sha256": "5e6aaac54810e31d4566394108dcf99051a4457025bb89b446f3b8a938c2b403"
+    },
+    {
+      "old_view": 111,
+      "new_view": 44,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 112,
+      "new_view": 45,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 113,
+      "new_view": 46,
+      "length": 1728,
+      "sha256": "50a88c432b43093c873567cfa469a6b4160ee45ae8387b51ae563eb1ff807225"
+    },
+    {
+      "old_view": 114,
+      "new_view": 47,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 115,
+      "new_view": 48,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 116,
+      "new_view": 49,
+      "length": 1728,
+      "sha256": "e48e2d7092a6b130ade1e8f1d896652e5873153c7356224549862d989ad23cac"
+    },
+    {
+      "old_view": 117,
+      "new_view": 50,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 118,
+      "new_view": 51,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 119,
+      "new_view": 52,
+      "length": 1728,
+      "sha256": "cb2454c49f0ce4d33db8f6ca08315c0eee63faa8f35cb86859d83995f54a6034"
+    },
+    {
+      "old_view": 120,
+      "new_view": 53,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 121,
+      "new_view": 54,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 122,
+      "new_view": 55,
+      "length": 1728,
+      "sha256": "1e01c8a2592bacf6dd6d9b385b764adbd7e345a8dd865025f3cd9aca48abcf1c"
+    },
+    {
+      "old_view": 123,
+      "new_view": 56,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 124,
+      "new_view": 57,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 125,
+      "new_view": 58,
+      "length": 1728,
+      "sha256": "603d3d20c9e533c3ea83b1b4040d9cfadba30c7f27e342cebf02b44ec813c155"
+    },
+    {
+      "old_view": 126,
+      "new_view": 59,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 127,
+      "new_view": 60,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 128,
+      "new_view": 61,
+      "length": 1728,
+      "sha256": "73ba70e6607c39ca304a2bb91ef16d1e71bb377e50a1b7ff42c7362707a1cb2f"
+    },
+    {
+      "old_view": 129,
+      "new_view": 62,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 130,
+      "new_view": 63,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 131,
+      "new_view": 64,
+      "length": 1728,
+      "sha256": "0b759400e324a70dae0a00b51953a3504aa260a21bcc4763089822ee97ea1122"
+    },
+    {
+      "old_view": 132,
+      "new_view": 65,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 133,
+      "new_view": 66,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 134,
+      "new_view": 67,
+      "length": 1728,
+      "sha256": "7041226cb4e03414ef213deb26062bc1c55ffee0030667cfa8dec32cb2bf46a1"
+    },
+    {
+      "old_view": 135,
+      "new_view": 68,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 136,
+      "new_view": 69,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 137,
+      "new_view": 70,
+      "length": 1728,
+      "sha256": "ea1af592a2cf43b21a98ad1919f9cf9bde49727115cef0db3c1bf58ceb5f3791"
+    },
+    {
+      "old_view": 138,
+      "new_view": 71,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 139,
+      "new_view": 72,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 140,
+      "new_view": 73,
+      "length": 1728,
+      "sha256": "44be5ae3e3e7d35685add26cef4cf9d7db528d8b58f55ba3eb1b78445f15021a"
+    },
+    {
+      "old_view": 141,
+      "new_view": 74,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 142,
+      "new_view": 75,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 143,
+      "new_view": 76,
+      "length": 1728,
+      "sha256": "546b1064716eb4e062bf7b7fbe0b27e6bbbdd77e38de2d058ea466b875e9f5be"
+    },
+    {
+      "old_view": 144,
+      "new_view": 77,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 145,
+      "new_view": 78,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 146,
+      "new_view": 79,
+      "length": 1728,
+      "sha256": "c7e8086155405fd282d71a6fabe118f2113beb99c152f855bd8fcaf81c5b6113"
+    },
+    {
+      "old_view": 147,
+      "new_view": 80,
+      "length": 2592,
+      "sha256": "8ec03c25d52fd9dfe1ac0c2974cdf16d67fb1326e1f8ff4687758b026d34a121"
+    },
+    {
+      "old_view": 148,
+      "new_view": 81,
+      "length": 2592,
+      "sha256": "783c04f4323e145a34047c9a2bb9f6788eb68f78af66030c86a50136012847d4"
+    },
+    {
+      "old_view": 149,
+      "new_view": 82,
+      "length": 1728,
+      "sha256": "edfa8dfb0dfa4f0a2a2d43a819c338d21f59ce30950a6d80d8938ae6270f9ec1"
+    },
+    {
+      "old_view": 159,
+      "new_view": 83,
+      "length": 2592,
+      "sha256": "2f4236c1a1e7faa7c05895defc01635e3e7422d09c1614f978264d84f80efc18"
+    },
+    {
+      "old_view": 160,
+      "new_view": 84,
+      "length": 2592,
+      "sha256": "67351cf5b24735a86281fea12299fdc855e8950247e11793a6fd618cba40d07b"
+    },
+    {
+      "old_view": 161,
+      "new_view": 85,
+      "length": 1728,
+      "sha256": "6d51bf08f556adabb266d927d719d7f2e67e746733b42f884c6d519759c4c1e7"
+    },
+    {
+      "old_view": 376,
+      "new_view": 86,
+      "length": 2592,
+      "sha256": "29790c2f714a5362b7e9abcad6bcadc46a164d8df574e574cfe83a887a55c57d"
+    },
+    {
+      "old_view": 377,
+      "new_view": 87,
+      "length": 2592,
+      "sha256": "3621671f5ba390ee0b25c20a94710e6109d4a8fe24f36475cfc1e1744eb9443c"
+    },
+    {
+      "old_view": 378,
+      "new_view": 88,
+      "length": 1728,
+      "sha256": "6deb461572c561f1dce43d95cba4fec749443c04e2a923523c8ebcfd603bbbf3"
+    },
+    {
+      "old_view": 399,
+      "new_view": 89,
+      "length": 2592,
+      "sha256": "ce96cd64527cf81814ac2a3af8f1a6c75b582f6a2a7663ea956bea0a97ec263a"
+    },
+    {
+      "old_view": 400,
+      "new_view": 90,
+      "length": 2592,
+      "sha256": "a553841b7a9fc84459f5f7b67de304a9446df28ee718dfdc32a9340848861ad8"
+    },
+    {
+      "old_view": 401,
+      "new_view": 91,
+      "length": 1728,
+      "sha256": "5a055f826c692ab713ccee36521eb04a0ac252e4cfb327e4263dc2c48fde39ff"
+    },
+    {
+      "old_view": 402,
+      "new_view": 92,
+      "length": 2592,
+      "sha256": "ce96cd64527cf81814ac2a3af8f1a6c75b582f6a2a7663ea956bea0a97ec263a"
+    },
+    {
+      "old_view": 403,
+      "new_view": 93,
+      "length": 2592,
+      "sha256": "a553841b7a9fc84459f5f7b67de304a9446df28ee718dfdc32a9340848861ad8"
+    },
+    {
+      "old_view": 404,
+      "new_view": 94,
+      "length": 1728,
+      "sha256": "1ebb92e774c0e053a76f57f0b003b3f4e78b159033b5a4fa8237cd0a37fef714"
+    },
+    {
+      "old_view": 430,
+      "new_view": 95,
+      "length": 2592,
+      "sha256": "f6b7fb0da0ab27b17f5d7e68e4feaffb6bf55d1838a2972a970c0d9be0c82c29"
+    },
+    {
+      "old_view": 431,
+      "new_view": 96,
+      "length": 2592,
+      "sha256": "a553841b7a9fc84459f5f7b67de304a9446df28ee718dfdc32a9340848861ad8"
+    },
+    {
+      "old_view": 432,
+      "new_view": 97,
+      "length": 1728,
+      "sha256": "db85e5dd4edd5a1e8143d0290cb840d1f8073b3e68cfcf09f0f002b8d18b5458"
+    },
+    {
+      "old_view": 433,
+      "new_view": 98,
+      "length": 2592,
+      "sha256": "f6b7fb0da0ab27b17f5d7e68e4feaffb6bf55d1838a2972a970c0d9be0c82c29"
+    },
+    {
+      "old_view": 434,
+      "new_view": 99,
+      "length": 2592,
+      "sha256": "a553841b7a9fc84459f5f7b67de304a9446df28ee718dfdc32a9340848861ad8"
+    },
+    {
+      "old_view": 435,
+      "new_view": 100,
+      "length": 1728,
+      "sha256": "7204f2cab880103115e1376367915656fc9871772332c1e018eb5248a912ed20"
+    }
+  ],
+  "binary_bytes": 10267776,
+  "binary_sha256": "9da14e310f17cf28f87faf7aa2d9bd2ee8feb844e1c15261217498ce98f58383",
+  "texture_images": [
+    {
+      "source_image": 0,
+      "label": "old_planks_02_nor_gl_4k",
+      "file": "game-r6/remake6/world/textures/e1683b4e4e3cdd17a369fdf2e1fc3d889b439744a5b980af98945ac3eea4884d.jpg",
+      "bytes": 8216460,
+      "sha256": "e1683b4e4e3cdd17a369fdf2e1fc3d889b439744a5b980af98945ac3eea4884d",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ],
+      "destination": "remake10/world/textures/e1683b4e4e3cdd17a369fdf2e1fc3d889b439744a5b980af98945ac3eea4884d.jpg"
+    },
+    {
+      "source_image": 1,
+      "label": "old_planks_02_diff_4k",
+      "file": "game-r6/remake6/world/textures/de4e21a05282a1c6a2ef057ededb80d93f68022776cc0e49d260cc6fce59db64.jpg",
+      "bytes": 5611525,
+      "sha256": "de4e21a05282a1c6a2ef057ededb80d93f68022776cc0e49d260cc6fce59db64",
+      "roles": [
+        "base_color_srgb"
+      ],
+      "destination": "remake10/world/textures/de4e21a05282a1c6a2ef057ededb80d93f68022776cc0e49d260cc6fce59db64.jpg"
+    },
+    {
+      "source_image": 2,
+      "label": "old_planks_02_rough_4k",
+      "file": "game-r6/remake6/world/textures/d0db942e8b4ab1302c0775a96461f4eb7af3d97a6994c2a73213ce3b7cdf7f41.png",
+      "bytes": 13985930,
+      "sha256": "d0db942e8b4ab1302c0775a96461f4eb7af3d97a6994c2a73213ce3b7cdf7f41",
+      "roles": [
+        "orm_roughness_g_metallic_b_linear"
+      ],
+      "destination": "remake10/world/textures/d0db942e8b4ab1302c0775a96461f4eb7af3d97a6994c2a73213ce3b7cdf7f41.png"
+    },
+    {
+      "source_image": 6,
+      "label": "large_grey_tiles_nor_gl_2k",
+      "file": "game-r6/remake6/world/textures/87183caf28504115fa2001be3c7bbfbc2e1da4313a49ddab23ece6cd5286c03e.jpg",
+      "bytes": 2056176,
+      "sha256": "87183caf28504115fa2001be3c7bbfbc2e1da4313a49ddab23ece6cd5286c03e",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ],
+      "destination": "remake6/world/textures/87183caf28504115fa2001be3c7bbfbc2e1da4313a49ddab23ece6cd5286c03e.jpg"
+    },
+    {
+      "source_image": 7,
+      "label": "large_grey_tiles_diff_2k",
+      "file": "game-r6/remake6/world/textures/6ee421e93ecf3d68d4788356a9eba76e0aabab620a7055ef57af34da7898850f.jpg",
+      "bytes": 1864784,
+      "sha256": "6ee421e93ecf3d68d4788356a9eba76e0aabab620a7055ef57af34da7898850f",
+      "roles": [
+        "base_color_srgb"
+      ],
+      "destination": "remake6/world/textures/6ee421e93ecf3d68d4788356a9eba76e0aabab620a7055ef57af34da7898850f.jpg"
+    },
+    {
+      "source_image": 8,
+      "label": "large_grey_tiles_rough_2k",
+      "file": "game-r6/remake6/world/textures/54a81acf8645b7f6c6d77acb8a097bea798666ac4fa3b79ecc22dbb4627012b3.png",
+      "bytes": 4217644,
+      "sha256": "54a81acf8645b7f6c6d77acb8a097bea798666ac4fa3b79ecc22dbb4627012b3",
+      "roles": [
+        "orm_roughness_g_metallic_b_linear"
+      ],
+      "destination": "remake6/world/textures/54a81acf8645b7f6c6d77acb8a097bea798666ac4fa3b79ecc22dbb4627012b3.png"
+    },
+    {
+      "source_image": 15,
+      "label": "grey_roof_tiles_02_nor_gl_4k",
+      "file": "game-r6/remake6/world/textures/e936e471a71991efe436e7e41bad18d6a0c17f91e872de2dfe86f04160dab29f.jpg",
+      "bytes": 12012895,
+      "sha256": "e936e471a71991efe436e7e41bad18d6a0c17f91e872de2dfe86f04160dab29f",
+      "roles": [
+        "normal_tangent_xyz_linear"
+      ],
+      "destination": "remake10/world/textures/e936e471a71991efe436e7e41bad18d6a0c17f91e872de2dfe86f04160dab29f.jpg"
+    },
+    {
+      "source_image": 16,
+      "label": "grey_roof_tiles_02_diff_4k",
+      "file": "game-r6/remake6/world/textures/ae1896eed09ec1d8007151f4f7dde3fb095592ce6dcc894f09f588ebcd029157.jpg",
+      "bytes": 5795946,
+      "sha256": "ae1896eed09ec1d8007151f4f7dde3fb095592ce6dcc894f09f588ebcd029157",
+      "roles": [
+        "base_color_srgb"
+      ],
+      "destination": "remake10/world/textures/ae1896eed09ec1d8007151f4f7dde3fb095592ce6dcc894f09f588ebcd029157.jpg"
+    },
+    {
+      "source_image": 17,
+      "label": "grey_roof_tiles_02_rough_4k",
+      "file": "game-r6/remake6/world/textures/d08966f9b4979dd3570a631a642f8a6f4c8f7c5f90ef1e2d82ca043b36d8ae84.png",
+      "bytes": 15980429,
+      "sha256": "d08966f9b4979dd3570a631a642f8a6f4c8f7c5f90ef1e2d82ca043b36d8ae84",
+      "roles": [
+        "orm_roughness_g_metallic_b_linear"
+      ],
+      "destination": "remake10/world/textures/d08966f9b4979dd3570a631a642f8a6f4c8f7c5f90ef1e2d82ca043b36d8ae84.png"
+    }
+  ],
+  "source_texture_total_bytes": 69741789,
+  "scope": "Static rigid native subset only; source bufferView bytes exact; world matrices explicitly retained/overridden; project-only rights unchanged.",
+  "geometry_sha256": "9da14e310f17cf28f87faf7aa2d9bd2ee8feb844e1c15261217498ce98f58383",
+  "gltf_sha256": "043937933d7b8e497b5b2fd5038ed09411cc7a9c5b18331a58db7536da5a1937",
+  "license": "original Still Home ASSETS.md project collaboration; R7 native geometry with exact CC0 textures; all copied bytes provenance."
+}

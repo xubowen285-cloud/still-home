@@ -1,0 +1,149 @@
+{
+  "scope": "Original project author allowed collaboration-specific adult hero upper body. Two original complete meshes hero_hands and Wadded jacket only; 49 exact original skin bones and raw accessor data. No other head, face, legs, wardrobe textures or external resources. Original material references exact SHA, raw textures not copied in cloud. Existing memory hero albedo reused in place. Source only, native render not yet verified.",
+  "original_source": "game/assets/hero.glb",
+  "original_sha256": "8150c0f29c8c38701500bfc9f04302009dad9924e9794b5eba33acbb30f1c535",
+  "gltf_sha256": "b07c8c0d556486fe27fde813329c566fde80e07df4b76ad16bf5a6e86b97452a",
+  "bin_sha256": "89257520bcc1119dd54dcaf5d109cc35672fdeec6ed7263c47cb310e38e71029",
+  "bufferViews": [
+    {
+      "old_buffer_view": 7,
+      "new": 0,
+      "bytes": 3136,
+      "sha256": "a81e256aa00e8d02346ac86469759e556327e2e9cd131ac10b7feb4b55c1e4b1"
+    },
+    {
+      "old_buffer_view": 8,
+      "new": 1,
+      "bytes": 176688,
+      "sha256": "cf1d8268be567bcd5e88920b88ca0a7dff35e6793d75a9e0e42cb42180c90b29"
+    },
+    {
+      "old_buffer_view": 9,
+      "new": 2,
+      "bytes": 176688,
+      "sha256": "e1dbcb5c49d320a1c2fec39ea51705dd332ab55799419b24bdc9ef8a6fb5ac3f"
+    },
+    {
+      "old_buffer_view": 10,
+      "new": 3,
+      "bytes": 117792,
+      "sha256": "52cad337c721eab8c8658725715a050eaac6677eaad8f765abbf651ec19dbebe"
+    },
+    {
+      "old_buffer_view": 11,
+      "new": 4,
+      "bytes": 235584,
+      "sha256": "648c4c20e30214ca614fcc4883baba2fa8da1a5b216b1ccf9d891773630f4542"
+    },
+    {
+      "old_buffer_view": 12,
+      "new": 5,
+      "bytes": 58896,
+      "sha256": "6c05e646fd38a6b1f8ab21dedce2ee8bcb5075e529334315d0c94e914d06ce5a"
+    },
+    {
+      "old_buffer_view": 13,
+      "new": 6,
+      "bytes": 235584,
+      "sha256": "22c2eed4093444e85676a0dbc1996be992f92560ba93d29ce6555b6e8909842a"
+    },
+    {
+      "old_buffer_view": 14,
+      "new": 7,
+      "bytes": 164928,
+      "sha256": "4f1a932325bb021ccf1b2deb6a230f6249749f272683783d8d9dfc8267867453"
+    },
+    {
+      "old_buffer_view": 48,
+      "new": 8,
+      "bytes": 22140,
+      "sha256": "2d6f8f53a1ceb3cb34ba41097c1c4df766f86cc9d55ccdc28ef3b905d3e0ddce"
+    },
+    {
+      "old_buffer_view": 49,
+      "new": 9,
+      "bytes": 22140,
+      "sha256": "d5c79e5e07abea22007b89c946d62318f3952f1fc61bf0568ef0c572ed80f14d"
+    },
+    {
+      "old_buffer_view": 50,
+      "new": 10,
+      "bytes": 14760,
+      "sha256": "596027412b9cfab886cef46b962fd95321c3f1854d87fab86ef9ad98b28a1a0a"
+    },
+    {
+      "old_buffer_view": 51,
+      "new": 11,
+      "bytes": 29520,
+      "sha256": "9f5c9c9d31d384ea79e72a710e2faaab2537e201ceff34cd658a96b2bc8b746a"
+    },
+    {
+      "old_buffer_view": 52,
+      "new": 12,
+      "bytes": 7380,
+      "sha256": "e183a865bf75b9bc03ac38b6c1924a16a4ceb85e06841684e886e79f80f07159"
+    },
+    {
+      "old_buffer_view": 53,
+      "new": 13,
+      "bytes": 29520,
+      "sha256": "aa02bc3a15450cfdaccd90500d07dd198d40d59194376baae3fef12c79c3c09b"
+    },
+    {
+      "old_buffer_view": 54,
+      "new": 14,
+      "bytes": 18912,
+      "sha256": "354a7e4a653071541d349cb5814ad28af907902c390c1a0ada17a99df16ec069"
+    }
+  ],
+  "original_meshes": [
+    {
+      "name": "hero_hands",
+      "triangles": 27488,
+      "vertices": 14724
+    },
+    {
+      "name": "Wadded jacket",
+      "triangles": 3152,
+      "vertices": 1845
+    }
+  ],
+  "files": [
+    {
+      "source": "game/assets/hero_hero_detail_normal.png",
+      "destination": "game-r6/remake47/hero_arm_assets/textures/hero_hero_detail_normal.png",
+      "bytes": 1824307,
+      "sha256": "e2be7f6bb4d8b20fce24a73073eb120da05e27fd8d97189eea19e7fc2645f407"
+    },
+    {
+      "source": "game/assets/hero_hero_detail.png",
+      "destination": "game-r6/remake30/memory_assets/hero_hero_detail.png",
+      "bytes": 2133684,
+      "sha256": "3a22be1a56f28a14e6ec4362f64aac912333593db0943ba7e5c3d0e7dd1a33ef"
+    },
+    {
+      "source": "game/assets/hero_hero_detail_orm.png",
+      "destination": "game-r6/remake47/hero_arm_assets/textures/hero_hero_detail_orm.png",
+      "bytes": 1073662,
+      "sha256": "8c5018881d7f8211fc115432302081eb557ffca693549c4a8f09fb9505ae20bb"
+    },
+    {
+      "source": "game/assets/hero_wadded_canvas_normal.png",
+      "destination": "game-r6/remake47/hero_arm_assets/textures/hero_wadded_canvas_normal.png",
+      "bytes": 7934276,
+      "sha256": "f2e08ef869362399cc1d1f8030e8be9e22fab7c6ad30d78672ae4a1af629450e"
+    },
+    {
+      "source": "game/assets/hero_wadded_canvas.png",
+      "destination": "game-r6/remake47/hero_arm_assets/textures/hero_wadded_canvas.png",
+      "bytes": 4952168,
+      "sha256": "b419e0851ec007a3d4345a2a9ca85682a71d1f634558fa0ac50aa00a0be5e683"
+    },
+    {
+      "source": "game/assets/hero_wadded_canvas_orm.png",
+      "destination": "game-r6/remake47/hero_arm_assets/textures/hero_wadded_canvas_orm.png",
+      "bytes": 3901663,
+      "sha256": "5dc345ce165e75f502f0434b4230de112dbc09eedb0b42b0223a2293a6d91170"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "source": "Noto Sans CJK SC Regular, original verified TTC face2",
+  "source_sha256": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+  "previous_codepoints": 363,
+  "new_codepoints": 365,
+  "added": [
+    "伸",
+    "轻"
+  ],
+  "output_sha256": "ad35c2335f73dfe33de990b912eda8b89e80bfa6114528c48c7166640df17635",
+  "bytes": 167972,
+  "missing": 0
+}

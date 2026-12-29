@@ -1,0 +1,1121 @@
+{
+  "scope": "Original Still Home project-only ritual module independent R16 room, no copied external IP or new music. Native source arrays exact, no renderer/engine, static placement and photo sightline proof.",
+  "rights": "ASSETS.md project-origin model/textures/audio reserved; authorized only this Still Home collaboration; preserve original notices; no standalone redistribution outside project or commercial release without rights holder. Original source homestead.glb and source asset URI closure.",
+  "source_glb_SHA": "6bbc9b63965d384bf01291f0b541e273dc475de92e02ae850ecea8a4a5a34f56",
+  "source_room_SHA": "840e6d04164a0552c14c1134418e0464d8850166dcccdab8584af458966563b4",
+  "candidate_SHA": "847addcb35034a4034c9e05d33c500c7189d50041f89d5c2b5561f883f04f06b",
+  "candidate_bin_SHA": "25354bb7874188e32ac60f6961e2a966f676e653b0f660c40dad0ac5201d85db",
+  "candidate_bin_bytes": 220272,
+  "native_node_count": 6,
+  "native_total_triangles": 4592,
+  "native_original_buffer_views_exact": [
+    {
+      "old_view": 2942,
+      "new_view": 0,
+      "length": 3000,
+      "sha256": "469b2c3c6c81128b5ee2210bdf4e4a394e4b36a6e8b581af7a0f884ce3e70434"
+    },
+    {
+      "old_view": 2943,
+      "new_view": 1,
+      "length": 3000,
+      "sha256": "4125cf0ce4d6980b313ba9d2e6fbc44660c5d2a9f1936ace85e148200f62c363"
+    },
+    {
+      "old_view": 2944,
+      "new_view": 2,
+      "length": 2000,
+      "sha256": "d446bb6ebe55dba55b1bc024221571dd8eb166782831caf743e041ae02d36c7b"
+    },
+    {
+      "old_view": 2945,
+      "new_view": 3,
+      "length": 4000,
+      "sha256": "e75eafc944f5ab86cb1d87547ab49b6a93aba2aa8a02eb172164dd5b312eef2b"
+    },
+    {
+      "old_view": 2946,
+      "new_view": 4,
+      "length": 2280,
+      "sha256": "fb3ff0b2465d838f4e6a714145520ebd4706a06bd9dc1ff79dac4213b60270d7"
+    },
+    {
+      "old_view": 2947,
+      "new_view": 5,
+      "length": 1476,
+      "sha256": "2b565c1e14af27b84a2d5c2c42805400eacf68dc7e205cc3ef1ad4e8fd550106"
+    },
+    {
+      "old_view": 2948,
+      "new_view": 6,
+      "length": 1476,
+      "sha256": "1f4279f58e8bd7c398d66ba48e560453b6a40d0fd90f871a9b632cbd2df5d12f"
+    },
+    {
+      "old_view": 2949,
+      "new_view": 7,
+      "length": 984,
+      "sha256": "b16060befdbba9b8f1148a18c60c3fde081de08e413c62cc58b6f2a7f91c68ce"
+    },
+    {
+      "old_view": 2950,
+      "new_view": 8,
+      "length": 1968,
+      "sha256": "7377351651c066e25561bb7e36ccff02f69cbd6cec483fd12149857ff8090f2a"
+    },
+    {
+      "old_view": 2951,
+      "new_view": 9,
+      "length": 840,
+      "sha256": "9caa89d2a0763d49c5ed1cb1d7950205c5f703b3aad853ede5a7e2a58197597c"
+    },
+    {
+      "old_view": 2952,
+      "new_view": 10,
+      "length": 408,
+      "sha256": "d7936cd31bde5612590ef1f31ca06b34d0a62745451d12eb71cf347b8d20a495"
+    },
+    {
+      "old_view": 2953,
+      "new_view": 11,
+      "length": 408,
+      "sha256": "c7e96ba9b8d49ce2a98c8240c81b127fb2b6e0bbafa9316a2bc3f341824cf876"
+    },
+    {
+      "old_view": 2954,
+      "new_view": 12,
+      "length": 272,
+      "sha256": "6fa27f488d7f9bc35c9110ccb9d235dcaebcef0f9c4aa41019920d23e0be8446"
+    },
+    {
+      "old_view": 2955,
+      "new_view": 13,
+      "length": 544,
+      "sha256": "419187acf4244bd6bc963545e098018e6d817d74c5388282b158225199094553"
+    },
+    {
+      "old_view": 2956,
+      "new_view": 14,
+      "length": 168,
+      "sha256": "639ac5c41c32c03e4ce3d9cc19433cc36aa38329148b656b566ff68019ce7404"
+    },
+    {
+      "old_view": 2967,
+      "new_view": 15,
+      "length": 1392,
+      "sha256": "4ff31fd3e7d5bbd88e51e30c4a9c281dbb8961dcb398190611a9f3dfa6a97d2c"
+    },
+    {
+      "old_view": 2968,
+      "new_view": 16,
+      "length": 1392,
+      "sha256": "a3c964c245cdf4d9d73e084073a2d151b0013e01e33785f9f3ebdd99e39b0f50"
+    },
+    {
+      "old_view": 2969,
+      "new_view": 17,
+      "length": 928,
+      "sha256": "59b82f74af995c7e7cbf2e368b01cfb25ae061028aa646b803ffc84ef5516cf0"
+    },
+    {
+      "old_view": 2970,
+      "new_view": 18,
+      "length": 1856,
+      "sha256": "582a7622b1cc2fd3684b0098410c8ba9cf3cd7e1634f16416d71690ac137c670"
+    },
+    {
+      "old_view": 2971,
+      "new_view": 19,
+      "length": 840,
+      "sha256": "3fa4738171abbc9055bfe5cf1a06aaaea9a1e0b86cba8c118f769aa9ee4f49d6"
+    },
+    {
+      "old_view": 2972,
+      "new_view": 20,
+      "length": 6576,
+      "sha256": "807b74234a77f7d4fb86db6ee6051844193dffa54592566843db2d50aa56e4b5"
+    },
+    {
+      "old_view": 2973,
+      "new_view": 21,
+      "length": 6576,
+      "sha256": "05f9bd94eb8ee3e021110de6bbc9648e896d75064aeae36508f6bcfa8ceb7055"
+    },
+    {
+      "old_view": 2974,
+      "new_view": 22,
+      "length": 4384,
+      "sha256": "d83b2afbd1c66d87cde934b3494bb0bfed0acdf914c4d411f7ce692df2db637f"
+    },
+    {
+      "old_view": 2975,
+      "new_view": 23,
+      "length": 8768,
+      "sha256": "de94bc8fa6c759fb32c9a2a3b9a2997d30467968688f90dd2cac18ff9d9d676d"
+    },
+    {
+      "old_view": 2976,
+      "new_view": 24,
+      "length": 4776,
+      "sha256": "3095dd10e54d93c8154c4fa4d16e32bea6ef7c2ee958b4777d236121711fcca0"
+    },
+    {
+      "old_view": 2977,
+      "new_view": 25,
+      "length": 1476,
+      "sha256": "932b1ab0bbd81324e4a68a727facb797c6fd84ec02a65412ba57a5846c36b11f"
+    },
+    {
+      "old_view": 2978,
+      "new_view": 26,
+      "length": 1476,
+      "sha256": "0188ec574219b2b18ee312a4d80ea6e21a8e26b0bd0c526520b210cdb0ca2460"
+    },
+    {
+      "old_view": 2979,
+      "new_view": 27,
+      "length": 984,
+      "sha256": "6310a22d8dbbdec0a6125620fe8bbaa96d34fb63c8cd76c086141c64dc5a1309"
+    },
+    {
+      "old_view": 2980,
+      "new_view": 28,
+      "length": 1968,
+      "sha256": "dabfe633da5d89ee97761a0658608bc0d6e19767325a82a9a3a38c29a401a652"
+    },
+    {
+      "old_view": 2981,
+      "new_view": 29,
+      "length": 840,
+      "sha256": "5a666ad56cc66164034e6850e99a4bd80577539e1b8d972374ace32cec1f5ec7"
+    },
+    {
+      "old_view": 2982,
+      "new_view": 30,
+      "length": 29208,
+      "sha256": "f6a1a7ed206cb34ce5db2ab3ab926790a65ac7f5770b57b5c91da07ba0a4eb82"
+    },
+    {
+      "old_view": 2983,
+      "new_view": 31,
+      "length": 29208,
+      "sha256": "08610e3d85ff415cd3cb24109873deec9a5366616111c291b9fb160840afc26b"
+    },
+    {
+      "old_view": 2984,
+      "new_view": 32,
+      "length": 19472,
+      "sha256": "ab36efbaac4b7c9fb16280f5b0b7c62397db15c1374dd4237197003c3b50ce95"
+    },
+    {
+      "old_view": 2985,
+      "new_view": 33,
+      "length": 38944,
+      "sha256": "17590efea53da5d6d431f7bddf0679fc267ac61ff02eed31a0512677afc75ed3"
+    },
+    {
+      "old_view": 2986,
+      "new_view": 34,
+      "length": 16368,
+      "sha256": "b606fe1b0f0983ea0192a78677ee833208cff3ea3399f3abf9bf72dd05c94a5f"
+    },
+    {
+      "old_view": 2987,
+      "new_view": 35,
+      "length": 504,
+      "sha256": "79fbbc1c3d4f1585332a491a35970ba7b2004ad06fcdcf404563d2c46b670fe8"
+    },
+    {
+      "old_view": 2988,
+      "new_view": 36,
+      "length": 504,
+      "sha256": "bbfd0fca29a1563fe4949329dcaa3f5c44d45f4ee3942663ec951aececfd881f"
+    },
+    {
+      "old_view": 2989,
+      "new_view": 37,
+      "length": 336,
+      "sha256": "f82e888aa32574fcc60b8861befed494d6139d061c8d497bd23d0e371c98d6f7"
+    },
+    {
+      "old_view": 2990,
+      "new_view": 38,
+      "length": 672,
+      "sha256": "24e621ae71c1ce7c2cd16ac934c1c1aec2f853500099b4db7c414840b04533aa"
+    },
+    {
+      "old_view": 2991,
+      "new_view": 39,
+      "length": 144,
+      "sha256": "cd5096b049db74de473d16b5b48c728cf7c7526851847593c90eed2d1c26c538"
+    },
+    {
+      "old_view": 2992,
+      "new_view": 40,
+      "length": 528,
+      "sha256": "72aaad69da9dd841f2791ad217f32e74ddea7e099d3e1988749e9e07177245f2"
+    },
+    {
+      "old_view": 2993,
+      "new_view": 41,
+      "length": 528,
+      "sha256": "40467383f99a6c05cf359a6d6c0fcaa41d06bdf5c2659f1091e0a7e0ce89fd56"
+    },
+    {
+      "old_view": 2994,
+      "new_view": 42,
+      "length": 352,
+      "sha256": "d92302d46c53237161e6c16c1e1c0940bcd336c7fed91b373c63c399626d9234"
+    },
+    {
+      "old_view": 2995,
+      "new_view": 43,
+      "length": 704,
+      "sha256": "65a35a92fd416704fa309d106fa5e7bb490c141bbb6e3b7b765bff63844d9771"
+    },
+    {
+      "old_view": 2996,
+      "new_view": 44,
+      "length": 168,
+      "sha256": "0d087c7dbd5522c7da7b45f3e06b6efeb876dd6d99a54c674695ced6049224e4"
+    },
+    {
+      "old_view": 2997,
+      "new_view": 45,
+      "length": 564,
+      "sha256": "82124ee54697dfd41a4f7bc95d7e53a0a6fc1166871dcab938770d5c729f4b60"
+    },
+    {
+      "old_view": 2998,
+      "new_view": 46,
+      "length": 564,
+      "sha256": "f497fd7c6f9fddf6430d25043e596342a8e2480ab2f64bb48b5ffc96a25a6a4d"
+    },
+    {
+      "old_view": 2999,
+      "new_view": 47,
+      "length": 376,
+      "sha256": "6024c345bf5420f24689c12cef0008ab507bfd7f4daff96347b533d03851ac1b"
+    },
+    {
+      "old_view": 3000,
+      "new_view": 48,
+      "length": 752,
+      "sha256": "defaac71ad422b1db22cfc341adf222bd7bc6fb9677274bea7f8f88ab5f3c82b"
+    },
+    {
+      "old_view": 3001,
+      "new_view": 49,
+      "length": 168,
+      "sha256": "e9134ed1588f9ad512abbb6c452f610577ec0539463035071123790efce00642"
+    },
+    {
+      "old_view": 3002,
+      "new_view": 50,
+      "length": 396,
+      "sha256": "2a7ea7616ffa1d0102347efc6d9b568d35c484738e0fbc471bd70e6f8055bae3"
+    },
+    {
+      "old_view": 3003,
+      "new_view": 51,
+      "length": 396,
+      "sha256": "9b00d8d23309c95d644a94669b9d8e129e38bd67af5268643799f893f9d25599"
+    },
+    {
+      "old_view": 3004,
+      "new_view": 52,
+      "length": 264,
+      "sha256": "5aa3a6cfa14c3d4975c3243acd03e865c6fc94a1857c0a1c768630fe8d8a7473"
+    },
+    {
+      "old_view": 3005,
+      "new_view": 53,
+      "length": 528,
+      "sha256": "5f5019722cd2b69528baa8783051d49483b486f638d28b418e0cc47b80f069cb"
+    },
+    {
+      "old_view": 3006,
+      "new_view": 54,
+      "length": 144,
+      "sha256": "5dbaa0bbbdfeff0eacc6b171527666d770d237cf4ccedce686a16a4924f1b7f4"
+    },
+    {
+      "old_view": 3007,
+      "new_view": 55,
+      "length": 504,
+      "sha256": "a07bc9fe8162d51f22817051672b53e620300dd78ef96e646e0f8091c3bd5040"
+    },
+    {
+      "old_view": 3008,
+      "new_view": 56,
+      "length": 504,
+      "sha256": "2811d45b16416f63cd16aa2e2afe5b86b8f57476597cbe43a2a124dcb6bd4a09"
+    },
+    {
+      "old_view": 3009,
+      "new_view": 57,
+      "length": 336,
+      "sha256": "dd810e2c7c648a2dc64b71cd72de0dc38b3b93579596541aba9becc45236e845"
+    },
+    {
+      "old_view": 3010,
+      "new_view": 58,
+      "length": 672,
+      "sha256": "593bf638aef619b1b09af28778212450568d81a3f89194acdb5823500ce39536"
+    },
+    {
+      "old_view": 3011,
+      "new_view": 59,
+      "length": 168,
+      "sha256": "142ee22c773dd7c907a6d99ecd156b8aba307f093e43976689713a02b34fbbeb"
+    },
+    {
+      "old_view": 3012,
+      "new_view": 60,
+      "length": 564,
+      "sha256": "f2881f552f50c2d0a6ec77f9c09ae2bcf39ceb7ad52a5586300d57695ec900c0"
+    },
+    {
+      "old_view": 3013,
+      "new_view": 61,
+      "length": 564,
+      "sha256": "df0bea3636b448ca672e0ebfb5f0aaca8f38898535625d8eabf5974229408910"
+    },
+    {
+      "old_view": 3014,
+      "new_view": 62,
+      "length": 376,
+      "sha256": "be7b46952c386aa01d91653d666648136734647a7a70738ac6bab4682fc1ca6e"
+    },
+    {
+      "old_view": 3015,
+      "new_view": 63,
+      "length": 752,
+      "sha256": "d8648cde7b3db63cefbf6c56aa4b9d716ce0c5698b3ba37cce7cfe465af4fcd4"
+    },
+    {
+      "old_view": 3016,
+      "new_view": 64,
+      "length": 168,
+      "sha256": "49cd72221e9aafe83abb5a1313348c161313ef820ae4593585fe69d2652c487d"
+    },
+    {
+      "old_view": 3017,
+      "new_view": 65,
+      "length": 516,
+      "sha256": "4973e1aae20b510ad6dd231806051db30d60352e4b5457a564f84b8e45820f88"
+    },
+    {
+      "old_view": 3018,
+      "new_view": 66,
+      "length": 516,
+      "sha256": "9a413cc4d326316edb375c8f704495be2c6b80b208bdd30a48902ba293c9b761"
+    },
+    {
+      "old_view": 3019,
+      "new_view": 67,
+      "length": 344,
+      "sha256": "43394d5bc80e8403aaf23e6ee3a9710326a658130a8ad09b980166d5fa1dd108"
+    },
+    {
+      "old_view": 3020,
+      "new_view": 68,
+      "length": 688,
+      "sha256": "015619a8097dc6952a512e81a19b52bdc7d29707d651f1333346aa04427a46af"
+    },
+    {
+      "old_view": 3021,
+      "new_view": 69,
+      "length": 144,
+      "sha256": "d11a2da3d5d3cc6c8a6f05ef8d780209621c1afb1f27e23b67a42f4b0aecdf9a"
+    },
+    {
+      "old_view": 3022,
+      "new_view": 70,
+      "length": 528,
+      "sha256": "2bd6f915ded7ea3831e6bc591615107d91e0b72d917c4fbb9ff4bcf96a02a21b"
+    },
+    {
+      "old_view": 3023,
+      "new_view": 71,
+      "length": 528,
+      "sha256": "d97debe63a00a46c53b8767465d13ab547cf8983d4cf653acb1bf68e51f944b7"
+    },
+    {
+      "old_view": 3024,
+      "new_view": 72,
+      "length": 352,
+      "sha256": "57d48f3c230e0836e9a9147987b1dcae2ed377aedc61dd6952bf1944e73ab665"
+    },
+    {
+      "old_view": 3025,
+      "new_view": 73,
+      "length": 704,
+      "sha256": "512bf53d9132b867b619cd2bb729e711e0de4aa9f9f164a544dc7b1dc987faed"
+    },
+    {
+      "old_view": 3026,
+      "new_view": 74,
+      "length": 168,
+      "sha256": "ba15a8e34fea7558217f56b801f933aa419260a936485f74dd16e0c7b26fdfe0"
+    },
+    {
+      "old_view": 3027,
+      "new_view": 75,
+      "length": 540,
+      "sha256": "a2fb781842ad4f9f6c9f1d94cefea3fefa850f43cdcad09daa38c9c8851623ec"
+    },
+    {
+      "old_view": 3028,
+      "new_view": 76,
+      "length": 540,
+      "sha256": "bbf4718531d316ebb490a6534d098673faa2fb236e7cdebf9869e6e805f9d613"
+    },
+    {
+      "old_view": 3029,
+      "new_view": 77,
+      "length": 360,
+      "sha256": "1a1aa7abb6a1c168ababd4382445f56ecf08579a00ab5c084d93372603f14ba0"
+    },
+    {
+      "old_view": 3030,
+      "new_view": 78,
+      "length": 720,
+      "sha256": "305689c8d87613655824503131e492eec514d13f31a61ad3fd98ca625322bc52"
+    },
+    {
+      "old_view": 3031,
+      "new_view": 79,
+      "length": 168,
+      "sha256": "69a2467fa6c16a5932b6435cb5d274c1bb0dd03425a00b761b6d0d811ef26df2"
+    }
+  ],
+  "source_texture_closure": [
+    {
+      "source_name": "fine_normal",
+      "source_file": "homestead_fine_normal.jpg",
+      "bytes": 202764,
+      "sha256": "7dfc7920bfc1f0a305f8ee453324403eec4eca87dfa4b5dbee3b8474b9098384",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_fine_normal.jpg"
+    },
+    {
+      "source_name": "glaze_orm",
+      "source_file": "homestead_glaze_orm.jpg",
+      "bytes": 930232,
+      "sha256": "9669c875505add18de8a04a80a1660fe010f3023ad3cf47bdf6a81223f177e48",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_glaze_orm.jpg"
+    },
+    {
+      "source_name": "scuffed_orm",
+      "source_file": "homestead_scuffed_orm.jpg",
+      "bytes": 1324426,
+      "sha256": "a2de2c204f164079e187a7414b02e22b4bc4d41df9324a6b8ce70bf75098a6f0",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_scuffed_orm.jpg"
+    },
+    {
+      "source_name": "metal_orm",
+      "source_file": "homestead_metal_orm.jpg",
+      "bytes": 1935914,
+      "sha256": "caa35b8772765eec0c6f65b5f6e56d3264082b2dd190619e587a8666a37e5451",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_metal_orm.jpg"
+    },
+    {
+      "source_name": "wood_table_worn_nor_gl_2k",
+      "source_file": "homestead_wood_table_worn_nor_gl_2k.jpg",
+      "bytes": 3142587,
+      "sha256": "a90aaa321194fb41d6e44776c6ee88134e4be416051357a3c9e323cc447c4cf0",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_wood_table_worn_nor_gl_2k.jpg"
+    },
+    {
+      "source_name": "wood_table_worn_arm_2k",
+      "source_file": "homestead_wood_table_worn_arm_2k.jpg",
+      "bytes": 3298102,
+      "sha256": "7f6bf892105ec6be35bcdf4fbd8cac9f804c98457ae1cf23f4660f3b35e7c5a2",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_wood_table_worn_arm_2k.jpg"
+    },
+    {
+      "source_name": "pine",
+      "source_file": "homestead_pine.jpg",
+      "bytes": 1338356,
+      "sha256": "fe86915a2d8c6ea7cbbdb92da1bb0fe83e315eae85f47b399a66f040559d2651",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_pine.jpg"
+    },
+    {
+      "source_name": "rusty_metal_02_nor_gl_2k",
+      "source_file": "homestead_rusty_metal_02_nor_gl_2k.jpg",
+      "bytes": 1307478,
+      "sha256": "a7aa9c3e4b6859c723c8e9dc5b96d7ed6eed863271358a91641c727555da75ce",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_rusty_metal_02_nor_gl_2k.jpg"
+    },
+    {
+      "source_name": "rusty_metal_02_diff_2k",
+      "source_file": "homestead_rusty_metal_02_diff_2k.jpg",
+      "bytes": 1952454,
+      "sha256": "4c887dd400ed8a5964377c65e20654262307d6888443eae85feb80cc6e72287a",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_rusty_metal_02_diff_2k.jpg"
+    },
+    {
+      "source_name": "wax_orm",
+      "source_file": "homestead_wax_orm.jpg",
+      "bytes": 1359992,
+      "sha256": "75b86067b1f5e7529fd04e8d11f63610ff15a26b87e32cf4c9848ceb8a8a5b9e",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_wax_orm.jpg"
+    },
+    {
+      "source_name": "black",
+      "source_file": "homestead_black.jpg",
+      "bytes": 574105,
+      "sha256": "338440a745ae1e4ece56b0098b4e42fdea7433ac2b069b5bd6c4dd0f4512a9da",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_black.jpg"
+    },
+    {
+      "source_name": "copper",
+      "source_file": "homestead_copper.jpg",
+      "bytes": 1953649,
+      "sha256": "65717daf2e3a749ddbaf5c75b76f9ff4fc851bbdf759744308c9d8249aa11267",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_copper.jpg"
+    },
+    {
+      "source_name": "jade",
+      "source_file": "homestead_jade.jpg",
+      "bytes": 589687,
+      "sha256": "0d46ff51a9f866a25045896db2cee58c169ce56e0e9ef604c04bfe7c105610bd",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_jade.jpg"
+    },
+    {
+      "source_name": "ash",
+      "source_file": "homestead_ash.jpg",
+      "bytes": 2284830,
+      "sha256": "92fd61495c2f0b3712aa4d1ec03ed35c5874211b6448f95e16467c3ef7653b8e",
+      "already_in_R16": false,
+      "candidate_uri": "../../../still-home-remake/game/assets/homestead_ash.jpg"
+    }
+  ],
+  "texture_total_bytes": 22194576,
+  "extra_texture_bytes_if_copied": 22194576,
+  "source_retained_audio_metadata": [
+    {
+      "filename": "incense_01.wav",
+      "source_relative": "game/mix/generated/incense_01.wav",
+      "channels": 1,
+      "sample_rate": 48000,
+      "duration_s": 0.8155416666666667,
+      "sha256": "51a3e353e08b15c01214fe2265f8e27816a1fe2a77c2f91c286a24707d3e9efb"
+    },
+    {
+      "filename": "incense_02.wav",
+      "source_relative": "game/mix/generated/incense_02.wav",
+      "channels": 1,
+      "sample_rate": 48000,
+      "duration_s": 0.7731666666666667,
+      "sha256": "f46119567a11a2a994ff545e5a1de3d5dfc33a6701c320059449dbd2e0b7e023"
+    },
+    {
+      "filename": "incense_03.wav",
+      "source_relative": "game/mix/generated/incense_03.wav",
+      "channels": 1,
+      "sample_rate": 48000,
+      "duration_s": 0.9479583333333333,
+      "sha256": "f5c5217deeea9d192cf5b3e00007380254059cf3925ab7330aa00ba62429de38"
+    },
+    {
+      "filename": "incense_04.wav",
+      "source_relative": "game/mix/generated/incense_04.wav",
+      "channels": 1,
+      "sample_rate": 48000,
+      "duration_s": 0.811625,
+      "sha256": "308d2c8a4f8660ad559c5808c91d346dc12c928d803058bb46e9a7394729d453"
+    },
+    {
+      "filename": "incense_05.wav",
+      "source_relative": "game/mix/generated/incense_05.wav",
+      "channels": 1,
+      "sample_rate": 48000,
+      "duration_s": 1.0030625,
+      "sha256": "00323024b6102ecc7b8eab7c27086f24f3255b4b9aa0959dd10dfb0242c1ec3c"
+    }
+  ],
+  "real_console_flat_support_y_m": 0.758633098826218,
+  "real_console_bbox_max_y_m": 0.7928910011138915,
+  "support_reports": {
+    "H_Tripod_incense_burner": {
+      "pass": true,
+      "contact_samples": 15,
+      "unsupported_contacts": 0,
+      "wrong_height_contacts": 0,
+      "cardinal_margin_m": 0.008,
+      "unsupported_margin_samples": 0,
+      "wrong_height_margin_samples": 0,
+      "surface_height_range_m": [
+        0.7586330954107198,
+        0.758633102353466
+      ],
+      "bottom_offset_m": 0.0,
+      "allowed_bottom_offset_m": 0.0
+    },
+    "H_Oil_lamp": {
+      "pass": true,
+      "contact_samples": 24,
+      "unsupported_contacts": 0,
+      "wrong_height_contacts": 0,
+      "cardinal_margin_m": 0.008,
+      "unsupported_margin_samples": 0,
+      "wrong_height_margin_samples": 0,
+      "surface_height_range_m": [
+        0.7586330525800817,
+        0.7586330571559706
+      ],
+      "bottom_offset_m": -4.3958191864312823e-08,
+      "allowed_bottom_offset_m": 0.0
+    }
+  },
+  "records": {
+    "H_Tripod_incense_burner": {
+      "source_index": 172,
+      "source_triangles": 3664,
+      "world_bounds_m": [
+        [
+          -3.755299925613403,
+          0.758633098826218,
+          -0.7854059800505638
+        ],
+        [
+          -3.5446999404907227,
+          0.8976552321765903,
+          -0.5145940199494362
+        ]
+      ],
+      "actual_G4_screen_uv_bounds": [
+        [
+          0.2670873827780704,
+          0.6685925805148765
+        ],
+        [
+          0.3800526381577107,
+          0.8330079164013797
+        ]
+      ],
+      "world_transform_matrix": [
+        0.0,
+        0.0,
+        -0.78,
+        0.0,
+        0.0,
+        0.78,
+        0.0,
+        0.0,
+        0.78,
+        0.0,
+        0.0,
+        0.0,
+        -3.650000119018555,
+        0.7623261144016269,
+        -0.65,
+        1.0
+      ]
+    },
+    "H_Incense_stick_-1": {
+      "source_index": 173,
+      "source_triangles": 80,
+      "world_bounds_m": [
+        [
+          -3.6523243282318116,
+          0.8791656067226413,
+          -0.6380066591873765
+        ],
+        [
+          -3.6476759098052978,
+          1.1198136856410983,
+          -0.6149784968048334
+        ]
+      ],
+      "actual_G4_screen_uv_bounds": [
+        [
+          0.2887661633943153,
+          0.5676219497727256
+        ],
+        [
+          0.3176542498632268,
+          0.7242853403982242
+        ]
+      ],
+      "world_transform_matrix": [
+        0.0,
+        0.0,
+        -0.78,
+        0.0,
+        0.0,
+        0.78,
+        0.0,
+        0.0,
+        0.78,
+        0.0,
+        0.0,
+        0.0,
+        -3.650000119018555,
+        0.8793260958049778,
+        -0.6359600006043912,
+        1.0
+      ]
+    },
+    "H_Incense_stick_0": {
+      "source_index": 174,
+      "source_triangles": 80,
+      "world_bounds_m": [
+        [
+          -3.6523243282318116,
+          0.8793260958049778,
+          -0.6546511628851295
+        ],
+        [
+          -3.6476759098052978,
+          1.1346337272975926,
+          -0.6477384952735156
+        ]
+      ],
+      "actual_G4_screen_uv_bounds": [
+        [
+          0.3026757609582924,
+          0.556794535290544
+        ],
+        [
+          0.32354492705460275,
+          0.7241377671082959
+        ]
+      ],
+      "world_transform_matrix": [
+        0.0,
+        0.0,
+        -0.78,
+        0.0,
+        0.0,
+        0.78,
+        0.0,
+        0.0,
+        0.78,
+        0.0,
+        0.0,
+        0.0,
+        -3.650000119018555,
+        0.8793260958049778,
+        -0.65,
+        1.0
+      ]
+    },
+    "H_Incense_stick_1": {
+      "source_index": 175,
+      "source_triangles": 80,
+      "world_bounds_m": [
+        [
+          -3.6523243282318116,
+          0.8791766717288975,
+          -0.6874111638963223
+        ],
+        [
+          -3.6476759098052978,
+          1.1494536759708407,
+          -0.6620932614803314
+        ]
+      ],
+      "actual_G4_screen_uv_bounds": [
+        [
+          0.3167549575054799,
+          0.5458354887590697
+        ],
+        [
+          0.3294348063552103,
+          0.7239927407600264
+        ]
+      ],
+      "world_transform_matrix": [
+        0.0,
+        0.0,
+        -0.78,
+        0.0,
+        0.0,
+        0.78,
+        0.0,
+        0.0,
+        0.78,
+        0.0,
+        0.0,
+        0.0,
+        -3.650000119018555,
+        0.8793260958049778,
+        -0.6640399993956089,
+        1.0
+      ]
+    },
+    "H_Oil_lamp": {
+      "source_index": 168,
+      "source_triangles": 548,
+      "world_bounds_m": [
+        [
+          -3.7111999244689944,
+          0.7586330548680261,
+          -1.5412000102996826
+        ],
+        [
+          -3.5887999982833865,
+          0.8801330462849574,
+          -1.4188000036478041
+        ]
+      ],
+      "actual_G4_screen_uv_bounds": [
+        [
+          0.6371753098796217,
+          0.71048385086884
+        ],
+        [
+          0.6895865182152288,
+          0.8065231507725992
+        ]
+      ],
+      "world_transform_matrix": [
+        0.0,
+        0.0,
+        -0.9,
+        0.0,
+        0.0,
+        0.9,
+        0.0,
+        0.0,
+        0.9,
+        0.0,
+        0.0,
+        0.0,
+        -3.650000068664551,
+        0.7586330548680261,
+        -1.4799999935626984,
+        1.0
+      ]
+    },
+    "H_Flame_2": {
+      "source_index": 171,
+      "source_triangles": 140,
+      "world_bounds_m": [
+        [
+          -3.6617000789642336,
+          0.8756330505764917,
+          -1.492942000746727
+        ],
+        [
+          -3.638300058364868,
+          0.9350330368435816,
+          -1.469182000875473
+        ]
+      ],
+      "actual_G4_screen_uv_bounds": [
+        [
+          0.6626308445969,
+          0.6830830701834674
+        ],
+        [
+          0.6727121298671673,
+          0.7202505680685662
+        ]
+      ],
+      "world_transform_matrix": [
+        0.0,
+        0.0,
+        -0.9,
+        0.0,
+        0.0,
+        0.9,
+        0.0,
+        0.0,
+        0.9,
+        0.0,
+        0.0,
+        0.0,
+        -3.650000068664551,
+        0.8756330505764917,
+        -1.4799999935626984,
+        1.0
+      ]
+    }
+  },
+  "native_ember_lamp_positions": {
+    "H_Incense_stick_-1": {
+      "H_pine": {
+        "center": [
+          -3.650052561569214,
+          0.9928202369068149,
+          -0.6266505521722139
+        ],
+        "top": [
+          -3.649765057373047,
+          1.1064748670909885,
+          -0.6192866604775191
+        ]
+      },
+      "H_tip": {
+        "center": [
+          -3.650000119018555,
+          1.105526112541962,
+          -0.6178250001743437
+        ],
+        "top": [
+          -3.650019831466675,
+          1.109070122465897,
+          -0.6161484962701799
+        ]
+      },
+      "H_ash": {
+        "center": [
+          -3.650000119018555,
+          1.114106095061112,
+          -0.61899499963969
+        ],
+        "top": [
+          -3.650006813812256,
+          1.1198136856410983,
+          -0.6172688368707896
+        ]
+      }
+    },
+    "H_Incense_stick_0": {
+      "H_pine": {
+        "center": [
+          -3.6500516317367557,
+          1.000226073488999,
+          -0.6500514980987646
+        ],
+        "top": [
+          -3.651461815643311,
+          1.1211260511730199,
+          -0.6514615896577016
+        ]
+      },
+      "H_tip": {
+        "center": [
+          -3.650000119018555,
+          1.1203460612152103,
+          -0.6505849999142811
+        ],
+        "top": [
+          -3.650019831466675,
+          1.1238900711391453,
+          -0.6489084952836857
+        ]
+      },
+      "H_ash": {
+        "center": [
+          -3.650000119018555,
+          1.128926090225983,
+          -0.6517550000152551
+        ],
+        "top": [
+          -3.650006813812256,
+          1.1346337272975926,
+          -0.6500288371555507
+        ]
+      }
+    },
+    "H_Incense_stick_1": {
+      "H_pine": {
+        "center": [
+          -3.650052189636231,
+          1.0076323749874119,
+          -0.6734507567062974
+        ],
+        "top": [
+          -3.649319853591919,
+          1.1360880782459262,
+          -0.6808132616430521
+        ]
+      },
+      "H_tip": {
+        "center": [
+          -3.650000119018555,
+          1.1351661028717044,
+          -0.6833449992910028
+        ],
+        "top": [
+          -3.650019831466675,
+          1.1387101127956394,
+          -0.6816684953868389
+        ]
+      },
+      "H_ash": {
+        "center": [
+          -3.650000119018555,
+          1.1437460853908543,
+          -0.6845150002092122
+        ],
+        "top": [
+          -3.650006813812256,
+          1.149453675970841,
+          -0.6827888388931751
+        ]
+      }
+    },
+    "H_Flame_2": {
+      "center": [
+        -3.650000068664551,
+        0.9053330437100366,
+        -1.4810620008111
+      ],
+      "top": [
+        -3.650000068664551,
+        0.9350330368435816,
+        -1.4756080104112625
+      ]
+    }
+  },
+  "photo_sightline_clear": 35,
+  "actual_G4_camera": {
+    "body": [
+      -2.80948519706726,
+      -0.00043680367525667,
+      -1.06192409992218
+    ],
+    "camera": [
+      -2.80948519706726,
+      1.59956324100494,
+      -1.06192409992218
+    ],
+    "forward": [
+      -0.906539261341095,
+      -0.421863555908203,
+      -0.0147588010877371
+    ],
+    "fov": 65.0,
+    "name": "04_portrait",
+    "png": "04_portrait.png",
+    "png_sha": "9b0efc43d4d42230919173f2baa0d4bcba8592551d274c09c8e8fca226d2d829",
+    "target": [
+      -3.57447004318237,
+      1.15653395652771,
+      -1.07000005245209
+    ],
+    "target_uv": [
+      0.497805088758469,
+      0.570367693901062
+    ],
+    "viewport": [
+      1920.0,
+      1080.0,
+      0.0
+    ]
+  },
+  "story": "Original father asks incense not to go out. A familiar personal family shrine, not random horror: old three-stick burner and long-burning lamp establish loss and ritual; the impossible kitchen call disrupts that expectation while grandmother is not an enemy by default. No procedural jumpscare or asset from other game.",
+  "limitations": [
+    "G4 projected positions geometric only: any props partly offscreen are available by free look. Native GPU/light/smoke/audio not verified.",
+    "Original flame and ember material present, no automatic dynamic lighting or smoke added here; parent controls light energy, smoke source at ash tip, subtle sound and interactive causality.",
+    "No added player collider; all props within existing console collision footprint. Existing actual grey frame and central photo unchanged."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s23_slipper_02.wav": {
+    "sha256": "8a9bc8468c6beed9a98f5ddaff606400fee1ba891b79c1e456fadd2dda04b500",
+    "bytes": 28652,
+    "duration": 0.298,
+    "peak_pcm": 13934,
+    "source": "game/mix/generated/s23_slipper_02.wav",
+    "scope": "Original game project-only Foley"
+  },
+  "wood_tick_01.wav": {
+    "sha256": "653168b578a1342e26642a09575b58be486487705d84f92919c35f36e7c77711",
+    "bytes": 27404,
+    "duration": 0.285,
+    "peak_pcm": 13485,
+    "source": "game/mix/generated/wood_tick_01.wav",
+    "scope": "Original game project-only Foley"
+  },
+  "s23_slipper_03.wav": {
+    "sha256": "9eff4132492ebf1018d0875c42251cc2dafdaf0b42209663b9034900f999b5ee",
+    "bytes": 34220,
+    "duration": 0.356,
+    "peak_pcm": 13934,
+    "source": "game/mix/generated/s23_slipper_03.wav",
+    "scope": "Original game project-only Foley"
+  },
+  "s23_slipper_01.wav": {
+    "sha256": "7b3cf91ea4ed3993f599809bf89c0fca3faf052d64d5edfa2f897c087be2590b",
+    "bytes": 30956,
+    "duration": 0.322,
+    "peak_pcm": 13934,
+    "source": "game/mix/generated/s23_slipper_01.wav",
+    "scope": "Original game project-only Foley"
+  }
+}

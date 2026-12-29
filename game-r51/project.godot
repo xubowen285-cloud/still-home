@@ -1,0 +1,18 @@
+; Engine configuration.
+config_version=5
+[application]
+config/name="Still Home — First Watch"
+run/main_scene="res://remake51/slice.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="StillHome/R51"
+config/features=PackedStringArray("4.5", "Forward Plus")
+[display]
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=0
+[rendering]
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=2
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/positional_shadow/atlas_size=4096
+occlusion_culling/use_occlusion_culling=true

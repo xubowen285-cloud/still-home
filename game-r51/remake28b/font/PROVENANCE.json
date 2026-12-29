@@ -1,0 +1,9 @@
+{
+  "previous": "remake28/font/FirstNightR28.otf",
+  "previous_codepoints": 272,
+  "actual_codepoints": 274,
+  "actual_text": "remake28b/slice.gd",
+  "source_sha256": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+  "output_sha256": "d276f49ca9fdfff325ed665e346cd61834e35d86706f742a96662862c24afb65",
+  "license": "OFL local Noto"
+}

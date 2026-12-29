@@ -1,0 +1,48 @@
+{
+  "license": "Original author project-only collaboration; retain ASSETS.md and original notices.",
+  "source_commit": "759324e6",
+  "files": [
+    {
+      "original": "../game/assets/sedan_bao.res",
+      "project": "remake48/assets/sedan_bao.res",
+      "sha256": "261c6c6723eec7f7fe4a5f359cbf83601e7686aa565d50560e351f4e23407be3",
+      "bytes": 78874
+    },
+    {
+      "original": "../game/assets/sedan_cabin.res",
+      "project": "remake48/assets/sedan_cabin.res",
+      "sha256": "017b13113a7caca4e9b78940944fa1af45865319623fa5a5e817922c669f8980",
+      "bytes": 840104
+    },
+    {
+      "original": "../game/assets/sedan_dial-1.res",
+      "project": "remake48/assets/sedan_dial-1.res",
+      "sha256": "b26e61f0fcd8a7980cf7312be42e5286ff5d808c236b8330cc4ffa51a708772c",
+      "bytes": 553
+    },
+    {
+      "original": "../game/assets/sedan_dial1.res",
+      "project": "remake48/assets/sedan_dial1.res",
+      "sha256": "3ed23a23ebf4b483d3a7de3b77c6b9e04e17040c96dc8a5726076c59b9f276a3",
+      "bytes": 556
+    },
+    {
+      "original": "../game/sedan_glass.gdshader",
+      "project": "remake48/assets/sedan_glass.gdshader",
+      "sha256": "4b15b20836636598241b7c49e902642b1af6a9f00d5d47c16e2bc5c8fdf08553",
+      "bytes": 869
+    },
+    {
+      "original": "../game/assets/sedan_tassel.res",
+      "project": "remake48/assets/sedan_tassel.res",
+      "sha256": "0ea4d30a17a871e357a8b077d2b800dd194f863d6b0bea3397b8e4bebc3c66d2",
+      "bytes": 210182
+    },
+    {
+      "original": "../game/assets/sedan_wheel.res",
+      "project": "remake48/assets/sedan_wheel.res",
+      "sha256": "006370c1c68f8ad7f06936c79a625b80040dec496fdc2b9cbd58c007f77ebe55",
+      "bytes": 60336
+    }
+  ]
+}

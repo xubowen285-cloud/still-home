@@ -1,0 +1,14 @@
+{
+  "font_source": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+  "source_sha256": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+  "font_number": 2,
+  "previous_subset": "remake22/font/FirstWatchR22.otf",
+  "previous_code_points": 247,
+  "new_actual_code_points": 272,
+  "chinese_missing": [],
+  "license": "SIL Open Font License 1.1, actual license retained.",
+  "builder": "tools/remake/native_scene_text_subset.py",
+  "actual_script": "remake28/slice.gd",
+  "output_sha256": "9ca94c47077fb97a67cec7fa1249dae5771b5f9b7b03439974c8ca820791a2fd",
+  "two_replays_byte_equal": true
+}

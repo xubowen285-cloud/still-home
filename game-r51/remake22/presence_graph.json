@@ -1,0 +1,925 @@
+{
+  "scope": "Real source static ground/8 height sections/door state paths; native collision remains gate",
+  "source_sha256": "840e6d04164a0552c14c1134418e0464d8850166dcccdab8584af458966563b4",
+  "anchors": {
+    "memorial_approach": {
+      "xz": [
+        -2.75,
+        -0.65
+      ],
+      "ground_ray": true,
+      "static_gap": 0.7590929016470906,
+      "door_gap_by_mode": {
+        "open": 2.337214480074036,
+        "ajar": 2.159365688133295,
+        "closed": 1.9865037202520284
+      },
+      "sound_foot_m": [
+        -2.75,
+        0.085,
+        -0.65
+      ],
+      "sound_wood_chest_m": [
+        -2.75,
+        0.95,
+        -0.65
+      ],
+      "valid": true
+    },
+    "kitchen_west": {
+      "xz": [
+        -2.05,
+        -1.8
+      ],
+      "ground_ray": true,
+      "static_gap": 0.6337719825291085,
+      "door_gap_by_mode": {
+        "open": 3.1703250481095644,
+        "ajar": 3.1767298875603722,
+        "closed": 3.0830590097152757
+      },
+      "sound_foot_m": [
+        -2.05,
+        0.085,
+        -1.8
+      ],
+      "sound_wood_chest_m": [
+        -2.05,
+        0.95,
+        -1.8
+      ],
+      "valid": true
+    },
+    "kitchen_center": {
+      "xz": [
+        0.2,
+        -1.72
+      ],
+      "ground_ray": true,
+      "static_gap": 0.6767564954740772,
+      "door_gap_by_mode": {
+        "open": 3.467687665176981,
+        "ajar": 3.4941421347040675,
+        "closed": 3.495772129698661
+      },
+      "sound_foot_m": [
+        0.2,
+        0.085,
+        -1.72
+      ],
+      "sound_wood_chest_m": [
+        0.2,
+        0.95,
+        -1.72
+      ],
+      "valid": true
+    },
+    "dining_far": {
+      "xz": [
+        3.52,
+        -0.8
+      ],
+      "ground_ray": true,
+      "static_gap": 0.47118766519256905,
+      "door_gap_by_mode": {
+        "open": 5.387139164604466,
+        "ajar": 5.4580392376364735,
+        "closed": 5.4610188878710755
+      },
+      "sound_foot_m": [
+        3.52,
+        0.085,
+        -0.8
+      ],
+      "sound_wood_chest_m": [
+        3.52,
+        0.95,
+        -0.8
+      ],
+      "valid": true
+    },
+    "dining_aisle": {
+      "xz": [
+        2.15,
+        0.15
+      ],
+      "ground_ray": true,
+      "static_gap": 1.0921084401870937,
+      "door_gap_by_mode": {
+        "open": 3.7662763025722867,
+        "ajar": 3.841039894529857,
+        "closed": 3.844112486366063
+      },
+      "sound_foot_m": [
+        2.15,
+        0.085,
+        0.15
+      ],
+      "sound_wood_chest_m": [
+        2.15,
+        0.95,
+        0.15
+      ],
+      "valid": true
+    },
+    "center_aisle": {
+      "xz": [
+        0.15,
+        0.35
+      ],
+      "ground_ray": true,
+      "static_gap": 1.6317711916837434,
+      "door_gap_by_mode": {
+        "open": 1.8601932262430512,
+        "ajar": 1.9235737630341607,
+        "closed": 1.9263700207332177
+      },
+      "sound_foot_m": [
+        0.15,
+        0.085,
+        0.35
+      ],
+      "sound_wood_chest_m": [
+        0.15,
+        0.95,
+        0.35
+      ],
+      "valid": true
+    },
+    "bath_threshold": {
+      "xz": [
+        -2.1,
+        0.85
+      ],
+      "ground_ray": true,
+      "static_gap": 0.5165923772869782,
+      "door_gap_by_mode": {
+        "open": 0.7674220546948521,
+        "ajar": 0.5755197364942019,
+        "closed": 0.43352566980315793
+      },
+      "sound_foot_m": [
+        -2.1,
+        0.085,
+        0.85
+      ],
+      "sound_wood_chest_m": [
+        -2.1,
+        0.95,
+        0.85
+      ],
+      "valid": true
+    },
+    "bath_inner": {
+      "xz": [
+        -2.5,
+        2.0
+      ],
+      "ground_ray": true,
+      "static_gap": 0.5901264840939604,
+      "door_gap_by_mode": {
+        "open": 0.7211013511374648,
+        "ajar": 0.45906710410002705,
+        "closed": 0.618236563042119
+      },
+      "sound_foot_m": [
+        -2.5,
+        0.085,
+        2.0
+      ],
+      "sound_wood_chest_m": [
+        -2.5,
+        0.95,
+        2.0
+      ],
+      "valid": true
+    },
+    "bath_deep": {
+      "xz": [
+        -1.8,
+        2.5
+      ],
+      "ground_ray": true,
+      "static_gap": 0.5716999948746557,
+      "door_gap_by_mode": {
+        "open": 0.38552319564365556,
+        "ajar": 0.9995539476588589,
+        "closed": 1.0947794393196808
+      },
+      "sound_foot_m": [
+        -1.8,
+        0.085,
+        2.5
+      ],
+      "sound_wood_chest_m": [
+        -1.8,
+        0.95,
+        2.5
+      ],
+      "valid": true
+    },
+    "bed_passage": {
+      "xz": [
+        1.05,
+        1.9
+      ],
+      "ground_ray": true,
+      "static_gap": 1.3340976616631597,
+      "door_gap_by_mode": {
+        "open": 2.5331236186363246,
+        "ajar": 2.5863976430313578,
+        "closed": 2.6060742865554243
+      },
+      "sound_foot_m": [
+        1.05,
+        0.085,
+        1.9
+      ],
+      "sound_wood_chest_m": [
+        1.05,
+        0.95,
+        1.9
+      ],
+      "valid": true,
+      "silhouette_foot_center_separation_m": 0.9552486587271399
+    }
+  },
+  "edges": [
+    {
+      "from": "bath_threshold",
+      "to": "bath_inner",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              -2.1,
+              0.85
+            ],
+            [
+              -2.04,
+              1.75
+            ],
+            [
+              -2.5,
+              2.0
+            ]
+          ],
+          "length_m": 1.4255433872107115,
+          "static_gap_m": 0.2664779844940266,
+          "dynamic_gap_m": 0.34276160464965794,
+          "lower_bound_margin_after_radius_m": 0.043977984494026595
+        }
+      }
+    },
+    {
+      "from": "bath_inner",
+      "to": "bath_deep",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              -2.5,
+              2.0
+            ],
+            [
+              -2.5,
+              2.5
+            ],
+            [
+              -1.8,
+              2.5
+            ]
+          ],
+          "length_m": 1.2,
+          "static_gap_m": 0.5716999948746557,
+          "dynamic_gap_m": 0.38552319564365556,
+          "lower_bound_margin_after_radius_m": 0.16302319564365556
+        },
+        "ajar": {
+          "waypoints_xz": [
+            [
+              -2.5,
+              2.0
+            ],
+            [
+              -2.5,
+              2.5
+            ],
+            [
+              -1.8,
+              2.5
+            ]
+          ],
+          "length_m": 1.2,
+          "static_gap_m": 0.5716999948746557,
+          "dynamic_gap_m": 0.45906710410002705,
+          "lower_bound_margin_after_radius_m": 0.23656710410002704
+        },
+        "closed": {
+          "waypoints_xz": [
+            [
+              -2.5,
+              2.0
+            ],
+            [
+              -2.5,
+              2.5
+            ],
+            [
+              -1.8,
+              2.5
+            ]
+          ],
+          "length_m": 1.2,
+          "static_gap_m": 0.5716999948746557,
+          "dynamic_gap_m": 0.618236563042119,
+          "lower_bound_margin_after_radius_m": 0.3491999948746558
+        }
+      }
+    },
+    {
+      "from": "memorial_approach",
+      "to": "kitchen_west",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              -2.75,
+              -0.65
+            ],
+            [
+              -2.05,
+              -1.8
+            ]
+          ],
+          "length_m": 1.346291201783626,
+          "static_gap_m": 0.6337719825291085,
+          "dynamic_gap_m": 2.337214480074036,
+          "lower_bound_margin_after_radius_m": 0.41127198252910857
+        },
+        "ajar": {
+          "waypoints_xz": [
+            [
+              -2.75,
+              -0.65
+            ],
+            [
+              -2.05,
+              -1.8
+            ]
+          ],
+          "length_m": 1.346291201783626,
+          "static_gap_m": 0.6337719825291085,
+          "dynamic_gap_m": 2.159365688133295,
+          "lower_bound_margin_after_radius_m": 0.41127198252910857
+        },
+        "closed": {
+          "waypoints_xz": [
+            [
+              -2.75,
+              -0.65
+            ],
+            [
+              -2.05,
+              -1.8
+            ]
+          ],
+          "length_m": 1.346291201783626,
+          "static_gap_m": 0.6337719825291085,
+          "dynamic_gap_m": 1.9865037202520284,
+          "lower_bound_margin_after_radius_m": 0.41127198252910857
+        }
+      }
+    },
+    {
+      "from": "memorial_approach",
+      "to": "center_aisle",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              -2.75,
+              -0.65
+            ],
+            [
+              0.15,
+              0.35
+            ]
+          ],
+          "length_m": 3.0675723300355937,
+          "static_gap_m": 0.7590929016470906,
+          "dynamic_gap_m": 1.453172357325071,
+          "lower_bound_margin_after_radius_m": 0.5365929016470907
+        },
+        "ajar": {
+          "waypoints_xz": [
+            [
+              -2.75,
+              -0.65
+            ],
+            [
+              0.15,
+              0.35
+            ]
+          ],
+          "length_m": 3.0675723300355937,
+          "static_gap_m": 0.7590929016470906,
+          "dynamic_gap_m": 1.4658243239196163,
+          "lower_bound_margin_after_radius_m": 0.5365929016470907
+        },
+        "closed": {
+          "waypoints_xz": [
+            [
+              -2.75,
+              -0.65
+            ],
+            [
+              0.15,
+              0.35
+            ]
+          ],
+          "length_m": 3.0675723300355937,
+          "static_gap_m": 0.7590929016470906,
+          "dynamic_gap_m": 1.4669394556103703,
+          "lower_bound_margin_after_radius_m": 0.5365929016470907
+        }
+      }
+    },
+    {
+      "from": "memorial_approach",
+      "to": "bath_threshold",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              -2.75,
+              -0.65
+            ],
+            [
+              -2.1,
+              0.85
+            ]
+          ],
+          "length_m": 1.6347782724271815,
+          "static_gap_m": 0.5165923772869782,
+          "dynamic_gap_m": 0.7674220546948521,
+          "lower_bound_margin_after_radius_m": 0.29409237728697823
+        },
+        "ajar": {
+          "waypoints_xz": [
+            [
+              -2.75,
+              -0.65
+            ],
+            [
+              -2.1,
+              0.85
+            ]
+          ],
+          "length_m": 1.6347782724271815,
+          "static_gap_m": 0.5165923772869782,
+          "dynamic_gap_m": 0.5755197364942019,
+          "lower_bound_margin_after_radius_m": 0.29409237728697823
+        },
+        "closed": {
+          "waypoints_xz": [
+            [
+              -2.75,
+              -0.65
+            ],
+            [
+              -2.1,
+              0.85
+            ]
+          ],
+          "length_m": 1.6347782724271815,
+          "static_gap_m": 0.5165923772869782,
+          "dynamic_gap_m": 0.43352566980315793,
+          "lower_bound_margin_after_radius_m": 0.21102566980315793
+        }
+      }
+    },
+    {
+      "from": "kitchen_west",
+      "to": "kitchen_center",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              -2.05,
+              -1.8
+            ],
+            [
+              0.2,
+              -1.72
+            ]
+          ],
+          "length_m": 2.251421773013666,
+          "static_gap_m": 0.6039914473197221,
+          "dynamic_gap_m": 3.0995279875024475,
+          "lower_bound_margin_after_radius_m": 0.3814914473197222
+        },
+        "ajar": {
+          "waypoints_xz": [
+            [
+              -2.05,
+              -1.8
+            ],
+            [
+              0.2,
+              -1.72
+            ]
+          ],
+          "length_m": 2.251421773013666,
+          "static_gap_m": 0.6039914473197221,
+          "dynamic_gap_m": 3.1083950082992886,
+          "lower_bound_margin_after_radius_m": 0.3814914473197222
+        },
+        "closed": {
+          "waypoints_xz": [
+            [
+              -2.05,
+              -1.8
+            ],
+            [
+              0.2,
+              -1.72
+            ]
+          ],
+          "length_m": 2.251421773013666,
+          "static_gap_m": 0.6039914473197221,
+          "dynamic_gap_m": 3.0829924612049444,
+          "lower_bound_margin_after_radius_m": 0.3814914473197222
+        }
+      }
+    },
+    {
+      "from": "kitchen_center",
+      "to": "center_aisle",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              0.2,
+              -1.72
+            ],
+            [
+              0.15,
+              0.35
+            ]
+          ],
+          "length_m": 2.0706037766796426,
+          "static_gap_m": 0.6767564954740772,
+          "dynamic_gap_m": 1.8601932262430512,
+          "lower_bound_margin_after_radius_m": 0.4542564954740773
+        },
+        "ajar": {
+          "waypoints_xz": [
+            [
+              0.2,
+              -1.72
+            ],
+            [
+              0.15,
+              0.35
+            ]
+          ],
+          "length_m": 2.0706037766796426,
+          "static_gap_m": 0.6767564954740772,
+          "dynamic_gap_m": 1.9235737630341607,
+          "lower_bound_margin_after_radius_m": 0.4542564954740773
+        },
+        "closed": {
+          "waypoints_xz": [
+            [
+              0.2,
+              -1.72
+            ],
+            [
+              0.15,
+              0.35
+            ]
+          ],
+          "length_m": 2.0706037766796426,
+          "static_gap_m": 0.6767564954740772,
+          "dynamic_gap_m": 1.9263700207332177,
+          "lower_bound_margin_after_radius_m": 0.4542564954740773
+        }
+      }
+    },
+    {
+      "from": "center_aisle",
+      "to": "dining_aisle",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              0.15,
+              0.35
+            ],
+            [
+              2.15,
+              0.15
+            ]
+          ],
+          "length_m": 2.009975124224178,
+          "static_gap_m": 1.0921084401870937,
+          "dynamic_gap_m": 1.8601932262430512,
+          "lower_bound_margin_after_radius_m": 0.8696084401870938
+        },
+        "ajar": {
+          "waypoints_xz": [
+            [
+              0.15,
+              0.35
+            ],
+            [
+              2.15,
+              0.15
+            ]
+          ],
+          "length_m": 2.009975124224178,
+          "static_gap_m": 1.0921084401870937,
+          "dynamic_gap_m": 1.9235737630341607,
+          "lower_bound_margin_after_radius_m": 0.8696084401870938
+        },
+        "closed": {
+          "waypoints_xz": [
+            [
+              0.15,
+              0.35
+            ],
+            [
+              2.15,
+              0.15
+            ]
+          ],
+          "length_m": 2.009975124224178,
+          "static_gap_m": 1.0921084401870937,
+          "dynamic_gap_m": 1.9263700207332177,
+          "lower_bound_margin_after_radius_m": 0.8696084401870938
+        }
+      }
+    },
+    {
+      "from": "dining_aisle",
+      "to": "dining_far",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              2.15,
+              0.15
+            ],
+            [
+              3.52,
+              -0.8
+            ]
+          ],
+          "length_m": 1.6671532623007401,
+          "static_gap_m": 0.47118766519256905,
+          "dynamic_gap_m": 3.7662763025722867,
+          "lower_bound_margin_after_radius_m": 0.24868766519256905
+        },
+        "ajar": {
+          "waypoints_xz": [
+            [
+              2.15,
+              0.15
+            ],
+            [
+              3.52,
+              -0.8
+            ]
+          ],
+          "length_m": 1.6671532623007401,
+          "static_gap_m": 0.47118766519256905,
+          "dynamic_gap_m": 3.841039894529857,
+          "lower_bound_margin_after_radius_m": 0.24868766519256905
+        },
+        "closed": {
+          "waypoints_xz": [
+            [
+              2.15,
+              0.15
+            ],
+            [
+              3.52,
+              -0.8
+            ]
+          ],
+          "length_m": 1.6671532623007401,
+          "static_gap_m": 0.47118766519256905,
+          "dynamic_gap_m": 3.844112486366063,
+          "lower_bound_margin_after_radius_m": 0.24868766519256905
+        }
+      }
+    },
+    {
+      "from": "center_aisle",
+      "to": "bath_threshold",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              0.15,
+              0.35
+            ],
+            [
+              -2.1,
+              0.85
+            ]
+          ],
+          "length_m": 2.3048861143232218,
+          "static_gap_m": 0.5165923772869782,
+          "dynamic_gap_m": 0.5914531077683892,
+          "lower_bound_margin_after_radius_m": 0.29409237728697823
+        },
+        "ajar": {
+          "waypoints_xz": [
+            [
+              0.15,
+              0.35
+            ],
+            [
+              -2.1,
+              0.85
+            ]
+          ],
+          "length_m": 2.3048861143232218,
+          "static_gap_m": 0.5165923772869782,
+          "dynamic_gap_m": 0.5755197364942019,
+          "lower_bound_margin_after_radius_m": 0.29409237728697823
+        },
+        "closed": {
+          "waypoints_xz": [
+            [
+              0.15,
+              0.35
+            ],
+            [
+              -2.1,
+              0.85
+            ]
+          ],
+          "length_m": 2.3048861143232218,
+          "static_gap_m": 0.5165923772869782,
+          "dynamic_gap_m": 0.43352566980315793,
+          "lower_bound_margin_after_radius_m": 0.21102566980315793
+        }
+      }
+    },
+    {
+      "from": "dining_aisle",
+      "to": "bed_passage",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              2.15,
+              0.15
+            ],
+            [
+              1.05,
+              1.9
+            ]
+          ],
+          "length_m": 2.0670026608594387,
+          "static_gap_m": 1.0921084401870937,
+          "dynamic_gap_m": 2.5331236186363246,
+          "lower_bound_margin_after_radius_m": 0.8696084401870938,
+          "minimum_silhouette_center_separation_m": 0.9552486587271399
+        },
+        "ajar": {
+          "waypoints_xz": [
+            [
+              2.15,
+              0.15
+            ],
+            [
+              1.05,
+              1.9
+            ]
+          ],
+          "length_m": 2.0670026608594387,
+          "static_gap_m": 1.0921084401870937,
+          "dynamic_gap_m": 2.5863976430313578,
+          "lower_bound_margin_after_radius_m": 0.8696084401870938,
+          "minimum_silhouette_center_separation_m": 0.9552486587271399
+        },
+        "closed": {
+          "waypoints_xz": [
+            [
+              2.15,
+              0.15
+            ],
+            [
+              1.05,
+              1.9
+            ]
+          ],
+          "length_m": 2.0670026608594387,
+          "static_gap_m": 1.0921084401870937,
+          "dynamic_gap_m": 2.6060742865554243,
+          "lower_bound_margin_after_radius_m": 0.8696084401870938,
+          "minimum_silhouette_center_separation_m": 0.9552486587271399
+        }
+      }
+    },
+    {
+      "from": "center_aisle",
+      "to": "bed_passage",
+      "bidirectional": true,
+      "modes": {
+        "open": {
+          "waypoints_xz": [
+            [
+              0.15,
+              0.35
+            ],
+            [
+              1.05,
+              1.9
+            ]
+          ],
+          "length_m": 1.792344832893492,
+          "static_gap_m": 1.3340976616631597,
+          "dynamic_gap_m": 1.858823583278459,
+          "lower_bound_margin_after_radius_m": 1.1115976616631598,
+          "minimum_silhouette_center_separation_m": 0.9552486587271399
+        },
+        "ajar": {
+          "waypoints_xz": [
+            [
+              0.15,
+              0.35
+            ],
+            [
+              1.05,
+              1.9
+            ]
+          ],
+          "length_m": 1.792344832893492,
+          "static_gap_m": 1.3340976616631597,
+          "dynamic_gap_m": 1.92352776312445,
+          "lower_bound_margin_after_radius_m": 1.1115976616631598,
+          "minimum_silhouette_center_separation_m": 0.9552486587271399
+        },
+        "closed": {
+          "waypoints_xz": [
+            [
+              0.15,
+              0.35
+            ],
+            [
+              1.05,
+              1.9
+            ]
+          ],
+          "length_m": 1.792344832893492,
+          "static_gap_m": 1.3340976616631597,
+          "dynamic_gap_m": 1.9263440514848236,
+          "lower_bound_margin_after_radius_m": 1.1115976616631598,
+          "minimum_silhouette_center_separation_m": 0.9552486587271399
+        }
+      }
+    }
+  ],
+  "door_angles": {
+    "open": 48.0,
+    "ajar": -11.0,
+    "closed": -24.0
+  },
+  "capsule_radius_m": 0.21,
+  "margin_m": 0.03,
+  "height_slices_m": [
+    0.21,
+    0.4,
+    0.6,
+    0.84,
+    1.05,
+    1.25,
+    1.263,
+    1.47
+  ],
+  "bedside_shadow_is_separate_fixed_subject_not_moving_voice_anchor": {
+    "xz": [
+      1.75,
+      2.55
+    ],
+    "orientation": "+Z",
+    "radius_m": 0.21,
+    "height_m": 1.66
+  }
+}

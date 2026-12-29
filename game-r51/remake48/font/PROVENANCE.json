@@ -1,0 +1,18 @@
+{
+  "source": "Noto Sans CJK SC Regular, original verified TTC face2",
+  "source_sha256": "b76b0433203017ca80401b2ee0dd69350349871c4b19d504c34dbdd80541690a",
+  "previous_codepoints": 365,
+  "new_codepoints": 372,
+  "added": [
+    "买",
+    "包",
+    "向",
+    "处",
+    "油",
+    "沾",
+    "袖"
+  ],
+  "output_sha256": "804cc26fb58206ed1fafa2f3dbf785ff1889ae83546b88ddcb8973eefddb96c4",
+  "bytes": 118980,
+  "missing": 0
+}
