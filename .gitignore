@@ -40,3 +40,6 @@ Thumbs.db
 
 # R56 portable local state; never commit runtime, logs or saves
 /portable-r56/
+
+# R60 portable local state; never commit runtime, logs or saves
+/portable-r60/
