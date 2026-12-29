@@ -45,3 +45,7 @@ Thumbs.db
 /portable-r60/
 # Import-only owned override; user-supplied override is preserved.
 /game-r51/override.cfg
+
+# R61 local collaboration package and source-only runtime/save state
+/portable-r61/
+/portable-r61-source/
