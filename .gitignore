@@ -54,3 +54,7 @@ Thumbs.db
 /portable-r74-source/
 /portable-r74/
 
+
+# R76b project-local runtime, logs and saves
+/portable-r76b-source/
+/portable-r76b/
