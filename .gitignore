@@ -57,3 +57,7 @@ Thumbs.db
 # R89 isolated project-local runtime and saves
 /portable-r89-source/
 /portable-r89/
+
+# R90 independent game-local save, runtime and logs
+/portable-r90-source/
+/portable-r90/
