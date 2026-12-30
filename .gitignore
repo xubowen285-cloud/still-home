@@ -49,3 +49,8 @@ Thumbs.db
 # R61 local collaboration package and source-only runtime/save state
 /portable-r61/
 /portable-r61-source/
+
+# R74 project-local installation, saves and native caches; never commit
+/portable-r74-source/
+/portable-r74/
+
