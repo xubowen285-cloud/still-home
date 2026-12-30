@@ -53,3 +53,7 @@ Thumbs.db
 # R83 isolated project-local runtime and saves
 /portable-r83-source/
 /portable-r83/
+
+# R89 isolated project-local runtime and saves
+/portable-r89-source/
+/portable-r89/
