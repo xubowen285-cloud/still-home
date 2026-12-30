@@ -1,0 +1,12 @@
+{
+  "source": "res://remake30/memory_assets/tape_01.wav",
+  "source_sha256": "26ef37d3d6021e18f80db5ab473f508e02495ad0f690264a349e8256bfb51624",
+  "source_scope": "Original project collaboration generated tape hiss; only existing source selected and tapered as short non-music prospective signal noise, no external or reconstructed content",
+  "start_seconds": 0.18,
+  "duration_seconds": 0.94,
+  "fade_in_s": 0.15,
+  "fade_out_s": 0.3,
+  "source_clip_rms_dbfs": -24.308817439355646,
+  "output_sha256": "e7f7232f9a4589f63be24c067bd0ac68451e1bec5f0ffe30fd683c6aa7391eed",
+  "output_bytes": 90284
+}
