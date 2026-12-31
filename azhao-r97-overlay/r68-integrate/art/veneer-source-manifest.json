@@ -1,0 +1,26 @@
+[
+  {
+    "name": "oak_veneer_01_diff_2k.jpg",
+    "role": "Diffuse",
+    "bytes": 2831117,
+    "sha256": "0718c2e1a209afe6138ccb41d70e1a18cd825d1e73db33ad7cf80806fa9ce5a4",
+    "provider_md5": "0ad13b8daf8dc00318a437f56e54c484",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_diff_2k.jpg"
+  },
+  {
+    "name": "oak_veneer_01_arm_2k.jpg",
+    "role": "arm",
+    "bytes": 4469311,
+    "sha256": "c1a3453f517fe566ca01f431c72b0ab29120ffce33922f88f3b1100a720b17ce",
+    "provider_md5": "e7f6ef48ffdc1b41aeff9bc6cb170532",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_arm_2k.jpg"
+  },
+  {
+    "name": "oak_veneer_01_nor_gl_2k.jpg",
+    "role": "nor_gl",
+    "bytes": 2429019,
+    "sha256": "e74a9d3ddcd86473a21815a28464f4dac4ceb8f86e7f170226dede8ed70d8eb9",
+    "provider_md5": "a6b8dd99a4407aa5dd24d5eee25492d3",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_01/oak_veneer_01_nor_gl_2k.jpg"
+  }
+]

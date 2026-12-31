@@ -1,0 +1,13 @@
+{
+  "scope": "original procedural nonmusical sound effect; seeded band-limited friction, discrete dry fiber crinkle and weak damped bamboo flex; no recorded external samples or music",
+  "waveform_seed": 691170,
+  "sample_rate": 48000,
+  "channels": 1,
+  "duration_s": 0.54,
+  "peak_dbfs": -10.0,
+  "rms_dbfs": -23.49322612674161,
+  "clipped_samples": 0,
+  "source_bytes": 51884,
+  "source_sha256": "51363d15a071fd6671f822edb43448aa95af5972b260f9927b428b36a245905b",
+  "maker_sha256": "3ea6c60d5520386fbd08f764cb2955ef937df6577b65d552d5d409919044ad35"
+}

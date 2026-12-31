@@ -61,3 +61,7 @@ Thumbs.db
 # R90 independent game-local save, runtime and logs
 /portable-r90-source/
 /portable-r90/
+
+# R97 independent game-local save/runtime logs
+/portable-r97-source/
+/portable-r97/
