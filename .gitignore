@@ -69,3 +69,7 @@ Thumbs.db
 # R101 independent game-local save/runtime logs
 /portable-r101-source/
 /portable-r101/
+
+# R102 independent game-local save/runtime logs
+/portable-r102-source/
+/portable-r102/
